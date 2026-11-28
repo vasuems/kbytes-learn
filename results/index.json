@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T12:01:53.337Z",
+  "updatedAt": "2026-11-28T14:20:06.245Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -233,6 +233,14 @@
       "checkedAt": "2026-11-26T22:18:40.251Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.serialization.Serializable\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.serialization.json.Json\n       ^^^^^^^\n/tip/main.kt:3:2: error: cannot access 'typealias Serializable = Serializable': it is internal in file.\n@Serializable\n ^^^^^^^^^^^^\n/tip/main.kt:3:2: error: illegal annotation class 'Serializable'.\n@Serializable\n ^^^^^^^^^^^^\n/tip/main.kt:7:16: error: unresolved reference 'Json'.\n    val json = Json.encodeToString(person)\n               ^^^^\n/tip/main.kt:9:30: error: unresolved reference 'Json'.\n    val deserializedPerson = Json.decodeFromString(Person.serializer(), json)\n                             ^^^^\n/tip/main.kt:9:59: error: unresolved reference 'serializer'.\n    val deserializedPerson = Json.decodeFromString(Person.serializer(), json)\n                                                          ^^^^^^^^^^\n"
+    },
+    "tips/kotlin/kotlinx-serialization-a2": {
+      "id": "b-da8a611b9e114d8c",
+      "status": "failed",
+      "hash": "40d8736bba9ecc08b9e7f675a00822d46ae467879e816e81588843620bf56fcf",
+      "checkedAt": "2026-11-28T14:19:35.977Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.serialization.Serializable\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.serialization.json.Json\n       ^^^^^^^\n/tip/main.kt:3:2: error: cannot access 'typealias Serializable = Serializable': it is internal in file.\n@Serializable\n ^^^^^^^^^^^^\n/tip/main.kt:3:2: error: illegal annotation class 'Serializable'.\n@Serializable\n ^^^^^^^^^^^^\n/tip/main.kt:7:16: error: unresolved reference 'Json'.\n    val json = Json.encodeToString(person)\n               ^^^^\n/tip/main.kt:9:30: error: unresolved reference 'Json'.\n    val deserializedPerson = Json.decodeFromString<Person>(json)\n                             ^^^^\n"
     },
     "tips/kotlin/lazy-initialization": {
       "id": "b-f904afabc2204de5",
