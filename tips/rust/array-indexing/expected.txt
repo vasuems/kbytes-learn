@@ -1,0 +1,2 @@
+First score: 10
+Last score: 30
