@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:19:00.722Z",
+  "updatedAt": "2026-11-28T21:19:17.853Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -716,6 +716,13 @@
       "checkedAt": "2026-11-15T10:18:09.194Z",
       "output": "length: 5\nlength: 5"
     },
+    "tips/rust/struct-initialization": {
+      "id": "b-37f19b6027894fa9",
+      "status": "passed",
+      "hash": "ad0fe4bb1bd97d7055f5201a4a0b73fbd28a39681ebd9afab4907f2d15a9ec27",
+      "checkedAt": "2026-11-28T21:18:46.405Z",
+      "output": "Name: John, Age: 30"
+    },
     "tips/rust/thread-local-storage-a2": {
       "id": "b-a3bf29bf7f8a4b0c",
       "status": "passed",
@@ -838,6 +845,13 @@
       "hash": "7fddded4e925c0b3432782cccbaf020dc65320f8a91674e4aeeae79ec7d81601",
       "checkedAt": "2026-11-19T19:18:16.028Z",
       "output": "1|John\n2|Jane"
+    },
+    "tips/sql/query-optimization": {
+      "id": "b-76ffb85d53b543b2",
+      "status": "passed",
+      "hash": "6fc4e35c9498b89af8de980cce74ad9efc955ab6f9809665230497c14a4dc34f",
+      "checkedAt": "2026-11-28T21:18:56.957Z",
+      "output": "1|John"
     },
     "tips/sql/schema-evolution-a2": {
       "id": "b-bb856beed3b244a6",
