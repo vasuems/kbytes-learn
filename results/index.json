@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:19:17.853Z",
+  "updatedAt": "2026-11-28T22:19:01.370Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -241,6 +241,14 @@
       "checkedAt": "2026-11-28T14:19:35.977Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.serialization.Serializable\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.serialization.json.Json\n       ^^^^^^^\n/tip/main.kt:3:2: error: cannot access 'typealias Serializable = Serializable': it is internal in file.\n@Serializable\n ^^^^^^^^^^^^\n/tip/main.kt:3:2: error: illegal annotation class 'Serializable'.\n@Serializable\n ^^^^^^^^^^^^\n/tip/main.kt:7:16: error: unresolved reference 'Json'.\n    val json = Json.encodeToString(person)\n               ^^^^\n/tip/main.kt:9:30: error: unresolved reference 'Json'.\n    val deserializedPerson = Json.decodeFromString<Person>(json)\n                             ^^^^\n"
+    },
+    "tips/kotlin/kotlinx-serialization-a3": {
+      "id": "b-db6b2badccf34f57",
+      "status": "failed",
+      "hash": "796b102bc6638234d0366c8911c70942971ccafa1063e69e8fd4e1a8aa4bb538",
+      "checkedAt": "2026-11-28T22:18:30.375Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.serialization.Serializable\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.serialization.json.Json\n       ^^^^^^^\n/tip/main.kt:3:2: error: cannot access 'typealias Serializable = Serializable': it is internal in file.\n@Serializable\n ^^^^^^^^^^^^\n/tip/main.kt:3:2: error: illegal annotation class 'Serializable'.\n@Serializable\n ^^^^^^^^^^^^\n/tip/main.kt:7:16: error: unresolved reference 'Json'.\n    val json = Json.encodeToString(user)\n               ^^^^\n/tip/main.kt:9:23: error: unresolved reference 'Json'.\n    val decodedUser = Json.decodeFromString<User>(json)\n                      ^^^^\n"
     },
     "tips/kotlin/lazy-initialization": {
       "id": "b-f904afabc2204de5",
