@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T16:18:51.564Z",
+  "updatedAt": "2026-11-28T17:18:50.787Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -729,6 +729,13 @@
       "hash": "9cc2636566c12aa9243fb7286137d9a3e6fddad0181de52f90ecc5add53fbe46",
       "checkedAt": "2026-11-16T20:18:07.373Z",
       "output": "Book: Rust"
+    },
+    "tips/rust/tuple-decomposition": {
+      "id": "b-35112c9a18f14dfa",
+      "status": "passed",
+      "hash": "b4d309ba0378c85905d236714768e11b6f1329f314b6f97a5c29e4b391c9aa1b",
+      "checkedAt": "2026-11-28T17:18:29.401Z",
+      "output": "x: 1, y: 2\nx: 2, y: 1"
     },
     "tips/rust/type-aliasing": {
       "id": "b-b8da2632d25f4ce0",
