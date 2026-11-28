@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:18:50.787Z",
+  "updatedAt": "2026-11-28T20:19:00.722Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -511,6 +511,13 @@
       "checkedAt": "2026-11-24T17:18:26.324Z",
       "output": "Using Cargo to manage dependencies\nAdded rand to project\nAdded serde to project"
     },
+    "tips/rust/enum-variants": {
+      "id": "b-3de1fd9f035344ec",
+      "status": "passed",
+      "hash": "4f71052aa97846a8c6659c49af36d047baf3e46bcc19a1fc4614c02317be9c6c",
+      "checkedAt": "2026-11-28T20:18:27.580Z",
+      "output": "Go"
+    },
     "tips/rust/error-handling": {
       "id": "b-cf77f2feb6f44447",
       "status": "passed",
@@ -831,6 +838,13 @@
       "hash": "7fddded4e925c0b3432782cccbaf020dc65320f8a91674e4aeeae79ec7d81601",
       "checkedAt": "2026-11-19T19:18:16.028Z",
       "output": "1|John\n2|Jane"
+    },
+    "tips/sql/schema-evolution-a2": {
+      "id": "b-bb856beed3b244a6",
+      "status": "passed",
+      "hash": "32a5f0ca60214bc4b5b17fd3c81aa185b8a4477f4ba4bc958f408ac368689677",
+      "checkedAt": "2026-11-28T20:18:40.620Z",
+      "output": "John|john@example.com|123-456-7890"
     },
     "tips/sql/select-with-where-a2": {
       "id": "b-ad3407f4a81d481f",
