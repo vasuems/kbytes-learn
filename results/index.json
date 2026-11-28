@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:18:32.326Z",
+  "updatedAt": "2026-11-28T16:18:51.564Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -432,6 +432,13 @@
       "hash": "67c41bd63ec73bbc0f1738b382871223a7470bc3c3bb6a5335e787494926680a",
       "checkedAt": "2026-11-22T01:18:23.737Z",
       "output": "error: disk full"
+    },
+    "tips/rust/array-indexing": {
+      "id": "b-09dcd754a1f441e5",
+      "status": "passed",
+      "hash": "1f4233fe10696d189ca103dbfbd681b49b30e58992b4bace0e059d10fecc01a8",
+      "checkedAt": "2026-11-28T16:18:20.037Z",
+      "output": "First score: 10\nLast score: 30"
     },
     "tips/rust/atomic-operations": {
       "id": "b-4535d7d5286e422a",
