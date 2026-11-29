@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:19:06.015Z",
+  "updatedAt": "2026-11-29T16:18:54.107Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -772,6 +772,13 @@
       "hash": "34b5caf13bd5a686707ea297a210b2a6bf560f6c3ef02d94c52c152a2a885d45",
       "checkedAt": "2026-11-25T08:18:33.894Z",
       "output": "main: 1\nthread: 2\nmain: 1"
+    },
+    "tips/rust/trait-boundaries": {
+      "id": "b-0cd26904704c43e8",
+      "status": "passed",
+      "hash": "ffbd8b3e949b15f0242381d460d86710f68579efdcac5099c7ebd1286c66c5dd",
+      "checkedAt": "2026-11-29T16:18:35.641Z",
+      "output": "Book"
     },
     "tips/rust/trait-objects-a2": {
       "id": "b-6367304e93dc46b8",
