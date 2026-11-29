@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T16:18:54.107Z",
+  "updatedAt": "2026-11-29T18:19:12.650Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -277,6 +277,13 @@
       "hash": "f04d24d51a3b2f06374b68e1881554df2a61fc764fa8e6967d8340d27c2f80df",
       "checkedAt": "2026-11-19T08:18:26.807Z",
       "output": "Vector(x=4, y=6)"
+    },
+    "tips/kotlin/paging-library": {
+      "id": "b-dc5a70c665274ed5",
+      "status": "passed",
+      "hash": "d43322c8505d7d0e4bd8e3a8090ba1cea94f2b2b925f9d541deb7a94b376afd1",
+      "checkedAt": "2026-11-29T18:18:46.575Z",
+      "output": "[1, 2]\n[3, 4]\n[5]"
     },
     "tips/kotlin/reified-types-a2": {
       "id": "b-08a42226869e4c1c",
