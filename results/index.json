@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:19:05.076Z",
+  "updatedAt": "2026-11-29T10:18:53.261Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -650,6 +650,13 @@
       "checkedAt": "2026-11-28T06:18:13.038Z",
       "output": "",
       "message": "Exit code 101\n\nthread 'main' (20) panicked at /tip/main.rs:5:59:\ncalled `Result::unwrap()` on an `Err` value: Os { code: 111, kind: ConnectionRefused, message: \"Connection refused\" }\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+    },
+    "tips/rust/operator-overloading": {
+      "id": "b-ec3d867008404d9f",
+      "status": "passed",
+      "hash": "7c8acca31ff78e83c653433a7094e57e0c1b8e394ff4f6a0dbb70b921b3d6cd2",
+      "checkedAt": "2026-11-29T10:18:31.792Z",
+      "output": "(4, 6)"
     },
     "tips/rust/option": {
       "id": "b-38471618cd3047b1",
