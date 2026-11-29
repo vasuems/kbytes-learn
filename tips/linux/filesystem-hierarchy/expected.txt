@@ -1,0 +1,3 @@
+Root directory: /
+Home directory: /home
+Temporary directory: /tmp
