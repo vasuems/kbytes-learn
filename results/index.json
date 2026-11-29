@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:18:53.261Z",
+  "updatedAt": "2026-11-29T11:19:39.077Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -130,6 +130,13 @@
       "hash": "a34ac7aa5efbaa0accf1ea046ac7475ba8eeb566c4b6360803384e83dd36c888",
       "checkedAt": "2026-11-12T03:46:54.688Z",
       "output": "Person[name=Alice, age=30]\nAlice\n30"
+    },
+    "tips/java/streams-with-filter-and-map-a3": {
+      "id": "b-1053d1f5edea4c90",
+      "status": "passed",
+      "hash": "bb6746198fda7b29da037792adcc558f28a76ed3e0fcbade47da968622ddcca8",
+      "checkedAt": "2026-11-29T11:19:14.309Z",
+      "output": "ALICE\nUsing streams:\nALICE"
     },
     "tips/java/switch-expressions": {
       "id": "b-e0b47203e75c40c2",
@@ -490,6 +497,13 @@
       "hash": "5b91f27dcf2cd0a2bae7990c81fb8101250aab142f584e22d0447a0382c8e90f",
       "checkedAt": "2026-11-17T04:18:24.556Z",
       "output": "Project setup with Cargo\nCreating my_project...\nProject created."
+    },
+    "tips/rust/closure-capturing": {
+      "id": "b-8ff1e07490104b43",
+      "status": "passed",
+      "hash": "c860cc3c867339376bbe7d38f02600a848c93f88c8d8bb00b70198c6cd2e7678",
+      "checkedAt": "2026-11-29T11:19:21.051Z",
+      "output": "15 + num = 15\n15 + num2 = 25"
     },
     "tips/rust/closures-a2": {
       "id": "b-a84a7772ae234653",
