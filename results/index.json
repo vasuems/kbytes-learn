@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T14:19:47.258Z",
+  "updatedAt": "2026-11-30T17:18:42.744Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -901,6 +901,13 @@
       "checkedAt": "2026-11-28T11:19:20.532Z",
       "output": "",
       "message": "Exit code 1\nIncomplete SQL statement at the end: CREATE TABLE users (id INTEGER, name TEXT, age INTEGER)\nINSERT INTO users VALUES\n"
+    },
+    "tips/sql/data-warehousing-concepts": {
+      "id": "b-0c77d533542f452b",
+      "status": "passed",
+      "hash": "c838542d4df3bc93cf43d767b1d1be296380b203f5371d690973c0cc42cf4f1c",
+      "checkedAt": "2026-11-30T17:18:26.811Z",
+      "output": "North|100|50\nSouth|200|100"
     },
     "tips/sql/database-backup": {
       "id": "b-a2381b200d404d2b",
