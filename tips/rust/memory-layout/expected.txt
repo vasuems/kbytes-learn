@@ -1,0 +1,2 @@
+Size of Data: 8
+Alignment of Data: 4
