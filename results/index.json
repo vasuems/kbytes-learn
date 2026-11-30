@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T22:18:26.076Z",
+  "updatedAt": "2026-11-30T01:19:02.233Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -567,6 +567,13 @@
       "hash": "1fd7888a831c57315877c8500b4ab4683c60db14e5550e12d43be291f130a836",
       "checkedAt": "2026-11-27T22:18:33.780Z",
       "output": "Hello, world!"
+    },
+    "tips/rust/function-annotations-a3": {
+      "id": "b-b2876002698b4d6b",
+      "status": "passed",
+      "hash": "c29324e5d89f07f7c0d8f5e168e43f89c159a9bfa8113109fca8a729d08856a4",
+      "checkedAt": "2026-11-30T01:18:40.770Z",
+      "output": "2 + 3 = 5"
     },
     "tips/rust/function-pointers": {
       "id": "b-c378de6348854049",
