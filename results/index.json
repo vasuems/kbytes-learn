@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T05:19:46.054Z",
+  "updatedAt": "2026-11-30T11:21:04.762Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -539,6 +539,13 @@
       "hash": "9576b484e9b320ad5193aca03270c3b54274374b4c8333a58580f1069e5ed922",
       "checkedAt": "2026-11-30T02:18:45.853Z",
       "output": "Array size: 10\nGreen"
+    },
+    "tips/rust/cross-compile": {
+      "id": "b-0090b0c6c4bf40a2",
+      "status": "passed",
+      "hash": "bcfeb20fc7eec72e80155464bdc1567eeb501152d2b27cbd7611865033bc8fc3",
+      "checkedAt": "2026-11-30T11:20:43.942Z",
+      "output": "Target: x86_64-unknown-linux-gnu\nResult: 5"
     },
     "tips/rust/deadlock-detection-a2": {
       "id": "b-5ef71d6d9c194fd5",
