@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T06:18:56.554Z",
+  "updatedAt": "2026-12-01T07:19:00.695Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -771,6 +771,13 @@
       "hash": "635f85f5b189dff97ea327a5d11c2e0e1411420f5ad67a339c8e91acfc256e12",
       "checkedAt": "2026-11-19T13:18:19.138Z",
       "output": "x is one"
+    },
+    "tips/rust/phantom-data-types": {
+      "id": "b-4ba1dcdc8c6247e2",
+      "status": "passed",
+      "hash": "3e2593467886425c429b575822a2cb91425767b6325632d9836ca74fbd1e4f0e",
+      "checkedAt": "2026-12-01T07:18:29.816Z",
+      "output": "MyType<i32>\nMyType<f64>"
     },
     "tips/rust/raw-pointers": {
       "id": "b-f28dd0cb81d94622",
