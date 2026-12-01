@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:19:27.633Z",
+  "updatedAt": "2026-12-01T09:18:46.334Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -588,6 +588,13 @@
       "hash": "b58732bf55edc557011e0611ca222f80fa7026f6ce7c634689afe3c61db30cdb",
       "checkedAt": "2026-11-24T17:18:26.324Z",
       "output": "Using Cargo to manage dependencies\nAdded rand to project\nAdded serde to project"
+    },
+    "tips/rust/drop-trait-implementation": {
+      "id": "b-855a11fe5d2e4d30",
+      "status": "passed",
+      "hash": "ff265d25270b4057ee23bbbf95dc71ef623fb1bfb5a51411d9e619791f74624d",
+      "checkedAt": "2026-12-01T09:18:25.615Z",
+      "output": "MyType created\nDropping my_type"
     },
     "tips/rust/enum-variants": {
       "id": "b-3de1fd9f035344ec",
