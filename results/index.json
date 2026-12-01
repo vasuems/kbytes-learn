@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T17:19:25.188Z",
+  "updatedAt": "2026-12-01T19:18:56.497Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -548,6 +548,13 @@
       "checkedAt": "2026-12-01T16:19:32.323Z",
       "output": "",
       "message": "Exit code 1\nerror[E0423]: cannot find function `println` in this scope\n --> /tip/main.rs:5:9\n  |\n5 |         println(\"y: {}\", y);\n  |         ^^^^^^^ not found in this scope\n  |\n  = note: a macro named `println` exists in another namespace\nhelp: use `!` to invoke the macro\n  |\n5 |         println!(\"y: {}\", y);\n  |                +\n\nerror[E0423]: cannot find function `println` in this scope\n  --> /tip/main.rs:10:9\n   |\n10 |         println(\"z: {}\", z);\n   |         ^^^^^^^ not found in this scope\n   |\n   = note: a macro named `println` exists in another namespace\nhelp: use `!` to invoke the macro\n   |\n10 |         println!(\"z: {}\", z);\n   |                +\n\nerror[E0423]: cannot find function `println` in this scope\n  --> /tip/main.rs:12:5\n   |\n12 |     println(\"x: {}\", x);\n   |     ^^^^^^^ not found in this scope\n   |\n   = note: a macro named `println` exists in another namespace\nhelp: use `!` to invoke the macro\n   |\n12 |     println!(\"x: {}\", x);\n   |            +\n\nerror: aborting due to 3 previous errors\n\nFor more information about this error, try `rustc --explain E0423`.\n"
+    },
+    "tips/rust/borrow-checker-rules-a3": {
+      "id": "b-61e989c33f5d4c59",
+      "status": "passed",
+      "hash": "50bdd7e9e6ccd8621db60c5264727cd2bd1e78a6cba1e74e9ddeadee33facbef",
+      "checkedAt": "2026-12-01T19:18:33.887Z",
+      "output": "y: 5\nx: 10"
     },
     "tips/rust/borrowing": {
       "id": "b-2518f076dce34a97",
