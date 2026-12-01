@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:19:58.075Z",
+  "updatedAt": "2026-12-01T06:18:56.554Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -218,6 +218,13 @@
       "hash": "3d94e6a4c35977e8b93ad6a59ecb8201a39e2bb4373304abddd87989431b344d",
       "checkedAt": "2026-11-23T02:18:25.361Z",
       "output": "21\n36"
+    },
+    "tips/kotlin/function-literals": {
+      "id": "b-7ce8810bed194205",
+      "status": "passed",
+      "hash": "c37a366a17df58ecbc074e8f9aa960af436f6e98394b05f06104cab111fc536b",
+      "checkedAt": "2026-12-01T06:18:28.820Z",
+      "output": "5\n6"
     },
     "tips/kotlin/higher-order-functions-a2": {
       "id": "b-c70f6a2674f8485b",
