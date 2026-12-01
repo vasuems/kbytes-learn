@@ -1,0 +1,2 @@
+MyType<i32>
+MyType<f64>
