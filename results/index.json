@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:19:00.695Z",
+  "updatedAt": "2026-12-01T08:19:27.633Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -123,6 +123,13 @@
       "hash": "473e80d55223efa52fcdcdebff56eda25270d8ed4651174a441c166dea4fced4",
       "checkedAt": "2026-11-12T08:18:08.651Z",
       "output": "John\n30"
+    },
+    "tips/java/optional-a2": {
+      "id": "b-1bd72072a7bb46b9",
+      "status": "passed",
+      "hash": "f436f8fb78e7637ad0f4f50de44e696dc7230f1c22c81fee9257413e426ec446",
+      "checkedAt": "2026-12-01T08:18:37.969Z",
+      "output": "true\nfalse\nHello\nDefault"
     },
     "tips/java/records": {
       "id": "b-94da599be0a34353",
@@ -270,6 +277,13 @@
       "hash": "aa42ab9cf3c5ef44434f3670ca47ff88f0315c870fe2f9aa519d7865eeaa05ac",
       "checkedAt": "2026-11-19T04:18:49.379Z",
       "output": "Before initialization\nExpensive setup done\nSetup result\nAfter initialization"
+    },
+    "tips/kotlin/local-functions": {
+      "id": "b-b107511c6c3f43ff",
+      "status": "passed",
+      "hash": "932d71bf4870bef842cfda183ca8a08f4b0917c4736307adc43993ab237a5128",
+      "checkedAt": "2026-12-01T08:18:49.012Z",
+      "output": "Score 1: 20\nScore 2: 40"
     },
     "tips/kotlin/object-expressions": {
       "id": "b-3dbe74f03e744973",
@@ -914,6 +928,13 @@
       "hash": "27280960e43a5aa164c4c3edc64906f59c8823ba93175267be68a7d5f7db1347",
       "checkedAt": "2026-11-15T02:18:13.867Z",
       "output": "[1, 2]\n[1, 2, 3]"
+    },
+    "tips/rust/zero-sized-types": {
+      "id": "b-2bad37440e3142ad",
+      "status": "passed",
+      "hash": "fd4d591ce3b09eb11c305019648cea3c7f8a26032e7221c5ea2a2e32fc38e014",
+      "checkedAt": "2026-12-01T08:18:56.241Z",
+      "output": "size of ZST: 0\nsize of NormalStruct: 4"
     },
     "tips/sql/common-table-expressions": {
       "id": "b-5842f3e653134813",
