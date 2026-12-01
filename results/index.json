@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T10:19:20.862Z",
+  "updatedAt": "2026-12-01T16:20:02.615Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -152,6 +152,14 @@
       "checkedAt": "2026-11-12T14:18:46.108Z",
       "output": "Tuesday"
     },
+    "tips/java/try-with-resources": {
+      "id": "b-47b6491ac6e44fc6",
+      "status": "failed",
+      "hash": "e2ce0227fd4125264c9ae2a2fc0bd37d086239ca137c14c04996dda064acad60",
+      "checkedAt": "2026-12-01T16:19:17.444Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/Main.java:3: error: unreported exception IOException; must be caught or declared to be thrown\n        try (var reader = new java.io.BufferedReader(\n                 ^\n  exception thrown from implicit call to close() on resource variable 'reader'\n/tip/Main.java:6: error: unreported exception IOException; must be caught or declared to be thrown\n            String line = reader.readLine();\n                                         ^\n2 errors\nerror: compilation failed\n"
+    },
     "tips/kotlin/data-classes": {
       "id": "b-aeff3388ebd54240",
       "status": "passed",
@@ -291,6 +299,13 @@
       "hash": "932d71bf4870bef842cfda183ca8a08f4b0917c4736307adc43993ab237a5128",
       "checkedAt": "2026-12-01T08:18:49.012Z",
       "output": "Score 1: 20\nScore 2: 40"
+    },
+    "tips/kotlin/nested-classes-a2": {
+      "id": "b-4d5fc6f5ae5d4dd6",
+      "status": "passed",
+      "hash": "916660a5676b19812bcd861b1ac5dc2d6a5f9aff828d1a469f5703a945cc8103",
+      "checkedAt": "2026-12-01T16:19:25.336Z",
+      "output": "Student is learning"
     },
     "tips/kotlin/object-expressions": {
       "id": "b-3dbe74f03e744973",
@@ -525,6 +540,14 @@
       "hash": "47244a2344a180772d295b3a4cd3ed2f0cfb9e7889574b59e45f2c1ce1bece97",
       "checkedAt": "2026-11-27T07:18:25.339Z",
       "output": "num: 5\nnum with bit set: 7"
+    },
+    "tips/rust/borrow-checker-rules-a2": {
+      "id": "b-7be7c2cf62674770",
+      "status": "failed",
+      "hash": "ea924788c2a752158c875ac368ac510a3e13397f993089eac7a08d6dabd5a4f9",
+      "checkedAt": "2026-12-01T16:19:32.323Z",
+      "output": "",
+      "message": "Exit code 1\nerror[E0423]: cannot find function `println` in this scope\n --> /tip/main.rs:5:9\n  |\n5 |         println(\"y: {}\", y);\n  |         ^^^^^^^ not found in this scope\n  |\n  = note: a macro named `println` exists in another namespace\nhelp: use `!` to invoke the macro\n  |\n5 |         println!(\"y: {}\", y);\n  |                +\n\nerror[E0423]: cannot find function `println` in this scope\n  --> /tip/main.rs:10:9\n   |\n10 |         println(\"z: {}\", z);\n   |         ^^^^^^^ not found in this scope\n   |\n   = note: a macro named `println` exists in another namespace\nhelp: use `!` to invoke the macro\n   |\n10 |         println!(\"z: {}\", z);\n   |                +\n\nerror[E0423]: cannot find function `println` in this scope\n  --> /tip/main.rs:12:5\n   |\n12 |     println(\"x: {}\", x);\n   |     ^^^^^^^ not found in this scope\n   |\n   = note: a macro named `println` exists in another namespace\nhelp: use `!` to invoke the macro\n   |\n12 |     println!(\"x: {}\", x);\n   |            +\n\nerror: aborting due to 3 previous errors\n\nFor more information about this error, try `rustc --explain E0423`.\n"
     },
     "tips/rust/borrowing": {
       "id": "b-2518f076dce34a97",
