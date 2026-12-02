@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T00:19:09.777Z",
+  "updatedAt": "2026-12-02T10:19:51.826Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -159,6 +159,13 @@
       "checkedAt": "2026-12-01T16:19:17.444Z",
       "output": "",
       "message": "Exit code 1\n/tip/Main.java:3: error: unreported exception IOException; must be caught or declared to be thrown\n        try (var reader = new java.io.BufferedReader(\n                 ^\n  exception thrown from implicit call to close() on resource variable 'reader'\n/tip/Main.java:6: error: unreported exception IOException; must be caught or declared to be thrown\n            String line = reader.readLine();\n                                         ^\n2 errors\nerror: compilation failed\n"
+    },
+    "tips/java/try-with-resources-a2": {
+      "id": "b-80ca9bd45e834c49",
+      "status": "passed",
+      "hash": "702f41836aefa636768d68b88ae9c5ef7c8ab8148f2091ff788874925705d5ce",
+      "checkedAt": "2026-12-02T10:19:15.485Z",
+      "output": "File closed"
     },
     "tips/kotlin/data-classes": {
       "id": "b-aeff3388ebd54240",
@@ -879,6 +886,14 @@
       "hash": "76a4f7092ab56b4acc85a8363b006b87d8ca09122e165fec5b58bdc2a8a5f152",
       "checkedAt": "2026-11-19T09:18:35.614Z",
       "output": "Box value: 5\nUnboxed value: 5"
+    },
+    "tips/rust/stack-overflow-handling-a3": {
+      "id": "b-f6def7f8723a4e2e",
+      "status": "failed",
+      "hash": "dbd11ec974e8b8d113aabdcdd471c0b999bdce29d9df71641d79139ebe840a1f",
+      "checkedAt": "2026-12-02T10:19:23.639Z",
+      "output": "Result: 1",
+      "message": "Output differs from expected.txt:\nResult: -1"
     },
     "tips/rust/static-variables": {
       "id": "b-51821504ea8c468e",
