@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T10:19:51.826Z",
+  "updatedAt": "2026-12-02T22:19:35.235Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -254,6 +254,13 @@
       "hash": "baf84f0a833825f552c5dec5d1b0926962d32ddcf85364201b8a993395795411",
       "checkedAt": "2026-11-22T07:18:28.226Z",
       "output": "Before\nHello\nAfter"
+    },
+    "tips/kotlin/inline-classes": {
+      "id": "b-5a22d0fb262d4272",
+      "status": "passed",
+      "hash": "98d681a633346e799ac60fd9f8ce564b444e4133744025b454467bbe1e76ff40",
+      "checkedAt": "2026-12-02T22:19:02.542Z",
+      "output": "secret"
     },
     "tips/kotlin/inline-functions-a2": {
       "id": "b-f62e5c1fea39482c",
