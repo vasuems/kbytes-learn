@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T21:37:48.019Z",
+  "updatedAt": "2026-12-02T00:19:09.777Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -726,6 +726,13 @@
       "checkedAt": "2026-11-21T15:18:23.937Z",
       "output": "Hello, world!\nHello, world!"
     },
+    "tips/rust/manually-drop-values": {
+      "id": "b-668bfe02c21a459b",
+      "status": "passed",
+      "hash": "2342cf458d746c49b9f0aa845ac58375c33ab8f928ba40cdf20ae3a4c94b0195",
+      "checkedAt": "2026-12-02T00:18:47.085Z",
+      "output": "before drop: hello\nafter drop"
+    },
     "tips/rust/match": {
       "id": "b-2809ad2790fd47b3",
       "status": "failed",
@@ -1030,6 +1037,13 @@
       "hash": "e41c4b9b8844144da706fa60359de8ae3913f6f8802d9ff511b6bc154548a687",
       "checkedAt": "2026-11-30T19:21:27.429Z",
       "output": "1|10.5\n2|20.0"
+    },
+    "tips/sql/graph-database-models": {
+      "id": "b-7046cd8d419145a7",
+      "status": "passed",
+      "hash": "0dab7c3d787d8f9d81dd96d4866ea82c46db96d88954835ad52b5a529c919a2c",
+      "checkedAt": "2026-12-02T00:18:58.947Z",
+      "output": "Alice knows Charlie"
     },
     "tips/sql/index-types-a3": {
       "id": "b-9edc50abab514d2c",
