@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T22:19:35.235Z",
+  "updatedAt": "2026-12-02T23:18:57.144Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -604,6 +604,13 @@
       "hash": "fc7128488bf89e32a9bdec0c635406942e791baf7ac2fa787340bd4493b19c06",
       "checkedAt": "2026-11-17T22:18:19.218Z",
       "output": "6\n8"
+    },
+    "tips/rust/concurrent-data-structures": {
+      "id": "b-8f54aa73188b4292",
+      "status": "passed",
+      "hash": "031919be60d2b77bd91475ef5dbe5c2eda648a6176db8f74a78edd52ee00862c",
+      "checkedAt": "2026-12-02T23:18:34.906Z",
+      "output": "Got lock\nReleased lock"
     },
     "tips/rust/conditional-compilation": {
       "id": "b-e997f7bf951e45b5",
