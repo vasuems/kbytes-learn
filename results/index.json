@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T15:19:41.912Z",
+  "updatedAt": "2026-12-03T19:19:43.353Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -188,6 +188,13 @@
       "checkedAt": "2026-12-03T15:18:57.078Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:3:51: error: unresolved reference 'KProperty'.\n    operator fun getValue(thisRef: Any, property: KProperty<*>): String {\n                                                  ^^^^^^^^^\n"
+    },
+    "tips/kotlin/delegated-properties-a3": {
+      "id": "b-ef5174dc6c3a4298",
+      "status": "passed",
+      "hash": "9bd1e56b26cc46c98b644f9b38ad2bd1511b6de52137c446d532bd847a48ff9a",
+      "checkedAt": "2026-12-03T19:19:06.365Z",
+      "output": "Hello, John!\nHello, John!"
     },
     "tips/kotlin/extension-functions": {
       "id": "b-4789e8afb3bb4d00",
