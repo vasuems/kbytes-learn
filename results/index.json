@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T09:18:58.584Z",
+  "updatedAt": "2026-12-03T10:19:20.194Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -408,6 +408,13 @@
       "checkedAt": "2026-11-26T11:18:27.800Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.flow.*\n       ^^^^^^^\n/tip/main.kt:5:17: error: unresolved reference 'CoroutineScope'.\n    val scope = CoroutineScope(Dispatchers.Default)\n                ^^^^^^^^^^^^^^\n/tip/main.kt:5:32: error: unresolved reference 'Dispatchers'.\n    val scope = CoroutineScope(Dispatchers.Default)\n                               ^^^^^^^^^^^\n/tip/main.kt:6:22: error: unresolved reference 'MutableSharedFlow'.\n    val sharedFlow = MutableSharedFlow<Int>()\n                     ^^^^^^^^^^^^^^^^^\n/tip/main.kt:8:18: error: unresolved reference 'collect'.\n    scope.launch {\n                 ^\n/tip/main.kt:9:30: error: cannot infer type for this parameter. Please specify it explicitly.\n        sharedFlow.collect { value -> println(\"Collector 1: $value\") }\n                             ^^^^^\n/tip/main.kt:11:18: error: unresolved reference 'collect'.\n    scope.launch {\n                 ^\n/tip/main.kt:12:30: error: cannot infer type for this parameter. Please specify it explicitly.\n        sharedFlow.collect { value -> println(\"Collector 2: $value\") }\n                             ^^^^^\n/tip/main.kt:15:18: error: unresolved reference 'emit'.\n    scope.launch {\n                 ^\n"
+    },
+    "tips/kotlin/star-projections": {
+      "id": "b-84b558b7da374cf3",
+      "status": "passed",
+      "hash": "f45b7e4feaac9e6ca444e41ddfb9d21bb8db0a6250a4a4bc1e23eb8a6dedfc80",
+      "checkedAt": "2026-12-03T10:18:45.130Z",
+      "output": "[1, a, 2.0]\n[a, b]"
     },
     "tips/kotlin/string-templates": {
       "id": "b-772f0429f3d34026",
@@ -886,6 +893,13 @@
       "checkedAt": "2026-11-13T18:18:45.173Z",
       "output": "",
       "message": "Exit code 1\nerror[E0423]: cannot find function `println` in this scope\n --> /tip/main.rs:8:20\n  |\n8 |         Ok(age) => println(\"You are {}\", age),\n  |                    ^^^^^^^ not found in this scope\n  |\n  = note: a macro named `println` exists in another namespace\nhelp: use `!` to invoke the macro\n  |\n8 |         Ok(age) => println!(\"You are {}\", age),\n  |                           +\n\nerror[E0423]: cannot find function `println` in this scope\n --> /tip/main.rs:9:19\n  |\n9 |         Err(e) => println(\"Error: {}\", e),\n  |                   ^^^^^^^ not found in this scope\n  |\n  = note: a macro named `println` exists in another namespace\nhelp: use `!` to invoke the macro\n  |\n9 |         Err(e) => println!(\"Error: {}\", e),\n  |                          +\n\nerror[E0423]: cannot find function `println` in this scope\n  --> /tip/main.rs:14:20\n   |\n14 |         Ok(age) => println(\"You are {}\", age),\n   |                    ^^^^^^^ not found in this scope\n   |\n   = note: a macro named `println` exists in another namespace\nhelp: use `!` to invoke the macro\n   |\n14 |         Ok(age) => println!(\"You are {}\", age),\n   |                           +\n\nerror[E0423]: cannot find function `println` in this scope\n  --> /tip/main.rs:15:19\n   |\n15 |         Err(e) => println(\"Error: {}\", e),\n   |                   ^^^^^^^ not found in this scope\n   |\n   = note: a macro named `println` exists in another namespace\nhelp: use `!` to invoke the macro\n   |\n15 |         Err(e) => println!(\"Error: {}\", e),\n   |                          +\n\nerror: aborting due to 4 previous errors\n\nFor more information about this error, try `rustc --explain E0423`.\n"
+    },
+    "tips/rust/runtime-configuration": {
+      "id": "b-1600e9e2e2234def",
+      "status": "passed",
+      "hash": "bba77104840a56cc4255da886eb545bc33f8c2dadf23d2e9171165e2bfaca880",
+      "checkedAt": "2026-12-03T10:18:59.774Z",
+      "output": "Release mode"
     },
     "tips/rust/slice-iteration": {
       "id": "b-6a86da1bfa1d4e53",
