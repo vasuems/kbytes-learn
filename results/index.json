@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:19:20.194Z",
+  "updatedAt": "2026-12-03T11:19:01.605Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -482,6 +482,13 @@
       "checkedAt": "2026-11-23T16:18:14.448Z",
       "output": "/home/user"
     },
+    "tips/linux/ext4-filesystem-a3": {
+      "id": "b-f2cbbe42be5e41a2",
+      "status": "passed",
+      "hash": "105ffe1b6d8023d37e52ae2acb20d21ed84ad357b003533b84ff2fa76146d55b",
+      "checkedAt": "2026-12-03T11:18:27.345Z",
+      "output": "ext4 features:\njournaling\nfast recovery\nlarge file support"
+    },
     "tips/linux/file-descriptors": {
       "id": "b-29e09585fedb42ab",
       "status": "passed",
@@ -871,6 +878,13 @@
       "hash": "3e2593467886425c429b575822a2cb91425767b6325632d9836ca74fbd1e4f0e",
       "checkedAt": "2026-12-01T07:18:29.816Z",
       "output": "MyType<i32>\nMyType<f64>"
+    },
+    "tips/rust/platform-specific-code": {
+      "id": "b-f844a362310b4645",
+      "status": "passed",
+      "hash": "89514c7bec9e95458dbc25fd85151e2cd79cdb84232fb6bafd61f34fda4767b8",
+      "checkedAt": "2026-12-03T11:18:30.726Z",
+      "output": "Running on Linux"
     },
     "tips/rust/raw-pointers": {
       "id": "b-f28dd0cb81d94622",
