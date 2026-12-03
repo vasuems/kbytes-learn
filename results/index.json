@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:19:01.605Z",
+  "updatedAt": "2026-12-03T15:19:41.912Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -180,6 +180,14 @@
       "hash": "a8dc261b3177bfd9d6f4c8db185b858d1c2389e6e3ea78d734dd2e4fe0b756ef",
       "checkedAt": "2026-11-19T01:18:14.366Z",
       "output": "Hello, John!\nHi, Jane!"
+    },
+    "tips/kotlin/delegated-properties": {
+      "id": "b-01edb8e373884d8c",
+      "status": "failed",
+      "hash": "1fc7f2e258b3f543cc5d95b9d14f9a85f01bb57e6c2b412555ee4a7550c2fde1",
+      "checkedAt": "2026-12-03T15:18:57.078Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:3:51: error: unresolved reference 'KProperty'.\n    operator fun getValue(thisRef: Any, property: KProperty<*>): String {\n                                                  ^^^^^^^^^\n"
     },
     "tips/kotlin/extension-functions": {
       "id": "b-4789e8afb3bb4d00",
@@ -526,6 +534,13 @@
       "checkedAt": "2026-11-24T23:18:26.509Z",
       "output": "file1 and file2 are the same file\nYes"
     },
+    "tips/linux/linux-syscall-table-a2": {
+      "id": "b-9fd1a04cecac4bbe",
+      "status": "passed",
+      "hash": "59bb035c2f769fd34a012226568810566c7a0ec0452b94af747f0bf62dab1790",
+      "checkedAt": "2026-12-03T15:19:08.416Z",
+      "output": "System calls:\nopen, read, write\nExample:\nopen file.txt\nread file.txt\nwrite file.txt"
+    },
     "tips/linux/system-logging": {
       "id": "b-978e17baf80548cd",
       "status": "passed",
@@ -667,6 +682,13 @@
       "hash": "ff265d25270b4057ee23bbbf95dc71ef623fb1bfb5a51411d9e619791f74624d",
       "checkedAt": "2026-12-01T09:18:25.615Z",
       "output": "MyType created\nDropping my_type"
+    },
+    "tips/rust/dynamic-dispatch-a2": {
+      "id": "b-604682da7c454534",
+      "status": "passed",
+      "hash": "f55dcc93b4834214864cc6561914ce77cfd2f521c6536a63fbe98d0e5c57109a",
+      "checkedAt": "2026-12-03T15:19:10.578Z",
+      "output": "Woof\nMeow"
     },
     "tips/rust/enum-variants": {
       "id": "b-3de1fd9f035344ec",
