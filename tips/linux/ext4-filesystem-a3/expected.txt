@@ -1,0 +1,4 @@
+ext4 features:
+journaling
+fast recovery
+large file support
