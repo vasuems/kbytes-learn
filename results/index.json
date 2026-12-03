@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:19:43.353Z",
+  "updatedAt": "2026-12-03T22:18:58.519Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -612,6 +612,14 @@
       "hash": "b6f9cc381305abe38f551af10398f140bfc3fbcf7b69cf93509f2875afd53e98",
       "checkedAt": "2026-11-13T01:18:06.311Z",
       "output": "The length of 'hello' is 5."
+    },
+    "tips/rust/box-syntax-a3": {
+      "id": "b-063d326c5db8453f",
+      "status": "failed",
+      "hash": "6df866b5463d66ff32111021cc377b2c70b65b41f5799ff58c7f5f520a55f893",
+      "checkedAt": "2026-12-03T22:18:29.510Z",
+      "output": "Box: 0x560d21b1fd60\nValue: 5",
+      "message": "Output differs from expected.txt:\nBox: 0x...\nValue: 5"
     },
     "tips/rust/callback-functions-a2": {
       "id": "b-1a494880a00541d5",
