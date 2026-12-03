@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:44:07.405Z",
+  "updatedAt": "2026-12-03T09:18:58.584Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -929,6 +929,13 @@
       "hash": "ad0fe4bb1bd97d7055f5201a4a0b73fbd28a39681ebd9afab4907f2d15a9ec27",
       "checkedAt": "2026-11-28T21:18:46.405Z",
       "output": "Name: John, Age: 30"
+    },
+    "tips/rust/task-management-a2": {
+      "id": "b-1f46bea811ed4d0a",
+      "status": "passed",
+      "hash": "233a722c82379e067d91f145f41ec204f8261d0ec85dd8040460e39b91140efb",
+      "checkedAt": "2026-12-03T09:18:34.069Z",
+      "output": "Task: Buy milk, Done: false\nTask: Walk dog, Done: true"
     },
     "tips/rust/thread-local-storage-a2": {
       "id": "b-a3bf29bf7f8a4b0c",
