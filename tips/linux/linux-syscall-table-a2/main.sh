@@ -1,0 +1,6 @@
+echo 'System calls:'
+echo 'open, read, write'
+echo 'Example:'
+echo 'open file.txt'
+echo 'read file.txt'
+echo 'write file.txt'

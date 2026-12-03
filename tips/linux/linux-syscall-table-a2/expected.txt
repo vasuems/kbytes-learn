@@ -1,0 +1,6 @@
+System calls:
+open, read, write
+Example:
+open file.txt
+read file.txt
+write file.txt
