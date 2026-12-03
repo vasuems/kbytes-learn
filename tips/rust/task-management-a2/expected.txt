@@ -1,0 +1,2 @@
+Task: Buy milk, Done: false
+Task: Walk dog, Done: true
