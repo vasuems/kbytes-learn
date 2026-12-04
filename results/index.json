@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:19:20.327Z",
+  "updatedAt": "2026-12-04T23:19:08.251Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1029,6 +1029,14 @@
       "hash": "ad0fe4bb1bd97d7055f5201a4a0b73fbd28a39681ebd9afab4907f2d15a9ec27",
       "checkedAt": "2026-11-28T21:18:46.405Z",
       "output": "Name: John, Age: 30"
+    },
+    "tips/rust/sync-primitive-types": {
+      "id": "b-e376645d234145fc",
+      "status": "failed",
+      "hash": "a33e4fc16630d31518cf1c13a19c2857754478cb5c5a3782aee7bc07ace0ce30",
+      "checkedAt": "2026-12-04T23:18:34.217Z",
+      "output": "Thread 0: 10",
+      "message": "Output differs from expected.txt:\nThread 0: 10\nThread 1: 10"
     },
     "tips/rust/task-management-a2": {
       "id": "b-1f46bea811ed4d0a",
