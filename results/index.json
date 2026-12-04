@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T05:18:57.608Z",
+  "updatedAt": "2026-12-04T09:19:01.255Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -641,6 +641,13 @@
       "hash": "5b91f27dcf2cd0a2bae7990c81fb8101250aab142f584e22d0447a0382c8e90f",
       "checkedAt": "2026-11-17T04:18:24.556Z",
       "output": "Project setup with Cargo\nCreating my_project...\nProject created."
+    },
+    "tips/rust/cell-type-basics-a2": {
+      "id": "b-8fe468e2a4db4705",
+      "status": "passed",
+      "hash": "b8401216643972a211354926e91b13df7ae4d110f91a9e047daaa26e534a957d",
+      "checkedAt": "2026-12-04T09:18:41.256Z",
+      "output": "before: 5\nafter: 10"
     },
     "tips/rust/closure-capturing": {
       "id": "b-8ff1e07490104b43",
