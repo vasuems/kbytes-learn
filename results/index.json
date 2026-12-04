@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:19:01.255Z",
+  "updatedAt": "2026-12-04T21:19:14.734Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -458,6 +458,13 @@
       "hash": "73e06f237fd5ffc3cb0172a2fb96d2d848901b18776d994a01a5c4de0dba4899",
       "checkedAt": "2026-11-14T18:18:16.100Z",
       "output": "two\nother"
+    },
+    "tips/linux/advanced-shell-scripting-a2": {
+      "id": "b-aa15f350612444d8",
+      "status": "passed",
+      "hash": "92f898ae83e2a77aa652c4340b846dc158a989e4fb59127fab45ac535a4a5cb4",
+      "checkedAt": "2026-12-04T21:18:48.155Z",
+      "output": "one"
     },
     "tips/linux/cd-a2": {
       "id": "b-43ad05a27a274758",
