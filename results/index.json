@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T04:36:19.816Z",
+  "updatedAt": "2026-12-04T05:18:57.608Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -943,6 +943,13 @@
       "hash": "d56996d0748d6c3c7c2443fbf1b8cdde6852c8998682cad95fcf8ba1018586fc",
       "checkedAt": "2026-11-22T22:18:23.511Z",
       "output": "3...\n2...\n1...\nBlast off!"
+    },
+    "tips/rust/ref-cell-interior-a2": {
+      "id": "b-f6bee9f7dba946b4",
+      "status": "passed",
+      "hash": "137c113ff2212f1d6dc5fb4ac2eb1944240e6de8ba3759be244e5ea404e4da6a",
+      "checkedAt": "2026-12-04T05:18:35.189Z",
+      "output": "before: 5\nafter: 10"
     },
     "tips/rust/result-and-the-operator": {
       "id": "b-537ee9cf83a844c8",
