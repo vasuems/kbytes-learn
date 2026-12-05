@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:19:08.251Z",
+  "updatedAt": "2026-12-05T01:19:09.603Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1038,6 +1038,13 @@
       "output": "Thread 0: 10",
       "message": "Output differs from expected.txt:\nThread 0: 10\nThread 1: 10"
     },
+    "tips/rust/sync-primitive-types-a2": {
+      "id": "b-2179909d554b4c9d",
+      "status": "passed",
+      "hash": "e47f1000ba1bb926c30aa770e7003aab27f149e3e2d9b9b100be19bd0cc1ee33",
+      "checkedAt": "2026-12-05T01:18:34.931Z",
+      "output": "Value: 10"
+    },
     "tips/rust/task-management-a2": {
       "id": "b-1f46bea811ed4d0a",
       "status": "passed",
@@ -1188,6 +1195,13 @@
       "hash": "0dab7c3d787d8f9d81dd96d4866ea82c46db96d88954835ad52b5a529c919a2c",
       "checkedAt": "2026-12-02T00:18:58.947Z",
       "output": "Alice knows Charlie"
+    },
+    "tips/sql/index-fragmentation-a2": {
+      "id": "b-3ae0e6e7ce4f48bc",
+      "status": "passed",
+      "hash": "16cbeb0c766f299b5b9448d77fb63b23f4c6d1e4c44082164eefb74dcf1fa566",
+      "checkedAt": "2026-12-05T01:18:45.781Z",
+      "output": "1|Book1\n2|Book2\n3|Book3\n4|Book4"
     },
     "tips/sql/index-types-a3": {
       "id": "b-9edc50abab514d2c",
