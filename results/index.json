@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:19:02.672Z",
+  "updatedAt": "2026-12-05T16:19:24.953Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1180,6 +1180,13 @@
       "hash": "fd4d591ce3b09eb11c305019648cea3c7f8a26032e7221c5ea2a2e32fc38e014",
       "checkedAt": "2026-12-01T08:18:56.241Z",
       "output": "size of ZST: 0\nsize of NormalStruct: 4"
+    },
+    "tips/sql/anomaly-detection-a2": {
+      "id": "b-d5b7d00bfaeb4994",
+      "status": "passed",
+      "hash": "0c02083052f245325d46e26d223ee70e4c02694b9e209a8abce5a7222db84e79",
+      "checkedAt": "2026-12-05T16:19:01.839Z",
+      "output": "1000"
     },
     "tips/sql/common-table-expressions": {
       "id": "b-5842f3e653134813",
