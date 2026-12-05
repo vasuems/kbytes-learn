@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T10:19:31.335Z",
+  "updatedAt": "2026-12-05T11:18:50.276Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -676,6 +676,14 @@
       "hash": "fc7128488bf89e32a9bdec0c635406942e791baf7ac2fa787340bd4493b19c06",
       "checkedAt": "2026-11-17T22:18:19.218Z",
       "output": "6\n8"
+    },
+    "tips/rust/concurrent-collections": {
+      "id": "b-328c132508784ce6",
+      "status": "failed",
+      "hash": "8db5f50720a95eeb0284ac670fcff5a9e8b665ded578cdd03ed07472b4889ace",
+      "checkedAt": "2026-12-05T11:18:25.289Z",
+      "output": "",
+      "message": "Exit code 1\nerror[E0423]: cannot find function `println` in this scope\n  --> /tip/main.rs:12:5\n   |\n12 |     println(\"{:?}\", data);\n   |     ^^^^^^^ not found in this scope\n   |\n   = note: a macro named `println` exists in another namespace\nhelp: use `!` to invoke the macro\n   |\n12 |     println!(\"{:?}\", data);\n   |            +\n\nerror: aborting due to 1 previous error\n\nFor more information about this error, try `rustc --explain E0423`.\n"
     },
     "tips/rust/concurrent-data-structures": {
       "id": "b-8f54aa73188b4292",
