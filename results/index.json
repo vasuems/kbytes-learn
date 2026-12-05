@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:19:19.037Z",
+  "updatedAt": "2026-12-05T10:19:31.335Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -151,6 +151,13 @@
       "hash": "d0abf5667b76801a539d58777709bf43b019b318d79be5957f0acda72879d556",
       "checkedAt": "2026-11-12T14:18:46.108Z",
       "output": "Tuesday"
+    },
+    "tips/java/text-blocks-a3": {
+      "id": "b-b32d238ce7a5415b",
+      "status": "passed",
+      "hash": "8da77112377108bf912257150e4927b09502cab0e428f2b453fc1baf72828004",
+      "checkedAt": "2026-12-05T10:18:55.292Z",
+      "output": "Roses are red,\nViolets are blue\nRoses are red,\nViolets are blue"
     },
     "tips/java/try-with-resources": {
       "id": "b-47b6491ac6e44fc6",
@@ -914,6 +921,13 @@
       "checkedAt": "2026-11-12T03:47:04.976Z",
       "output": "t: hello"
     },
+    "tips/rust/parallel-algorithm": {
+      "id": "b-ae64d71e1bef4715",
+      "status": "passed",
+      "hash": "ea8d079acfa1ae2ac8f5392e8b65069c3ac8e6f48d4b81a3567a31056cc344ca",
+      "checkedAt": "2026-12-05T10:19:05.440Z",
+      "output": "Task started\nTask finished\nMain thread finished"
+    },
     "tips/rust/path-manipulation": {
       "id": "b-07f7834fffb24c54",
       "status": "failed",
@@ -1158,6 +1172,13 @@
       "hash": "24271a4734705ab36fc6df406b8c698937fb98120057542785b47fc487c450c4",
       "checkedAt": "2026-11-21T16:18:24.912Z",
       "output": "2023-10|450"
+    },
+    "tips/sql/data-redundancy": {
+      "id": "b-c3ab234727d444f6",
+      "status": "passed",
+      "hash": "649b109fab91ac1dcd70ebe9b315b75d5f27d4ed586cd889f15b2f96f4beb18a",
+      "checkedAt": "2026-12-05T10:19:16.864Z",
+      "output": "Alice|123 Maple Street\nBob|456 Oak Avenue"
     },
     "tips/sql/data-typing": {
       "id": "b-915dfd5bc5d44d85",
