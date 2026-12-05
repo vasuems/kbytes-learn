@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:18:47.462Z",
+  "updatedAt": "2026-12-05T22:18:48.988Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -727,6 +727,13 @@
       "hash": "bcfeb20fc7eec72e80155464bdc1567eeb501152d2b27cbd7611865033bc8fc3",
       "checkedAt": "2026-11-30T11:20:43.942Z",
       "output": "Target: x86_64-unknown-linux-gnu\nResult: 5"
+    },
+    "tips/rust/data-alignment-basics": {
+      "id": "b-882eef767a954cb6",
+      "status": "passed",
+      "hash": "0f7a6f20ac9f6c2bec0261c2444490bf3e5d11cb7d101aec44a260b7525d631e",
+      "checkedAt": "2026-12-05T22:18:27.384Z",
+      "output": "align_of S: 4\nalign_of T: 4"
     },
     "tips/rust/deadlock-detection-a2": {
       "id": "b-5ef71d6d9c194fd5",
