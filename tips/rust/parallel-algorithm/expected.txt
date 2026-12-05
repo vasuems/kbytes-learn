@@ -1,0 +1,3 @@
+Task started
+Task finished
+Main thread finished
