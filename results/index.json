@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:19:09.603Z",
+  "updatedAt": "2026-12-05T02:19:19.037Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -986,6 +986,13 @@
       "hash": "bba77104840a56cc4255da886eb545bc33f8c2dadf23d2e9171165e2bfaca880",
       "checkedAt": "2026-12-03T10:18:59.774Z",
       "output": "Release mode"
+    },
+    "tips/rust/send-trait-implementation": {
+      "id": "b-9f9ac656225640d0",
+      "status": "passed",
+      "hash": "65dbc37d25cb4db5c076a24890c6c7ef9d873d6cd11911c2000ba3e10b5be9db",
+      "checkedAt": "2026-12-05T02:18:56.898Z",
+      "output": "5"
     },
     "tips/rust/slice-iteration": {
       "id": "b-6a86da1bfa1d4e53",
