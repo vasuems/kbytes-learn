@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:18:53.523Z",
+  "updatedAt": "2026-12-05T20:18:47.462Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -554,6 +554,14 @@
       "hash": "9eb605d1bdff83cbf449ad4f72c540244ce52f60c6cfddd7d61ce19184f5993e",
       "checkedAt": "2026-11-24T23:18:26.509Z",
       "output": "file1 and file2 are the same file\nYes"
+    },
+    "tips/linux/inode-management": {
+      "id": "b-bc25d04776274c87",
+      "status": "failed",
+      "hash": "41c78b682441fee02514df80b6f78022ab98a48888db3f3d8e0c255411997b85",
+      "checkedAt": "2026-12-05T20:18:27.920Z",
+      "output": "",
+      "message": "Exit code 2\ndu: cannot access '*': No such file or directory\n/tip/main.sh: line 2: syntax error near unexpected token `|'\n/tip/main.sh: line 2: `| sort -h -r '\n"
     },
     "tips/linux/linux-syscall-table-a2": {
       "id": "b-9fd1a04cecac4bbe",
@@ -1217,6 +1225,13 @@
       "checkedAt": "2026-11-28T11:19:20.532Z",
       "output": "",
       "message": "Exit code 1\nIncomplete SQL statement at the end: CREATE TABLE users (id INTEGER, name TEXT, age INTEGER)\nINSERT INTO users VALUES\n"
+    },
+    "tips/sql/data-validation-rules-a3": {
+      "id": "b-032c4547067e41a8",
+      "status": "passed",
+      "hash": "c5fec2630acb1090b4be10caa23999ffd00c4ffeba45b803c56014e42d6085f8",
+      "checkedAt": "2026-12-05T20:18:30.711Z",
+      "output": "10.99"
     },
     "tips/sql/data-warehousing-concepts": {
       "id": "b-0c77d533542f452b",
