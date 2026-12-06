@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T12:19:02.682Z",
+  "updatedAt": "2026-12-06T14:19:26.396Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1375,6 +1375,13 @@
       "checkedAt": "2026-12-06T12:18:45.777Z",
       "output": "",
       "message": "Exit code 1\nIncomplete SQL statement at the end: CREATE TABLE products (price INT)\nINSERT INTO products VALUES (5)\nINSERT INTO pr\n"
+    },
+    "tips/sql/range-based-queries-a2": {
+      "id": "b-9aa988cda84e45ad",
+      "status": "passed",
+      "hash": "32a2715563931f2fd7a7a394511294d4046c6a2a9c63974fb647262a9c80a3a1",
+      "checkedAt": "2026-12-06T14:19:09.848Z",
+      "output": "15"
     },
     "tips/sql/referential-integrity-a3": {
       "id": "b-141cc76d19e24fe3",
