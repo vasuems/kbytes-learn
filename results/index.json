@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T09:19:11.227Z",
+  "updatedAt": "2026-12-06T10:19:42.227Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -116,6 +116,13 @@
       "hash": "6077b46d104f571cb005fcd88649bdfdc1b4feb9eb1e71073c25fb3976a91d98",
       "checkedAt": "2026-11-28T01:18:54.404Z",
       "output": "True\nFalse"
+    },
+    "tips/java/equals-vs": {
+      "id": "b-c258f3f9a7664e78",
+      "status": "passed",
+      "hash": "7e751e31f789686414c0a5c9280cf8931bfc5f660c458510f3b8357702af1a0d",
+      "checkedAt": "2026-12-06T10:19:14.520Z",
+      "output": "false\ntrue"
     },
     "tips/java/local-variable-type-inference-with-var": {
       "id": "b-bbb95417fc4943fc",
@@ -269,6 +276,13 @@
       "hash": "3d94e6a4c35977e8b93ad6a59ecb8201a39e2bb4373304abddd87989431b344d",
       "checkedAt": "2026-11-23T02:18:25.361Z",
       "output": "21\n36"
+    },
+    "tips/kotlin/function-interfaces": {
+      "id": "b-32fd7e98ea6c45e1",
+      "status": "passed",
+      "hash": "44be48a8f4784b8f076eca7b65265c762dde0bccf19811a222171193a5f320ea",
+      "checkedAt": "2026-12-06T10:19:24.376Z",
+      "output": "Button clicked"
     },
     "tips/kotlin/function-literals": {
       "id": "b-7ce8810bed194205",
