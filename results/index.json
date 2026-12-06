@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T14:19:26.396Z",
+  "updatedAt": "2026-12-06T15:19:17.427Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -734,6 +734,14 @@
       "hash": "031919be60d2b77bd91475ef5dbe5c2eda648a6176db8f74a78edd52ee00862c",
       "checkedAt": "2026-12-02T23:18:34.906Z",
       "output": "Got lock\nReleased lock"
+    },
+    "tips/rust/concurrent-graph-a3": {
+      "id": "b-d725de02cd6c47c0",
+      "status": "failed",
+      "hash": "c540acae143e43cd2237c8ebe9084e73dd168c8b4a5748094237915642f9971d",
+      "checkedAt": "2026-12-06T15:18:44.010Z",
+      "output": "",
+      "message": "Exit code 1\nerror[E0382]: use of moved value: `tx`\n  --> /tip/main.rs:9:33\n   |\n 5 |     let (tx, rx) = mpsc::channel();\n   |          -- move occurs because `tx` has type `std::sync::mpsc::Sender<&str>`, which does not implement the `Copy` trait\n 6 |     let handle = thread::spawn(move || {\n   |                                ------- value moved into closure here\n 7 |         tx.send(\"Route 1\").unwrap();\n   |         -- variable moved due to use in closure\n 8 |     });\n 9 |     let handle2 = thread::spawn(move || {\n   |                                 ^^^^^^^ value used here after move\n10 |         tx.send(\"Route 2\").unwrap();\n   |         -- use occurs due to use in closure\n   |\nhelp: consider cloning the value before moving it into the closure\n   |\n 6 ~     let value = tx.clone();\n 7 ~     let handle = thread::spawn(move || {\n 8 ~         value.send(\"Route 1\").unwrap();\n   |\n\nerror: aborting due to 1 previous error\n\nFor more information about this error, try `rustc --explain E0382`.\n"
     },
     "tips/rust/conditional-compilation": {
       "id": "b-e997f7bf951e45b5",
