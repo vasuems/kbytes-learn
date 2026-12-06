@@ -1,0 +1,5 @@
+CREATE TABLE products (price INT);
+INSERT INTO products VALUES (5);
+INSERT INTO products VALUES (15);
+INSERT INTO products VALUES (25);
+SELECT * FROM products WHERE price BETWEEN 10 AND 20;
