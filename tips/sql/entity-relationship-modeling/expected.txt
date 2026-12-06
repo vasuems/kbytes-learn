@@ -1,0 +1,3 @@
+Alice is enrolled in Math
+Alice is enrolled in Science
+Bob is enrolled in Math
