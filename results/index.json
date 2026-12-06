@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:19:06.583Z",
+  "updatedAt": "2026-12-06T04:19:09.418Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1268,6 +1268,13 @@
       "checkedAt": "2026-11-25T09:18:31.357Z",
       "output": "300",
       "message": "Output differs from expected.txt:\n300.00"
+    },
+    "tips/sql/entity-relationship-modeling": {
+      "id": "b-a1adad8448ba46ab",
+      "status": "passed",
+      "hash": "8a47eb5848e53d4de24f8931e0296a28fb06d861967163609dcea2f338633642",
+      "checkedAt": "2026-12-06T04:18:51.108Z",
+      "output": "Alice is enrolled in Math\nAlice is enrolled in Science\nBob is enrolled in Math"
     },
     "tips/sql/etl-process-basics": {
       "id": "b-3b91450b96984eac",
