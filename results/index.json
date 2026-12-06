@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T19:19:39.246Z",
+  "updatedAt": "2026-12-06T22:19:31.215Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -202,6 +202,14 @@
       "checkedAt": "2026-12-06T19:19:12.391Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.flow.*\n       ^^^^^^^\n/tip/main.kt:5:5: error: unresolved reference 'runBlocking'.\n    runBlocking {\n    ^^^^^^^^^^^\n/tip/main.kt:5:17: error: unresolved reference 'collect'.\n    runBlocking {\n                ^\n/tip/main.kt:6:9: error: unresolved reference 'flow'.\n        flow {\n        ^^^^\n/tip/main.kt:6:14: error: unresolved reference 'emit'.\n        flow {\n             ^\n/tip/main.kt:7:13: error: unresolved reference 'emit'.\n            emit(1)\n            ^^^^\n/tip/main.kt:8:13: error: unresolved reference 'delay'.\n            delay(100)\n            ^^^^^\n/tip/main.kt:9:13: error: unresolved reference 'emit'.\n            emit(2)\n            ^^^^\n/tip/main.kt:10:21: error: cannot infer type for this parameter. Please specify it explicitly.\n        }.collect { value -> println(value) }\n                    ^^^^^\n"
+    },
+    "tips/kotlin/coroutine-flows-a2": {
+      "id": "b-d543bfe1610e4c0e",
+      "status": "failed",
+      "hash": "63c742172ce5f8272a4e5a3c786bc8a901b1378244eb55b4837a71826812aea2",
+      "checkedAt": "2026-12-06T22:19:06.340Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.flow.*\n       ^^^^^^^\n/tip/main.kt:5:5: error: unresolved reference 'runBlocking'.\n    runBlocking {\n    ^^^^^^^^^^^\n/tip/main.kt:5:17: error: unresolved reference 'collect'.\n    runBlocking {\n                ^\n/tip/main.kt:6:9: error: unresolved reference 'flow'.\n        flow {\n        ^^^^\n/tip/main.kt:6:14: error: unresolved reference 'emit'.\n        flow {\n             ^\n/tip/main.kt:7:13: error: unresolved reference 'emit'.\n            emit(1)\n            ^^^^\n/tip/main.kt:8:13: error: unresolved reference 'emit'.\n            emit(2)\n            ^^^^\n/tip/main.kt:9:13: error: unresolved reference 'emit'.\n            emit(3)\n            ^^^^\n/tip/main.kt:10:21: error: cannot infer type for this parameter. Please specify it explicitly.\n        }.collect { value -> \n                    ^^^^^\n"
     },
     "tips/kotlin/data-classes": {
       "id": "b-aeff3388ebd54240",
