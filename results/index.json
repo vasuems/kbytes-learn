@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:19:09.418Z",
+  "updatedAt": "2026-12-06T09:19:11.227Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -144,6 +144,13 @@
       "hash": "bb6746198fda7b29da037792adcc558f28a76ed3e0fcbade47da968622ddcca8",
       "checkedAt": "2026-11-29T11:19:14.309Z",
       "output": "ALICE\nUsing streams:\nALICE"
+    },
+    "tips/java/stringbuilder": {
+      "id": "b-d45496f0bd0141ee",
+      "status": "passed",
+      "hash": "12d0179455de4ea906afcede9037f444b5dd79a835a60b828318dcb464e798ee",
+      "checkedAt": "2026-12-06T09:18:42.616Z",
+      "output": "Hello World\nHello World"
     },
     "tips/java/switch-expressions": {
       "id": "b-e0b47203e75c40c2",
@@ -964,6 +971,14 @@
       "hash": "ea8d079acfa1ae2ac8f5392e8b65069c3ac8e6f48d4b81a3567a31056cc344ca",
       "checkedAt": "2026-12-05T10:19:05.440Z",
       "output": "Task started\nTask finished\nMain thread finished"
+    },
+    "tips/rust/parallel-reduction": {
+      "id": "b-b1df23526b804c7f",
+      "status": "failed",
+      "hash": "50c4c1b886a1ee8c01d08c24299d3bfb9bb3cdafd0b98cf86ef6fc82c1d9d4e7",
+      "checkedAt": "2026-12-06T09:18:51.241Z",
+      "output": "",
+      "message": "Exit code 1\nerror[E0433]: cannot find module or crate `rayon` in this scope\n --> /tip/main.rs:1:5\n  |\n1 | use rayon::prelude::*;\n  |     ^^^^^ use of unresolved module or unlinked crate `rayon`\n  |\n  = help: you might be missing a crate named `rayon`\n\nerror[E0599]: no method named `into_par_iter` found for struct `Vec<{integer}>` in the current scope\n --> /tip/main.rs:5:23\n  |\n5 |     let sum = numbers.into_par_iter().sum::<i32>();\n  |                       ^^^^^^^^^^^^^\n  |\nhelp: there is a method `into_iter` with a similar name\n  |\n5 -     let sum = numbers.into_par_iter().sum::<i32>();\n5 +     let sum = numbers.into_iter().sum::<i32>();\n  |\n\nerror: aborting due to 2 previous errors\n\nSome errors have detailed explanations: E0433, E0599.\nFor more information about an error, try `rustc --explain E0433`.\n"
     },
     "tips/rust/path-manipulation": {
       "id": "b-07f7834fffb24c54",
