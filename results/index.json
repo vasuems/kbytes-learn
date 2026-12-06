@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:19:12.537Z",
+  "updatedAt": "2026-12-06T03:19:06.583Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1331,6 +1331,12 @@
       "hash": "8446cf50b8cdcacda161d6f42231eed53da330ce0d39eec1bf7d1f56dda7117e",
       "checkedAt": "2026-11-30T14:19:34.113Z",
       "output": "1|John"
+    },
+    "tips/sql/referential-integrity-a3": {
+      "id": "b-141cc76d19e24fe3",
+      "status": "not-runnable",
+      "hash": "886819fb097fc32f0b48a97c11989cd7a0a8d7a5ba47fd898a6aa4baac0f9d4e",
+      "checkedAt": "2026-12-06T03:18:54.786Z"
     },
     "tips/sql/schema-evolution-a2": {
       "id": "b-bb856beed3b244a6",
