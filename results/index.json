@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:19:17.427Z",
+  "updatedAt": "2026-12-06T18:19:21.052Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -172,6 +172,13 @@
       "hash": "8da77112377108bf912257150e4927b09502cab0e428f2b453fc1baf72828004",
       "checkedAt": "2026-12-05T10:18:55.292Z",
       "output": "Roses are red,\nViolets are blue\nRoses are red,\nViolets are blue"
+    },
+    "tips/java/the-enhanced-for-loop": {
+      "id": "b-99def322abee4894",
+      "status": "passed",
+      "hash": "b01a453eedc6d977fc24ea31e7a1c074608f31c68993c6ee69edc67b1ffbdcfd",
+      "checkedAt": "2026-12-06T18:19:01.614Z",
+      "output": "John\nMary\nDavid"
     },
     "tips/java/try-with-resources": {
       "id": "b-47b6491ac6e44fc6",
