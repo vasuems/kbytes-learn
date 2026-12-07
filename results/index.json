@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:18:55.534Z",
+  "updatedAt": "2026-12-07T21:19:44.274Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -356,6 +356,13 @@
       "hash": "983d9518b20f9bd26d1103d89542d4919e1737268053fc2c64ac806470181962",
       "checkedAt": "2026-12-01T10:18:51.951Z",
       "output": "Transaction occurred"
+    },
+    "tips/kotlin/kotlin-scripting": {
+      "id": "b-55b0d3f1af8942ce",
+      "status": "passed",
+      "hash": "9fdbc91dd8cd5920d249f736b10d60b5aabde698d725e1aab12e98fc359cb67a",
+      "checkedAt": "2026-12-07T21:19:11.960Z",
+      "output": "4\n9"
     },
     "tips/kotlin/kotlinx-serialization": {
       "id": "b-baac623e1b1f4b18",
