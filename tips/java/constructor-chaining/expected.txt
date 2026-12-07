@@ -1,0 +1,2 @@
+Character created with 10 health
+Character created with 50 health
