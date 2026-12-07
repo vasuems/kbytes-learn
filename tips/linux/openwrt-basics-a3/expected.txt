@@ -1,0 +1,4 @@
+OpenWRT
+is a Linux
+distribution
+for routers
