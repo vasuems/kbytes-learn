@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:20:15.835Z",
+  "updatedAt": "2026-12-07T16:19:14.336Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -787,6 +787,13 @@
       "hash": "6000e568498e637e45e3eb457bab0e9e8b68e0cabeacf193b79cd577ceb62ff9",
       "checkedAt": "2026-11-22T08:18:23.978Z",
       "output": "Debug mode"
+    },
+    "tips/rust/const-eval": {
+      "id": "b-3bc62e4dc2224b32",
+      "status": "passed",
+      "hash": "ac7e7a098852ddfe92aaa74d6a24c0352b537c94ece0598d0fe5bbedaa5f47f1",
+      "checkedAt": "2026-12-07T16:18:46.328Z",
+      "output": "Array size: 10"
     },
     "tips/rust/constant-evaluation": {
       "id": "b-84ab4eb1526c42b7",
