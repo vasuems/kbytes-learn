@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:19:14.336Z",
+  "updatedAt": "2026-12-07T18:19:10.843Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -629,6 +629,13 @@
       "checkedAt": "2026-12-03T15:19:08.416Z",
       "output": "System calls:\nopen, read, write\nExample:\nopen file.txt\nread file.txt\nwrite file.txt"
     },
+    "tips/linux/openwrt-basics-a3": {
+      "id": "b-094e648413094104",
+      "status": "passed",
+      "hash": "446c704c55d67a891b641086c4c9107ed8b83cd8832cf608f32df5b0d2ed4028",
+      "checkedAt": "2026-12-07T18:18:43.288Z",
+      "output": "OpenWRT\nis a Linux\ndistribution\nfor routers"
+    },
     "tips/linux/system-logging": {
       "id": "b-978e17baf80548cd",
       "status": "passed",
@@ -871,6 +878,14 @@
       "hash": "c29324e5d89f07f7c0d8f5e168e43f89c159a9bfa8113109fca8a729d08856a4",
       "checkedAt": "2026-11-30T01:18:40.770Z",
       "output": "2 + 3 = 5"
+    },
+    "tips/rust/function-overloading-a2": {
+      "id": "b-e9f184040dbf4f3e",
+      "status": "failed",
+      "hash": "101f51f34f5434f2d9db06b3c4e38bd2a2f9756ac2113bba76ad21ee55732ea8",
+      "checkedAt": "2026-12-07T18:18:46.705Z",
+      "output": "",
+      "message": "Exit code 1\nerror[E0428]: the name `add` is defined multiple times\n --> /tip/main.rs:4:1\n  |\n1 | fn add(a: i32, b: i32) -> i32 {\n  | ----------------------------- previous definition of the value `add` here\n...\n4 | fn add(a: f64, b: f64) -> f64 {\n  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ `add` redefined here\n  |\n  = note: `add` must be defined only once in the value namespace of this module\n\nerror[E0308]: arguments to this function are incorrect\n --> /tip/main.rs:9:19\n  |\n9 |     let result2 = add(1.0, 2.0);\n  |                   ^^^ ---  --- expected `i32`, found floating-point number\n  |                       |\n  |                       expected `i32`, found floating-point number\n  |\nnote: function defined here\n --> /tip/main.rs:1:4\n  |\n1 | fn add(a: i32, b: i32) -> i32 {\n  |    ^^^ ------  ------\n\nerror: aborting due to 2 previous errors\n\nSome errors have detailed explanations: E0308, E0428.\nFor more information about an error, try `rustc --explain E0308`.\n"
     },
     "tips/rust/function-pointers": {
       "id": "b-c378de6348854049",
