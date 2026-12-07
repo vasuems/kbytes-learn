@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:52:55.292Z",
+  "updatedAt": "2026-12-07T15:20:15.835Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1149,6 +1149,13 @@
       "checkedAt": "2026-12-02T10:19:23.639Z",
       "output": "Result: 1",
       "message": "Output differs from expected.txt:\nResult: -1"
+    },
+    "tips/rust/static-mutex-a3": {
+      "id": "b-5e2354973edd4b30",
+      "status": "passed",
+      "hash": "6959c7080765cf437daf2ad97cf0befa4d1d4f9d7e43fc2a801b120ac2df0d7c",
+      "checkedAt": "2026-12-07T15:19:53.462Z",
+      "output": "First increment: 1\nSecond increment: 2"
     },
     "tips/rust/static-variables": {
       "id": "b-51821504ea8c468e",
