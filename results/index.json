@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:19:48.531Z",
+  "updatedAt": "2026-12-07T13:19:29.757Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1464,6 +1464,13 @@
       "checkedAt": "2026-11-19T22:18:33.569Z",
       "output": "Bob\nDiana",
       "message": "Output differs from expected.txt:\nAlice\nBob\nDiana"
+    },
+    "tips/sql/temporal-data-management": {
+      "id": "b-4a12b0832b294845",
+      "status": "passed",
+      "hash": "e49448ea63a061cc1333f75a2e01236da937de227d4141504d2c0ae09e0f0123",
+      "checkedAt": "2026-12-07T13:19:12.206Z",
+      "output": "1|101\n2|101"
     },
     "tips/sql/transactions": {
       "id": "b-b22e8b54189549f8",
