@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:20:09.075Z",
+  "updatedAt": "2026-12-07T10:19:48.531Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -144,6 +144,13 @@
       "hash": "a34ac7aa5efbaa0accf1ea046ac7475ba8eeb566c4b6360803384e83dd36c888",
       "checkedAt": "2026-11-12T03:46:54.688Z",
       "output": "Person[name=Alice, age=30]\nAlice\n30"
+    },
+    "tips/java/static-inner-classes-a2": {
+      "id": "b-75a097ca3b484227",
+      "status": "passed",
+      "hash": "a146c826e06aa4bab82a318d55d974aed60d8cf0d6fb8fd1ae9e643b045b75a8",
+      "checkedAt": "2026-12-07T10:19:27.522Z",
+      "output": "3.14"
     },
     "tips/java/streams-with-filter-and-map-a3": {
       "id": "b-1053d1f5edea4c90",
