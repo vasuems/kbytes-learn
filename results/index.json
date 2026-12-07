@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:19:44.274Z",
+  "updatedAt": "2026-12-07T22:20:10.611Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -116,6 +116,13 @@
       "hash": "6077b46d104f571cb005fcd88649bdfdc1b4feb9eb1e71073c25fb3976a91d98",
       "checkedAt": "2026-11-28T01:18:54.404Z",
       "output": "True\nFalse"
+    },
+    "tips/java/constructor-chaining": {
+      "id": "b-5f5ad73d46704381",
+      "status": "passed",
+      "hash": "05c300d13ec93ed3710fc08fa6ed7773f8a6405a5eec3536ef0843264379fe5c",
+      "checkedAt": "2026-12-07T22:19:41.670Z",
+      "output": "Character created with 10 health\nCharacter created with 50 health"
     },
     "tips/java/equals-vs": {
       "id": "b-c258f3f9a7664e78",
