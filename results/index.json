@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:19:38.993Z",
+  "updatedAt": "2026-12-08T23:19:36.793Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1424,6 +1424,13 @@
       "hash": "27280960e43a5aa164c4c3edc64906f59c8823ba93175267be68a7d5f7db1347",
       "checkedAt": "2026-11-15T02:18:13.867Z",
       "output": "[1, 2]\n[1, 2, 3]"
+    },
+    "tips/rust/virtual-table-a3": {
+      "id": "b-181bdefafe83409c",
+      "status": "passed",
+      "hash": "aad4f56c81d4db64894df8c094723a7f9c91d80a0f54044791cec86d4eb54c35",
+      "checkedAt": "2026-12-08T23:19:02.413Z",
+      "output": "Circle area\nRectangle area"
     },
     "tips/rust/zero-sized-types": {
       "id": "b-2bad37440e3142ad",
