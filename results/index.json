@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:19:26.098Z",
+  "updatedAt": "2026-12-08T17:19:14.228Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -223,6 +223,14 @@
       "checkedAt": "2026-12-08T13:18:46.218Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:4:5: error: unresolved reference 'runBlocking'.\n    runBlocking {\n    ^^^^^^^^^^^\n/tip/main.kt:6:13: error: unresolved reference 'coroutineScope'.\n            coroutineScope {\n            ^^^^^^^^^^^^^^\n/tip/main.kt:6:28: error: unresolved reference 'launch'.\n            coroutineScope {\n                           ^\n/tip/main.kt:7:17: error: unresolved reference 'launch'.\n                launch { throw Exception(\"Error\") }\n                ^^^^^^\n"
+    },
+    "tips/kotlin/coroutine-exception-handling-a2": {
+      "id": "b-ce3396b340b24120",
+      "status": "failed",
+      "hash": "5e553250d4c09e651ac3018a901e7668f74286acc9361b173b911d6d9430d79a",
+      "checkedAt": "2026-12-08T17:18:38.443Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:4:5: error: unresolved reference 'runBlocking'.\n    runBlocking {\n    ^^^^^^^^^^^\n/tip/main.kt:6:13: error: unresolved reference 'coroutineScope'.\n            coroutineScope {\n            ^^^^^^^^^^^^^^\n/tip/main.kt:6:28: error: unresolved reference 'launch'.\n            coroutineScope {\n                           ^\n/tip/main.kt:7:17: error: unresolved reference 'launch'.\n                launch { throw Exception(\"Test\") }\n                ^^^^^^\n"
     },
     "tips/kotlin/coroutine-flows": {
       "id": "b-692da54bbe424255",
