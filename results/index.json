@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:41:33.943Z",
+  "updatedAt": "2026-12-08T15:19:26.098Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -561,6 +561,14 @@
       "checkedAt": "2026-12-08T12:19:01.481Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:3:20: error: this type is final, so it cannot be extended.\n    class Button : View()\n                   ^^^^\n/tip/main.kt:4:22: error: this type is final, so it cannot be extended.\n    class TextView : View()\n                     ^^^^\n"
+    },
+    "tips/kotlin/type-parameter-constraints-a3": {
+      "id": "b-c2dabfe5b7564d27",
+      "status": "failed",
+      "hash": "9ea8fc9a6a8da099c2060c4faea262fb71b10c7f94201ca634237f283bf10bf1",
+      "checkedAt": "2026-12-08T15:18:59.413Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:3:20: error: this type is final, so it cannot be extended.\n    class Mammal : Animal()\n                   ^^^^^^\n/tip/main.kt:4:17: error: this type is final, so it cannot be extended.\n    class Dog : Mammal()\n                ^^^^^^\n"
     },
     "tips/kotlin/when-expressions": {
       "id": "b-4d85c5474aee4773",
