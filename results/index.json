@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:19:47.533Z",
+  "updatedAt": "2026-12-08T06:19:39.085Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1377,6 +1377,14 @@
       "hash": "7af58dc146d40dd0f9e6ba2519fef178fdd406b9def11caee9eac5a5430273ff",
       "checkedAt": "2026-12-07T20:18:39.458Z",
       "output": "1|100|user_input\n2|200|calculation"
+    },
+    "tips/sql/data-quality-metrics-a3": {
+      "id": "b-84bb4e09740f4df1",
+      "status": "failed",
+      "hash": "3d70be3aaa3f79ced0c25157b8b17909225ac8f5f027bf97504a21bda44b2b6c",
+      "checkedAt": "2026-12-08T06:19:16.779Z",
+      "output": "",
+      "message": "Exit code 1\nIncomplete SQL statement at the end: CREATE TABLE customers (id, name, address)\nINSERT INTO customers VALUES (1, 'Joh\n"
     },
     "tips/sql/data-redundancy": {
       "id": "b-c3ab234727d444f6",
