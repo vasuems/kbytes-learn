@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:19:40.929Z",
+  "updatedAt": "2026-12-08T03:18:53.698Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1520,6 +1520,13 @@
       "checkedAt": "2026-11-23T08:18:14.778Z",
       "output": "Jane|John",
       "message": "Output differs from expected.txt:\nJohn|Jane"
+    },
+    "tips/sql/sql-code-review-best-a2": {
+      "id": "b-d01329020247477f",
+      "status": "passed",
+      "hash": "d3b202405280fe9c14f8bdcb0270135bb4a1d8a24495e3f8c90d9f6d861255ae",
+      "checkedAt": "2026-12-08T03:18:36.308Z",
+      "output": "1|John\n2|Jane"
     },
     "tips/sql/subqueries-in-select": {
       "id": "b-f11e1b314aba456e",
