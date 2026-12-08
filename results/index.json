@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:19:13.966Z",
+  "updatedAt": "2026-12-08T08:19:40.181Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -670,6 +670,13 @@
       "hash": "1f4233fe10696d189ca103dbfbd681b49b30e58992b4bace0e059d10fecc01a8",
       "checkedAt": "2026-11-28T16:18:20.037Z",
       "output": "First score: 10\nLast score: 30"
+    },
+    "tips/rust/associated-constants-a2": {
+      "id": "b-b599bbfbca1f4e33",
+      "status": "passed",
+      "hash": "59689184b33ef77baf9cdbe9548df5d436020ae99ab9584a6e36e308e32721dd",
+      "checkedAt": "2026-12-08T08:19:15.036Z",
+      "output": "Created container with data: 50"
     },
     "tips/rust/atomic-operations": {
       "id": "b-4535d7d5286e422a",
@@ -1370,6 +1377,13 @@
       "hash": "24271a4734705ab36fc6df406b8c698937fb98120057542785b47fc487c450c4",
       "checkedAt": "2026-11-21T16:18:24.912Z",
       "output": "2023-10|450"
+    },
+    "tips/sql/data-archiving-strategies": {
+      "id": "b-4aca513ac2fe45eb",
+      "status": "passed",
+      "hash": "c2f05de38ef06b6deb3b2001ecb754fb8b56ca8367383d000a28ec433e297a21",
+      "checkedAt": "2026-12-08T08:19:24.392Z",
+      "output": "1|2020-01-01|100"
     },
     "tips/sql/data-lineage-tracking-a3": {
       "id": "b-66f1ac8248894e34",
