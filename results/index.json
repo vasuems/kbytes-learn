@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:19:40.731Z",
+  "updatedAt": "2026-12-08T12:19:35.086Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -545,6 +545,14 @@
       "hash": "d7d609ce5e2c52cc866737cc62d132284e76f6566adce4e58efbb9cb74a2f148",
       "checkedAt": "2026-11-19T09:18:22.256Z",
       "output": "{one=1, two=2}"
+    },
+    "tips/kotlin/type-parameter-constraints": {
+      "id": "b-977e760fb81f4532",
+      "status": "failed",
+      "hash": "4642261c640128058a588528568c05c6b5bb4175c8e6f25ba52f14264e5d0e33",
+      "checkedAt": "2026-12-08T12:19:01.481Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:3:20: error: this type is final, so it cannot be extended.\n    class Button : View()\n                   ^^^^\n/tip/main.kt:4:22: error: this type is final, so it cannot be extended.\n    class TextView : View()\n                     ^^^^\n"
     },
     "tips/kotlin/when-expressions": {
       "id": "b-4d85c5474aee4773",
