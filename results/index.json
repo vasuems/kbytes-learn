@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T03:18:53.698Z",
+  "updatedAt": "2026-12-08T04:19:56.256Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -914,6 +914,13 @@
       "hash": "82ba8762493bade98aacbd9adba50f68e1007b40be71f52fa325c597716f6a16",
       "checkedAt": "2026-11-22T21:18:20.605Z",
       "output": "3\n12"
+    },
+    "tips/rust/gats-implementation": {
+      "id": "b-96bb4accbef94ee8",
+      "status": "passed",
+      "hash": "072272d398134936157a920f6cabbef91f02c37a466766b43ceee87d337d584f",
+      "checkedAt": "2026-12-08T04:19:24.295Z",
+      "output": "S1 assoc type: 1\nS2 assoc type: hello"
     },
     "tips/rust/generic-constraints-a2": {
       "id": "b-6352bfed544b4e5b",
