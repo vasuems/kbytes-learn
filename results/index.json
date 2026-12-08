@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:19:56.256Z",
+  "updatedAt": "2026-12-08T05:19:47.533Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1270,6 +1270,13 @@
       "hash": "b038946b87159858821be8b4c545427160d0355e54c825614375c5716c2d3083",
       "checkedAt": "2026-11-21T09:18:37.099Z",
       "output": "Circle area\nRectangle area"
+    },
+    "tips/rust/trait-upcasting": {
+      "id": "b-9a107757649f439c",
+      "status": "passed",
+      "hash": "f121c040e564bbd4657d825c180c94b55206f692b7c17e39d3e163cff436ea73",
+      "checkedAt": "2026-12-08T05:19:15.046Z",
+      "output": "Woof"
     },
     "tips/rust/traits-a2": {
       "id": "b-603effdcd5ab4adc",
