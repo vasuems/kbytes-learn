@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:20:10.611Z",
+  "updatedAt": "2026-12-08T01:19:30.119Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1300,6 +1300,13 @@
       "hash": "673fc99deb985cf0f16dc449a0d7f7e932b590763441815cf09a7782fa8fa2a3",
       "checkedAt": "2026-11-23T18:18:38.074Z",
       "output": "Original: 10\nCasted: 10"
+    },
+    "tips/rust/type-erasure-a2": {
+      "id": "b-895213eddae34037",
+      "status": "passed",
+      "hash": "f55dcc93b4834214864cc6561914ce77cfd2f521c6536a63fbe98d0e5c57109a",
+      "checkedAt": "2026-12-08T01:18:58.590Z",
+      "output": "Woof\nMeow"
     },
     "tips/rust/uninitialized-variables": {
       "id": "b-fdb5a3032b164d88",
