@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:19:40.181Z",
+  "updatedAt": "2026-12-08T09:19:24.139Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -656,6 +656,13 @@
       "hash": "67c41bd63ec73bbc0f1738b382871223a7470bc3c3bb6a5335e787494926680a",
       "checkedAt": "2026-11-22T01:18:23.737Z",
       "output": "error: disk full"
+    },
+    "tips/rust/ad-hoc-polymorphism": {
+      "id": "b-427815a6c1b64e72",
+      "status": "passed",
+      "hash": "b7bce2347a8474ddb136d965455dafd4e8d881d886739bd3a94bfe39015a8c67",
+      "checkedAt": "2026-12-08T09:18:53.894Z",
+      "output": "Int: 10\nFloat: 10.5"
     },
     "tips/rust/arc-thread-safety": {
       "id": "b-d8dcabc0bd95479e",
