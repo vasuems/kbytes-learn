@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:19:35.086Z",
+  "updatedAt": "2026-12-08T13:19:13.839Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -215,6 +215,14 @@
       "hash": "702f41836aefa636768d68b88ae9c5ef7c8ab8148f2091ff788874925705d5ce",
       "checkedAt": "2026-12-02T10:19:15.485Z",
       "output": "File closed"
+    },
+    "tips/kotlin/coroutine-exception-handling": {
+      "id": "b-2732b480e37f4d62",
+      "status": "failed",
+      "hash": "0d32dd809de6777280c8018625d944c7c8cb43f0eb43b34e1e37d3e7302610ac",
+      "checkedAt": "2026-12-08T13:18:46.218Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:4:5: error: unresolved reference 'runBlocking'.\n    runBlocking {\n    ^^^^^^^^^^^\n/tip/main.kt:6:13: error: unresolved reference 'coroutineScope'.\n            coroutineScope {\n            ^^^^^^^^^^^^^^\n/tip/main.kt:6:28: error: unresolved reference 'launch'.\n            coroutineScope {\n                           ^\n/tip/main.kt:7:17: error: unresolved reference 'launch'.\n                launch { throw Exception(\"Error\") }\n                ^^^^^^\n"
     },
     "tips/kotlin/coroutine-flows": {
       "id": "b-692da54bbe424255",
@@ -1420,6 +1428,13 @@
       "hash": "7af58dc146d40dd0f9e6ba2519fef178fdd406b9def11caee9eac5a5430273ff",
       "checkedAt": "2026-12-07T20:18:39.458Z",
       "output": "1|100|user_input\n2|200|calculation"
+    },
+    "tips/sql/data-masking-techniques-a2": {
+      "id": "b-595dae0a0823410d",
+      "status": "passed",
+      "hash": "dd4d051d57bd7888320a38be424cd3b89e45b6e50e19b114dd098d14c9af9c5b",
+      "checkedAt": "2026-12-08T13:18:58.442Z",
+      "output": "1|Anonymous|50000\n2|Anonymous|60000"
     },
     "tips/sql/data-quality-metrics-a3": {
       "id": "b-84bb4e09740f4df1",
