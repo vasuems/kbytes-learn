@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:19:13.839Z",
+  "updatedAt": "2026-12-08T14:19:12.386Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1178,6 +1178,13 @@
       "hash": "89514c7bec9e95458dbc25fd85151e2cd79cdb84232fb6bafd61f34fda4767b8",
       "checkedAt": "2026-12-03T11:18:30.726Z",
       "output": "Running on Linux"
+    },
+    "tips/rust/pointer-arithmetic-a2": {
+      "id": "b-fe5b7a2bae9c4062",
+      "status": "passed",
+      "hash": "497ab90aa27bbf77e541eccc617aa6c3e82fda7948348d860b0275fbc1904136",
+      "checkedAt": "2026-12-08T14:18:39.866Z",
+      "output": "First: 10, Second: 20"
     },
     "tips/rust/raw-pointers": {
       "id": "b-f28dd0cb81d94622",
