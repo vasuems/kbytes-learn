@@ -1,0 +1,2 @@
+S1 assoc type: 1
+S2 assoc type: hello
