@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T18:19:52.377Z",
+  "updatedAt": "2026-12-09T19:19:37.063Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1011,6 +1011,13 @@
       "hash": "82ba8762493bade98aacbd9adba50f68e1007b40be71f52fa325c597716f6a16",
       "checkedAt": "2026-11-22T21:18:20.605Z",
       "output": "3\n12"
+    },
+    "tips/rust/function-specialization": {
+      "id": "b-f3c11e7f79714e72",
+      "status": "passed",
+      "hash": "1cb6162057fdf90ea3eec796951aef3153768389de6d743667055cadf94d1306",
+      "checkedAt": "2026-12-09T19:19:13.995Z",
+      "output": "Woof\nMeow"
     },
     "tips/rust/gats-implementation": {
       "id": "b-96bb4accbef94ee8",
