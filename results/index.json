@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:20:14.978Z",
+  "updatedAt": "2026-12-09T18:19:52.377Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -409,6 +409,13 @@
       "hash": "6b7beb002402f2361e3f1c54348eb7cbfa7ecd921a5b90a3f952a85e7b98a7eb",
       "checkedAt": "2026-12-08T11:19:14.763Z",
       "output": "true"
+    },
+    "tips/kotlin/kotlin-flow-exception-handling": {
+      "id": "b-411f8d85e97545f6",
+      "status": "passed",
+      "hash": "3845f375922d1cd27a50db61d35a2b444cf3ba252caf7cb27341213a7b59d9aa",
+      "checkedAt": "2026-12-09T18:19:28.178Z",
+      "output": "Caught exception: Something went wrong\nApp is still running"
     },
     "tips/kotlin/kotlin-property-delegates-a2": {
       "id": "b-65ee72d9aa7944ee",
