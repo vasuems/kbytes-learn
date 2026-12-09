@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:19:36.793Z",
+  "updatedAt": "2026-12-09T01:19:41.203Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1041,6 +1041,13 @@
       "checkedAt": "2026-11-18T22:18:18.690Z",
       "output": "The length of 'hello' is 5."
     },
+    "tips/rust/loop-optimization": {
+      "id": "b-470510806563476a",
+      "status": "passed",
+      "hash": "6f1615689af5ff1f0d6e23e6b110b060709de8064ace4d65e17f5b236008e28b",
+      "checkedAt": "2026-12-09T01:19:18.761Z",
+      "output": "1\n2\n3\n4\n5\n6\n7\n8\n9\nskipped"
+    },
     "tips/rust/macro-rules": {
       "id": "b-66903a235bd747b2",
       "status": "passed",
@@ -1445,6 +1452,14 @@
       "hash": "0c02083052f245325d46e26d223ee70e4c02694b9e209a8abce5a7222db84e79",
       "checkedAt": "2026-12-05T16:19:01.839Z",
       "output": "1000"
+    },
+    "tips/sql/auditing-database-activities-a3": {
+      "id": "b-e278374a25a74ce1",
+      "status": "failed",
+      "hash": "0e39846fafe133049e52f6f2c369272e6572eac47bbd7d7481c7ef458ae5f5b1",
+      "checkedAt": "2026-12-09T01:19:30.184Z",
+      "output": "1|insert|1\n2|insert|2",
+      "message": "Output differs from expected.txt:\n1 | insert | 1\n2 | insert | 2"
     },
     "tips/sql/common-table-expressions": {
       "id": "b-5842f3e653134813",
