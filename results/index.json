@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:20:00.090Z",
+  "updatedAt": "2026-12-09T13:19:10.360Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -854,6 +854,13 @@
       "hash": "fc7128488bf89e32a9bdec0c635406942e791baf7ac2fa787340bd4493b19c06",
       "checkedAt": "2026-11-17T22:18:19.218Z",
       "output": "6\n8"
+    },
+    "tips/rust/compiler-optimization-a3": {
+      "id": "b-3ede5556b38d4600",
+      "status": "passed",
+      "hash": "e482a84a2d1212f77825ede89b5dac632e648834dea38c44983c79295e2bf43a",
+      "checkedAt": "2026-12-09T13:18:43.772Z",
+      "output": "y: 10\nz: 11"
     },
     "tips/rust/concurrent-collections": {
       "id": "b-328c132508784ce6",
