@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:03:00.030Z",
+  "updatedAt": "2026-12-09T17:20:14.978Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1569,6 +1569,13 @@
       "hash": "5889406983cfda12f95e038b4c43419b90f6f7f037a8ed3c0aed43325b811946",
       "checkedAt": "2026-12-08T07:18:48.576Z",
       "output": "1|added table\n2|updated column"
+    },
+    "tips/sql/database-memory-management-a2": {
+      "id": "b-86ce433ff1564a20",
+      "status": "passed",
+      "hash": "644ddb244f52924b181572692df2cb267368284afeff6d73a9b2ec88227b04b1",
+      "checkedAt": "2026-12-09T17:19:59.765Z",
+      "output": "1|John\n2|Jane"
     },
     "tips/sql/database-views-a2": {
       "id": "b-826a8d68bb2040ab",
