@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T18:36:58.237Z",
+  "updatedAt": "2026-12-10T20:19:47.490Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1070,6 +1070,14 @@
       "hash": "4d88da8625b83e03e7ec2195f8218c82b7ea5f9876bef1a922e893fe237adfac",
       "checkedAt": "2026-11-27T17:18:41.099Z",
       "output": "John's age: 25\nAlice's age: 30"
+    },
+    "tips/rust/heap-data-structures-a3": {
+      "id": "b-95bb098f924e4c80",
+      "status": "failed",
+      "hash": "10f34544962473300097fa94741b7cb7b7f4b406ce4a2f2082693a543acaef8c",
+      "checkedAt": "2026-12-10T20:19:19.098Z",
+      "output": "[10, 1, 5]\nMax value: Some(10)",
+      "message": "Output differs from expected.txt:\nBinaryHeap { data: [10, 5, 1] }\nMax value: Some(10)"
     },
     "tips/rust/higher-order-functions": {
       "id": "b-b035572ea9d94a79",
