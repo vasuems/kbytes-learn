@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:20:11.789Z",
+  "updatedAt": "2026-12-10T12:19:55.966Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -718,6 +718,14 @@
       "hash": "75c8fd45487a484515745a94f1dd48844a01018ec1b2e42aa2614e847ca17ad0",
       "checkedAt": "2026-12-10T00:18:46.900Z",
       "output": "Elevator algorithm\nBefore: sequential access\n1\n2\n3\n4\n5\nAfter: optimized access\n1\n3\n5\n2\n4"
+    },
+    "tips/linux/linux-kernel-panic": {
+      "id": "b-e54c20f454164f8b",
+      "status": "failed",
+      "hash": "f934a1650e49ca1f9fa071759c5391de6c0a86c2cfc0d6d8567ae14e886aad45",
+      "checkedAt": "2026-12-10T12:19:27.867Z",
+      "output": "",
+      "message": "Output differs from expected.txt:\nnot syncing: Fatal exception"
     },
     "tips/linux/linux-syscall-table-a2": {
       "id": "b-9fd1a04cecac4bbe",
