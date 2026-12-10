@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T14:20:05.457Z",
+  "updatedAt": "2026-12-10T15:19:51.136Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1561,6 +1561,13 @@
       "hash": "c2f05de38ef06b6deb3b2001ecb754fb8b56ca8367383d000a28ec433e297a21",
       "checkedAt": "2026-12-08T08:19:24.392Z",
       "output": "1|2020-01-01|100"
+    },
+    "tips/sql/data-distribution-methods": {
+      "id": "b-8c46d01f874d4879",
+      "status": "passed",
+      "hash": "b5c26f6608fe9907d227484f22eac871ad3cb74daef7fcc4ede60c9c14f03b60",
+      "checkedAt": "2026-12-10T15:19:27.759Z",
+      "output": "1|John\n2|Jane\n3|Bob\n4|Alice"
     },
     "tips/sql/data-lineage-tracking-a3": {
       "id": "b-66f1ac8248894e34",
