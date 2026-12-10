@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T12:19:55.966Z",
+  "updatedAt": "2026-12-10T14:20:05.457Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1077,6 +1077,13 @@
       "hash": "77a4976ee3b2744dabcb332a0cc99c2dfb228e77004941f4445626f8f8520836",
       "checkedAt": "2026-11-23T02:18:40.230Z",
       "output": "Doubles: [2, 4, 6, 8, 10]\nTriples: [3, 6, 9, 12, 15]"
+    },
+    "tips/rust/hygiene-system-a2": {
+      "id": "b-3cf7b1b47be54aba",
+      "status": "passed",
+      "hash": "4626c5ee75b43769bb019eaae44965dc7d42f233c422e3f1bc61dd3f0e057407",
+      "checkedAt": "2026-12-10T14:19:43.186Z",
+      "output": "Hello, world!\nGoodbye, world!"
     },
     "tips/rust/instruction-selection-a2": {
       "id": "b-73dd289bef2d41d4",
