@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:19:37.063Z",
+  "updatedAt": "2026-12-10T00:19:01.777Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -711,6 +711,13 @@
       "checkedAt": "2026-12-05T20:18:27.920Z",
       "output": "",
       "message": "Exit code 2\ndu: cannot access '*': No such file or directory\n/tip/main.sh: line 2: syntax error near unexpected token `|'\n/tip/main.sh: line 2: `| sort -h -r '\n"
+    },
+    "tips/linux/linux-disk-i-o-scheduling": {
+      "id": "b-5221ee3032234a50",
+      "status": "passed",
+      "hash": "75c8fd45487a484515745a94f1dd48844a01018ec1b2e42aa2614e847ca17ad0",
+      "checkedAt": "2026-12-10T00:18:46.900Z",
+      "output": "Elevator algorithm\nBefore: sequential access\n1\n2\n3\n4\n5\nAfter: optimized access\n1\n3\n5\n2\n4"
     },
     "tips/linux/linux-syscall-table-a2": {
       "id": "b-9fd1a04cecac4bbe",
