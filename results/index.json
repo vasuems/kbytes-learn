@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:19:09.693Z",
+  "updatedAt": "2026-12-10T09:20:11.789Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1077,6 +1077,13 @@
       "checkedAt": "2026-12-09T15:19:22.678Z",
       "output": "",
       "message": "Exit code 1\nerror[E0689]: can't call method `wrapping_add` on ambiguous numeric type `{integer}`\n --> /tip/main.rs:5:18\n  |\n5 |     let sum2 = a.wrapping_add(b);\n  |                  ^^^^^^^^^^^^\n  |\nhelp: you must specify a type for this binding, like `i32`\n  |\n2 |     let a: i32 = 5;\n  |          +++++\n\nerror: aborting due to 1 previous error\n\nFor more information about this error, try `rustc --explain E0689`.\n"
+    },
+    "tips/rust/item-attributes": {
+      "id": "b-9a9caad932904beb",
+      "status": "passed",
+      "hash": "081bfea78b5afe90bdce14a3ef256d44ecd0dd1e99262f4ff109e2dd037d8add",
+      "checkedAt": "2026-12-10T09:19:51.823Z",
+      "output": "Person { name: \"John\" }"
     },
     "tips/rust/iterators": {
       "id": "b-4311fdb0c3274c94",
