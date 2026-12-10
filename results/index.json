@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T03:19:22.144Z",
+  "updatedAt": "2026-12-10T04:19:30.042Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1511,6 +1511,13 @@
       "checkedAt": "2026-12-09T01:19:30.184Z",
       "output": "1|insert|1\n2|insert|2",
       "message": "Output differs from expected.txt:\n1 | insert | 1\n2 | insert | 2"
+    },
+    "tips/sql/cardinality-estimation": {
+      "id": "b-12e0eeeb56494035",
+      "status": "passed",
+      "hash": "fa1ab218128a4aa587763afbb63bb9a7a86bbddb5bd28841b39e29ade1f4cdbf",
+      "checkedAt": "2026-12-10T04:19:03.327Z",
+      "output": "1|Book1"
     },
     "tips/sql/common-table-expressions": {
       "id": "b-5842f3e653134813",
