@@ -1,0 +1,2 @@
+BinaryHeap { data: [10, 5, 1] }
+Max value: Some(10)
