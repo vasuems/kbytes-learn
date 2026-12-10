@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:19:47.490Z",
+  "updatedAt": "2026-12-10T21:19:56.234Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -402,6 +402,14 @@
       "hash": "983d9518b20f9bd26d1103d89542d4919e1737268053fc2c64ac806470181962",
       "checkedAt": "2026-12-01T10:18:51.951Z",
       "output": "Transaction occurred"
+    },
+    "tips/kotlin/kotlin-coroutines-debugging": {
+      "id": "b-dd564aa0eb4b4746",
+      "status": "failed",
+      "hash": "eeb05494e78eb0a97926a3122118b8d5995ba53a56f3f758c7b41493705d3276",
+      "checkedAt": "2026-12-10T21:19:33.580Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.GlobalScope\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.delay\n       ^^^^^^^\n/tip/main.kt:3:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.launch\n       ^^^^^^^\n/tip/main.kt:6:5: error: unresolved reference 'GlobalScope'.\n    GlobalScope.launch {\n    ^^^^^^^^^^^\n/tip/main.kt:8:13: error: suspend function 'suspend fun fetchData(): Unit' should be called only from a coroutine or another suspend function.\n            fetchData()\n            ^^^^^^^^^\n/tip/main.kt:17:5: error: unresolved reference 'delay'.\n    delay(500)\n    ^^^^^\n"
     },
     "tips/kotlin/kotlin-dsl-creation": {
       "id": "b-3902227e60a34cc8",
