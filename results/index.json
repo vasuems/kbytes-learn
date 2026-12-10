@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T04:19:30.042Z",
+  "updatedAt": "2026-12-10T06:19:09.693Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1157,6 +1157,13 @@
       "hash": "b1baa3e69001c359c24db2aef57110a4d802a1faf22339254e62d4af3a65d779",
       "checkedAt": "2026-11-24T15:18:26.468Z",
       "output": "5"
+    },
+    "tips/rust/module-reexports": {
+      "id": "b-c33737141152421b",
+      "status": "passed",
+      "hash": "fed017a4f1ff42cfa6e9d1a4b283a6de1e6efc845364c074459d12d27002e9c0",
+      "checkedAt": "2026-12-10T06:18:50.551Z",
+      "output": "hello"
     },
     "tips/rust/mutex-locking": {
       "id": "b-22d3ec200d3c404a",
