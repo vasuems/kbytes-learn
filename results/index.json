@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:19:04.360Z",
+  "updatedAt": "2026-12-11T12:19:49.386Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -999,6 +999,13 @@
       "hash": "f55dcc93b4834214864cc6561914ce77cfd2f521c6536a63fbe98d0e5c57109a",
       "checkedAt": "2026-12-03T15:19:10.578Z",
       "output": "Woof\nMeow"
+    },
+    "tips/rust/dynamic-programming-techniques-a2": {
+      "id": "b-ad513920d7694a80",
+      "status": "passed",
+      "hash": "5eefb42446357703d77b92dc3480841d867621966c833e8a52f6a71c79c5f2c5",
+      "checkedAt": "2026-12-11T12:19:28.766Z",
+      "output": "Fibonacci of 10 is 55\nFibonacci of 5 is 5"
     },
     "tips/rust/enum-variants": {
       "id": "b-3de1fd9f035344ec",
