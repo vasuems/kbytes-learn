@@ -1,0 +1,3 @@
+Coroutine started
+Main function finished
+Coroutine finished
