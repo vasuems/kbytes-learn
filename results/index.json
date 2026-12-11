@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:53:14.445Z",
+  "updatedAt": "2026-12-11T22:20:33.178Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -146,6 +146,13 @@
       "output": "",
       "message": "Exit code 1\nerror: can't find main(String[]) method in class: Vehicle\n"
     },
+    "tips/java/interface-methods-a2": {
+      "id": "b-ed8512599700441a",
+      "status": "passed",
+      "hash": "31af448f21732a102590328dcbdefedfc0fa798318cc6c8430177194d53c0302",
+      "checkedAt": "2026-12-11T22:20:08.654Z",
+      "output": "Printing...\nPrinting..."
+    },
     "tips/java/local-variable-type-inference-with-var": {
       "id": "b-bbb95417fc4943fc",
       "status": "passed",
@@ -223,6 +230,14 @@
       "hash": "702f41836aefa636768d68b88ae9c5ef7c8ab8148f2091ff788874925705d5ce",
       "checkedAt": "2026-12-02T10:19:15.485Z",
       "output": "File closed"
+    },
+    "tips/kotlin/android-accessibility-features": {
+      "id": "b-40a30f3a8a724ec3",
+      "status": "failed",
+      "hash": "43ed7d121f2cce71f4bc52b602058557f806484ab69e8aa9189d3e4932371e30",
+      "checkedAt": "2026-12-11T22:20:16.149Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'android'.\nimport android.accessibilityservice.AccessibilityServiceInfo\n       ^^^^^^^\n"
     },
     "tips/kotlin/contextual-action-bar": {
       "id": "b-9bb3a4adb238415b",
