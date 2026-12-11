@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:19:54.575Z",
+  "updatedAt": "2026-12-11T16:20:17.916Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1770,6 +1770,13 @@
       "hash": "7fddded4e925c0b3432782cccbaf020dc65320f8a91674e4aeeae79ec7d81601",
       "checkedAt": "2026-11-19T19:18:16.028Z",
       "output": "1|John\n2|Jane"
+    },
+    "tips/sql/query-liveness-detection": {
+      "id": "b-7976cf1dc5f442fd",
+      "status": "passed",
+      "hash": "dc693662068e4eef4ee354372bd2e210a25a8531977b2aec47ed19e4c8192268",
+      "checkedAt": "2026-12-11T16:19:53.308Z",
+      "output": "1|query1|1\n3|query3|1"
     },
     "tips/sql/query-optimization": {
       "id": "b-76ffb85d53b543b2",
