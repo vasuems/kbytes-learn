@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T00:19:46.881Z",
+  "updatedAt": "2026-12-11T08:19:36.411Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -223,6 +223,13 @@
       "hash": "702f41836aefa636768d68b88ae9c5ef7c8ab8148f2091ff788874925705d5ce",
       "checkedAt": "2026-12-02T10:19:15.485Z",
       "output": "File closed"
+    },
+    "tips/kotlin/contextual-action-bar": {
+      "id": "b-9bb3a4adb238415b",
+      "status": "passed",
+      "hash": "a430ef7a6d140b9f2356aec875a83a57a322f7e35282f48365adb916a62eee34",
+      "checkedAt": "2026-12-11T08:19:12.107Z",
+      "output": "Before selection:\nNo actions\nAfter selection:\nEdit\nDelete"
     },
     "tips/kotlin/coroutine-exception-handling": {
       "id": "b-2732b480e37f4d62",
