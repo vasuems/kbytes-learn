@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T21:19:56.234Z",
+  "updatedAt": "2026-12-11T00:19:46.881Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -410,6 +410,14 @@
       "checkedAt": "2026-12-10T21:19:33.580Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.GlobalScope\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.delay\n       ^^^^^^^\n/tip/main.kt:3:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.launch\n       ^^^^^^^\n/tip/main.kt:6:5: error: unresolved reference 'GlobalScope'.\n    GlobalScope.launch {\n    ^^^^^^^^^^^\n/tip/main.kt:8:13: error: suspend function 'suspend fun fetchData(): Unit' should be called only from a coroutine or another suspend function.\n            fetchData()\n            ^^^^^^^^^\n/tip/main.kt:17:5: error: unresolved reference 'delay'.\n    delay(500)\n    ^^^^^\n"
+    },
+    "tips/kotlin/kotlin-coroutines-debugging-a3": {
+      "id": "b-f44421ba02b8479c",
+      "status": "failed",
+      "hash": "2718f3694057b6dd392f0eb1ea01fc5c9b386957a8ea67caf3a160b44b39a9ca",
+      "checkedAt": "2026-12-11T00:19:16.872Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:4:5: error: unresolved reference 'runBlocking'.\n    runBlocking {\n    ^^^^^^^^^^^\n/tip/main.kt:5:9: error: unresolved reference 'launch'.\n        launch {\n        ^^^^^^\n/tip/main.kt:7:13: error: unresolved reference 'delay'.\n            delay(100)\n            ^^^^^\n"
     },
     "tips/kotlin/kotlin-dsl-creation": {
       "id": "b-3902227e60a34cc8",
