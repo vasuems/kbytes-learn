@@ -1,0 +1,5 @@
+Before selection:
+No actions
+After selection:
+Edit
+Delete
