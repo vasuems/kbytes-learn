@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T22:20:33.178Z",
+  "updatedAt": "2026-12-12T01:20:03.753Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1678,6 +1678,13 @@
       "hash": "649b109fab91ac1dcd70ebe9b315b75d5f27d4ed586cd889f15b2f96f4beb18a",
       "checkedAt": "2026-12-05T10:19:16.864Z",
       "output": "Alice|123 Maple Street\nBob|456 Oak Avenue"
+    },
+    "tips/sql/data-skew-handling": {
+      "id": "b-eab0659a1ddc436c",
+      "status": "passed",
+      "hash": "f38cec1f12918ded98c1177137207bf04ec88fd44d1a0a6cc2c67204cc9b7b03",
+      "checkedAt": "2026-12-12T01:19:35.018Z",
+      "output": "1|a\n2|a\n3|a\n4|b\n1|a\n2|b\n3|c\n4|d"
     },
     "tips/sql/data-typing": {
       "id": "b-915dfd5bc5d44d85",
