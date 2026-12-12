@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T01:20:03.753Z",
+  "updatedAt": "2026-12-12T02:19:41.313Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -749,6 +749,13 @@
       "checkedAt": "2026-12-05T20:18:27.920Z",
       "output": "",
       "message": "Exit code 2\ndu: cannot access '*': No such file or directory\n/tip/main.sh: line 2: syntax error near unexpected token `|'\n/tip/main.sh: line 2: `| sort -h -r '\n"
+    },
+    "tips/linux/linux-disk-buffering": {
+      "id": "b-71ac61db5e974d96",
+      "status": "passed",
+      "hash": "2c419144b7239b03c9695fd8177653b3f0ca653a2a2c21fe6d12c3ca8a54a4c2",
+      "checkedAt": "2026-12-12T02:19:16.184Z",
+      "output": "Hello\nWorld"
     },
     "tips/linux/linux-disk-i-o-scheduling": {
       "id": "b-5221ee3032234a50",
