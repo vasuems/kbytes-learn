@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:36:27.671Z",
+  "updatedAt": "2026-12-12T19:19:29.140Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1834,6 +1834,14 @@
       "status": "failed",
       "hash": "5b24a3948d38e25a092efc77418e67fc240040dbe6071c962089d283f12d6fac",
       "checkedAt": "2026-12-12T17:19:22.219Z",
+      "output": "2|0|0|SCAN users",
+      "message": "Output differs from expected.txt:\n0|0|0|SCAN TABLE users"
+    },
+    "tips/sql/query-execution-plans-a2": {
+      "id": "b-b0a02e458f03436a",
+      "status": "failed",
+      "hash": "5b24a3948d38e25a092efc77418e67fc240040dbe6071c962089d283f12d6fac",
+      "checkedAt": "2026-12-12T19:19:14.655Z",
       "output": "2|0|0|SCAN users",
       "message": "Output differs from expected.txt:\n0|0|0|SCAN TABLE users"
     },
