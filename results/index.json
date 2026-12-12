@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T02:19:41.313Z",
+  "updatedAt": "2026-12-12T04:19:45.825Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -152,6 +152,13 @@
       "hash": "31af448f21732a102590328dcbdefedfc0fa798318cc6c8430177194d53c0302",
       "checkedAt": "2026-12-11T22:20:08.654Z",
       "output": "Printing...\nPrinting..."
+    },
+    "tips/java/lambda-expressions": {
+      "id": "b-492940ea8ea74072",
+      "status": "passed",
+      "hash": "293165b0f6d344e4af84ea6cb1dc32dccd240de035d0a13d5e4d96e23e0cfa74",
+      "checkedAt": "2026-12-12T04:19:28.602Z",
+      "output": "[Alice, Bob, John]"
     },
     "tips/java/local-variable-type-inference-with-var": {
       "id": "b-bbb95417fc4943fc",
