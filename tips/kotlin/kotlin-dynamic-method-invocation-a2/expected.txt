@@ -1,0 +1,2 @@
+Method 1 called
+Method 2 called
