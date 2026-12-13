@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T18:04:44.555Z",
+  "updatedAt": "2026-12-13T20:21:16.165Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1958,6 +1958,13 @@
       "hash": "e49448ea63a061cc1333f75a2e01236da937de227d4141504d2c0ae09e0f0123",
       "checkedAt": "2026-12-07T13:19:12.206Z",
       "output": "1|101\n2|101"
+    },
+    "tips/sql/time-series-data-modeling": {
+      "id": "b-d11aea344af74694",
+      "status": "passed",
+      "hash": "3e002939738205bda8bf8a076c77569852d0197c7d08c073c4f9ba87a8ca0599",
+      "checkedAt": "2026-12-13T20:21:02.214Z",
+      "output": "2022-01|100\n2022-02|120"
     },
     "tips/sql/transactions": {
       "id": "b-b22e8b54189549f8",
