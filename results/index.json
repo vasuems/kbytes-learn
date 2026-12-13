@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:19:47.633Z",
+  "updatedAt": "2026-12-13T23:21:00.555Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -244,6 +244,13 @@
       "hash": "d0abf5667b76801a539d58777709bf43b019b318d79be5957f0acda72879d556",
       "checkedAt": "2026-11-12T14:18:46.108Z",
       "output": "Tuesday"
+    },
+    "tips/java/synchronized-methods": {
+      "id": "b-f87d8c4b0c674b4b",
+      "status": "passed",
+      "hash": "dff59323e53224edb2fabc202237cae978c302a6bc73410b494de81d9a220b83",
+      "checkedAt": "2026-12-13T23:20:35.609Z",
+      "output": "2"
     },
     "tips/java/text-blocks-a3": {
       "id": "b-b32d238ce7a5415b",
