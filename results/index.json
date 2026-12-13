@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T09:19:43.826Z",
+  "updatedAt": "2026-12-13T12:19:44.161Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1699,6 +1699,13 @@
       "hash": "dd4d051d57bd7888320a38be424cd3b89e45b6e50e19b114dd098d14c9af9c5b",
       "checkedAt": "2026-12-08T13:18:58.442Z",
       "output": "1|Anonymous|50000\n2|Anonymous|60000"
+    },
+    "tips/sql/data-pipeline-management-a3": {
+      "id": "b-a6b57cb804f348d9",
+      "status": "passed",
+      "hash": "5bc15a06059164050afa0d4997fd9897016ef1359f8c46812c1f9f47cfec5284",
+      "checkedAt": "2026-12-13T12:19:29.604Z",
+      "output": "1|John\n2|Jane"
     },
     "tips/sql/data-provenance-tracking-a3": {
       "id": "b-c9f95b241def468c",
