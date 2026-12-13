@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:21:16.165Z",
+  "updatedAt": "2026-12-13T21:19:47.633Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -151,6 +151,13 @@
       "hash": "2bde61efe40240db588b06200c41500e0413df34cf274ab30a21c11353cd3a0f",
       "checkedAt": "2026-12-12T08:19:25.396Z",
       "output": "15\n5"
+    },
+    "tips/java/generic-classes": {
+      "id": "b-1cc9c0721a37452e",
+      "status": "passed",
+      "hash": "f4677c26aa90ceec153c41e8d9bea53188a98c198af0f05f44c9d2b61199408e",
+      "checkedAt": "2026-12-13T21:19:29.658Z",
+      "output": "Hello, World!\n42"
     },
     "tips/java/interface-methods": {
       "id": "b-b02ab8c7dd79495a",
