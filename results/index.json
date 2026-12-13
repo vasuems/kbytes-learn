@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:19:29.140Z",
+  "updatedAt": "2026-12-13T09:19:43.826Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -181,6 +181,13 @@
       "checkedAt": "2026-12-12T13:19:20.373Z",
       "output": "Alice\nBob\nCharlie\nAlice\nBob\nCharlie",
       "message": "Output differs from expected.txt:\nAlice\nBob\nCharlie"
+    },
+    "tips/java/method-references-a2": {
+      "id": "b-dc8e9671310c451b",
+      "status": "passed",
+      "hash": "81bebdb2857c5530d70ce68c247e8b867126a6996f0e97ed3d8e96f8696e4b39",
+      "checkedAt": "2026-12-13T09:19:22.267Z",
+      "output": "Hello\nHello"
     },
     "tips/java/optional-a2": {
       "id": "b-1bd72072a7bb46b9",
