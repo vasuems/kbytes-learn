@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T12:19:44.161Z",
+  "updatedAt": "2026-12-13T13:19:59.142Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -137,6 +137,13 @@
       "hash": "7e751e31f789686414c0a5c9280cf8931bfc5f660c458510f3b8357702af1a0d",
       "checkedAt": "2026-12-06T10:19:14.520Z",
       "output": "false\ntrue"
+    },
+    "tips/java/exception-handling": {
+      "id": "b-c6afc38838994a78",
+      "status": "passed",
+      "hash": "820b36b9488e15937a1755fcf3db77e9c5ac6806407f006a47bfcd0e53e459bf",
+      "checkedAt": "2026-12-13T13:19:38.886Z",
+      "output": "Error: cannot divide by zero\nProgram continues running"
     },
     "tips/java/functional-interfaces": {
       "id": "b-db87855d9431412d",
