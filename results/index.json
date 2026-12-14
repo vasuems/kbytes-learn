@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:21:00.555Z",
+  "updatedAt": "2026-12-14T11:19:54.336Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1915,6 +1915,13 @@
       "hash": "32a2715563931f2fd7a7a394511294d4046c6a2a9c63974fb647262a9c80a3a1",
       "checkedAt": "2026-12-06T14:19:09.848Z",
       "output": "15"
+    },
+    "tips/sql/realtime-data-integration-a2": {
+      "id": "b-c9b03bc8d3e24213",
+      "status": "passed",
+      "hash": "39274947a6d339a0eecfb70ee8cc85cd92aa96dacc2defe7d0298cb2abe93a83",
+      "checkedAt": "2026-12-14T11:19:40.149Z",
+      "output": "1|present\n2|unknown"
     },
     "tips/sql/referential-integrity-a3": {
       "id": "b-141cc76d19e24fe3",
