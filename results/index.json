@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:19:54.336Z",
+  "updatedAt": "2026-12-14T15:22:16.493Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -280,6 +280,14 @@
       "hash": "702f41836aefa636768d68b88ae9c5ef7c8ab8148f2091ff788874925705d5ce",
       "checkedAt": "2026-12-02T10:19:15.485Z",
       "output": "File closed"
+    },
+    "tips/java/volatile-variables": {
+      "id": "b-e9da85ae3a2747f1",
+      "status": "failed",
+      "hash": "3b40401006c73d6956e72e73aad203378aba34b5ab8c967689debcf10086d23d",
+      "checkedAt": "2026-12-14T15:21:39.446Z",
+      "output": "Thread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nTh",
+      "message": "Output differs from expected.txt:\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread should stop"
     },
     "tips/kotlin/android-accessibility-features": {
       "id": "b-40a30f3a8a724ec3",
