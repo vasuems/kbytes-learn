@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T21:19:46.217Z",
+  "updatedAt": "2026-12-15T23:19:28.629Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -540,6 +540,13 @@
       "hash": "3845f375922d1cd27a50db61d35a2b444cf3ba252caf7cb27341213a7b59d9aa",
       "checkedAt": "2026-12-09T18:19:28.178Z",
       "output": "Caught exception: Something went wrong\nApp is still running"
+    },
+    "tips/kotlin/kotlin-graph-algorithms-a2": {
+      "id": "b-c2b0182a26714958",
+      "status": "passed",
+      "hash": "b8cb4f004b18c3abc20c018efd26228e63f1368fa0684dc684280fe501762fdb",
+      "checkedAt": "2026-12-15T23:18:54.959Z",
+      "output": "[B, C]\n[A, D]"
     },
     "tips/kotlin/kotlin-property-delegates-a2": {
       "id": "b-65ee72d9aa7944ee",
