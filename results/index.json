@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T04:19:45.070Z",
+  "updatedAt": "2026-12-15T08:21:44.992Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -173,6 +173,13 @@
       "hash": "31af448f21732a102590328dcbdefedfc0fa798318cc6c8430177194d53c0302",
       "checkedAt": "2026-12-11T22:20:08.654Z",
       "output": "Printing...\nPrinting..."
+    },
+    "tips/java/java-annotations": {
+      "id": "b-edf3fde6a1fb451c",
+      "status": "passed",
+      "hash": "cb8e7b27f64992563196c236c589c71c6442b568acde920de055186656c1e83d",
+      "checkedAt": "2026-12-15T08:21:21.888Z",
+      "output": "The dog barks"
     },
     "tips/java/lambda-expressions": {
       "id": "b-492940ea8ea74072",
@@ -1836,6 +1843,14 @@
       "hash": "0dab7c3d787d8f9d81dd96d4866ea82c46db96d88954835ad52b5a529c919a2c",
       "checkedAt": "2026-12-02T00:18:58.947Z",
       "output": "Alice knows Charlie"
+    },
+    "tips/sql/histogram-based-queries-a2": {
+      "id": "b-8fe409cbd8e64819",
+      "status": "failed",
+      "hash": "2158fea53a330ff89f3480783de81adb168f541ea3aad11391716c5011f53a03",
+      "checkedAt": "2026-12-15T08:21:29.864Z",
+      "output": "70-79|1\n80-89|2\n90-100|2",
+      "message": "Output differs from expected.txt:\n90-100|2\n80-89|2\n70-79|1"
     },
     "tips/sql/index-fragmentation-a2": {
       "id": "b-3ae0e6e7ce4f48bc",
