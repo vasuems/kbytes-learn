@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:19:56.837Z",
+  "updatedAt": "2026-12-15T21:19:46.217Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1721,6 +1721,13 @@
       "hash": "24271a4734705ab36fc6df406b8c698937fb98120057542785b47fc487c450c4",
       "checkedAt": "2026-11-21T16:18:24.912Z",
       "output": "2023-10|450"
+    },
+    "tips/sql/data-anonymization-techniques": {
+      "id": "b-2bf16c81849c4826",
+      "status": "passed",
+      "hash": "cb6ff002b8c7cf577b6beeb65eac9ab0db846b0d62d22498de47d6f2a933917c",
+      "checkedAt": "2026-12-15T21:19:25.845Z",
+      "output": "1|25\n2|30"
     },
     "tips/sql/data-archiving-strategies": {
       "id": "b-4aca513ac2fe45eb",
