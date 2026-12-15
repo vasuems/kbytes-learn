@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T08:21:44.992Z",
+  "updatedAt": "2026-12-15T11:20:04.261Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -130,6 +130,13 @@
       "hash": "05c300d13ec93ed3710fc08fa6ed7773f8a6405a5eec3536ef0843264379fe5c",
       "checkedAt": "2026-12-07T22:19:41.670Z",
       "output": "Character created with 10 health\nCharacter created with 50 health"
+    },
+    "tips/java/enum-classes": {
+      "id": "b-88ce83b101b74ef3",
+      "status": "passed",
+      "hash": "8a7ceea6ec44e86c088efbb44e4b255715a3185b5f5aa2f75c85d06e36189c4c",
+      "checkedAt": "2026-12-15T11:19:43.527Z",
+      "output": "MONDAY\nTUESDAY\nWEDNESDAY\nTHURSDAY\nFRIDAY\nSATURDAY\nSUNDAY"
     },
     "tips/java/equals-vs": {
       "id": "b-c258f3f9a7664e78",
