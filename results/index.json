@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:30:34.070Z",
+  "updatedAt": "2026-12-16T07:20:01.566Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -230,6 +230,13 @@
       "hash": "f436f8fb78e7637ad0f4f50de44e696dc7230f1c22c81fee9257413e426ec446",
       "checkedAt": "2026-12-01T08:18:37.969Z",
       "output": "true\nfalse\nHello\nDefault"
+    },
+    "tips/java/package-access-a3": {
+      "id": "b-eb9d8b45088041ea",
+      "status": "passed",
+      "hash": "709a6080cdd8499f541088e8335a33fe497b2a4fee09f3baeabb6d53e51bccbb",
+      "checkedAt": "2026-12-16T07:19:36.676Z",
+      "output": "Hello, World!"
     },
     "tips/java/records": {
       "id": "b-94da599be0a34353",
@@ -1921,6 +1928,13 @@
       "hash": "7fddded4e925c0b3432782cccbaf020dc65320f8a91674e4aeeae79ec7d81601",
       "checkedAt": "2026-11-19T19:18:16.028Z",
       "output": "1|John\n2|Jane"
+    },
+    "tips/sql/query-execution-engines-a2": {
+      "id": "b-01a8d1d5e75c445f",
+      "status": "passed",
+      "hash": "c9b598cc00b485fa0ced62e6e7310c190b6ff30e8eaa31fab8378e1536cc0ea4",
+      "checkedAt": "2026-12-16T07:19:45.321Z",
+      "output": "1|100.0\n2|200.0"
     },
     "tips/sql/query-execution-plans": {
       "id": "b-c7839007b5a54b49",
