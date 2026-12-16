@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:20:55.786Z",
+  "updatedAt": "2026-12-16T17:19:54.732Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1787,6 +1787,13 @@
       "hash": "c2f05de38ef06b6deb3b2001ecb754fb8b56ca8367383d000a28ec433e297a21",
       "checkedAt": "2026-12-08T08:19:24.392Z",
       "output": "1|2020-01-01|100"
+    },
+    "tips/sql/data-catalog-management": {
+      "id": "b-dc104aafbbff40a2",
+      "status": "passed",
+      "hash": "4602502280cfa31098ddf1f6f71941648cb2ce41aa7c75f0c8b66287c9c679fc",
+      "checkedAt": "2026-12-16T17:19:38.761Z",
+      "output": "users|user information\norders|order history"
     },
     "tips/sql/data-distribution-methods": {
       "id": "b-8c46d01f874d4879",
