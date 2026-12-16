@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:20:01.566Z",
+  "updatedAt": "2026-12-16T08:20:02.001Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -151,6 +151,14 @@
       "hash": "820b36b9488e15937a1755fcf3db77e9c5ac6806407f006a47bfcd0e53e459bf",
       "checkedAt": "2026-12-13T13:19:38.886Z",
       "output": "Error: cannot divide by zero\nProgram continues running"
+    },
+    "tips/java/final-variables": {
+      "id": "b-8acb26d31060443d",
+      "status": "failed",
+      "hash": "9eae25417dc0b9ba66f5c5f26657d9fc6f411f6ca4eb568b6dde84e00ef3bb67",
+      "checkedAt": "2026-12-16T08:19:33.084Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/Main.java:6: error: cannot assign a value to final variable pi\n            pi = 2.71;\n            ^\n1 error\nerror: compilation failed\n"
     },
     "tips/java/functional-interfaces": {
       "id": "b-db87855d9431412d",
@@ -561,6 +569,14 @@
       "hash": "e9c178918456fbc4624ae38e1f0515a9eb64b90ff5ebd2c4e18c1f71a1872d6e",
       "checkedAt": "2026-12-09T11:19:27.612Z",
       "output": "Name changed from  to John\nName changed from John to Jane"
+    },
+    "tips/kotlin/kotlin-regular-expressions": {
+      "id": "b-8944dcc367dd42b0",
+      "status": "failed",
+      "hash": "a72e0a087b44af789d143d1afbcf35c81741ca02d6e084df0bada6d457fc254b",
+      "checkedAt": "2026-12-16T08:19:40.807Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:3:20: error: unsupported escape sequence.\n    val pattern = \"\\d+\"\n                   ^^\n"
     },
     "tips/kotlin/kotlin-scripting": {
       "id": "b-55b0d3f1af8942ce",
