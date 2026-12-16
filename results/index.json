@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:20:02.001Z",
+  "updatedAt": "2026-12-16T10:19:51.847Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -577,6 +577,14 @@
       "checkedAt": "2026-12-16T08:19:40.807Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:3:20: error: unsupported escape sequence.\n    val pattern = \"\\d+\"\n                   ^^\n"
+    },
+    "tips/kotlin/kotlin-regular-expressions-a2": {
+      "id": "b-fbaa3e5b82c54fd1",
+      "status": "failed",
+      "hash": "9c382ab0882cad456bcfc06efb1489deb6c14508019494c9029c58068de9657c",
+      "checkedAt": "2026-12-16T10:19:20.393Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:3:58: error: unsupported escape sequence.\n    val pattern = Regex(\"[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}\")\n                                                         ^^\n"
     },
     "tips/kotlin/kotlin-scripting": {
       "id": "b-55b0d3f1af8942ce",
@@ -1837,6 +1845,14 @@
       "hash": "c5fec2630acb1090b4be10caa23999ffd00c4ffeba45b803c56014e42d6085f8",
       "checkedAt": "2026-12-05T20:18:30.711Z",
       "output": "10.99"
+    },
+    "tips/sql/data-virtualization-techniques-a3": {
+      "id": "b-ea4103b2655e4b98",
+      "status": "failed",
+      "hash": "8b2869ab765ac8b25ee886d4dac488e29e1bbbf3e032bed89e3bb1a9a6ba0fa1",
+      "checkedAt": "2026-12-16T10:19:35.822Z",
+      "output": "",
+      "message": "Exit code 1\nTraceback (most recent call last):\n  File \"/runner/sql_harness.py\", line 38, in <module>\n    main(sys.argv[1])\n  File \"/runner/sql_harness.py\", line 27, in main\n    cursor = connection.execute(statement)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsqlite3.OperationalError: no such table: main.sales\n"
     },
     "tips/sql/data-warehousing-concepts": {
       "id": "b-0c77d533542f452b",
