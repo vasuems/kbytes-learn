@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T14:38:46.555Z",
+  "updatedAt": "2026-12-16T15:20:55.786Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -180,6 +180,13 @@
       "hash": "f4677c26aa90ceec153c41e8d9bea53188a98c198af0f05f44c9d2b61199408e",
       "checkedAt": "2026-12-13T21:19:29.658Z",
       "output": "Hello, World!\n42"
+    },
+    "tips/java/instance-initialization": {
+      "id": "b-d750e51ec1f84790",
+      "status": "passed",
+      "hash": "2466d3fb91aceeac8b8c25b36cfeb905b771d29dab1c11e5d608b19652aecc98",
+      "checkedAt": "2026-12-16T15:20:25.871Z",
+      "output": "Initializing\nReady\nInitializing\nReady"
     },
     "tips/java/interface-methods": {
       "id": "b-b02ab8c7dd79495a",
