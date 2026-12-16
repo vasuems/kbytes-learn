@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T10:19:51.847Z",
+  "updatedAt": "2026-12-16T11:20:01.126Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -159,6 +159,13 @@
       "checkedAt": "2026-12-16T08:19:33.084Z",
       "output": "",
       "message": "Exit code 1\n/tip/Main.java:6: error: cannot assign a value to final variable pi\n            pi = 2.71;\n            ^\n1 error\nerror: compilation failed\n"
+    },
+    "tips/java/final-variables-a2": {
+      "id": "b-97de1f81c75e420b",
+      "status": "passed",
+      "hash": "e835817e96cf30970bbc278a40c5ca9c7ced9f0ed00cfdc72b4b8aa205f4619f",
+      "checkedAt": "2026-12-16T11:19:30.961Z",
+      "output": "3.14\n9.81"
     },
     "tips/java/functional-interfaces": {
       "id": "b-db87855d9431412d",
