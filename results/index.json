@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:19:57.376Z",
+  "updatedAt": "2026-12-17T20:20:15.269Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2119,6 +2119,13 @@
       "hash": "6fc4e35c9498b89af8de980cce74ad9efc955ab6f9809665230497c14a4dc34f",
       "checkedAt": "2026-11-28T21:18:56.957Z",
       "output": "1|John"
+    },
+    "tips/sql/query-pattern-analysis": {
+      "id": "b-be1213968d5b4f28",
+      "status": "passed",
+      "hash": "0b66dc31fe7cdce76562f5ba80ad9f54a637d8ca56158eea1eb60853e5ef09c6",
+      "checkedAt": "2026-12-17T20:19:55.917Z",
+      "output": "SELECT * FROM orders|1.2"
     },
     "tips/sql/query-performance-tuning": {
       "id": "b-104acd557e094732",
