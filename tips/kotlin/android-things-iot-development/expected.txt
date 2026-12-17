@@ -1,0 +1,2 @@
+Device: Robot
+Status: Online
