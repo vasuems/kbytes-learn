@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T16:21:07.004Z",
+  "updatedAt": "2026-12-17T17:21:04.531Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -576,6 +576,13 @@
       "checkedAt": "2026-12-17T13:20:45.740Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:2:5: error: modifier 'const' is not applicable to 'local variable'.\n    const val PI = 3.14\n    ^^^^^\n"
+    },
+    "tips/kotlin/kotlin-compiler-extension": {
+      "id": "b-14d57d438fca49e1",
+      "status": "passed",
+      "hash": "248109393cba366ccfe304bdde8b9dc071374d13d6d1e4c5cde26c5062d4b05e",
+      "checkedAt": "2026-12-17T17:20:38.710Z",
+      "output": "Hello World!\nHello Alice!"
     },
     "tips/kotlin/kotlin-coroutines-debugging": {
       "id": "b-dd564aa0eb4b4746",
@@ -1974,6 +1981,13 @@
       "hash": "644ddb244f52924b181572692df2cb267368284afeff6d73a9b2ec88227b04b1",
       "checkedAt": "2026-12-09T17:19:59.765Z",
       "output": "1|John\n2|Jane"
+    },
+    "tips/sql/database-sizing-estimation-a2": {
+      "id": "b-996715f96a3d4250",
+      "status": "passed",
+      "hash": "4e79bb66c6d90c7d94d175d8253bd1b99895bd556db32134b6d73119bda28d69",
+      "checkedAt": "2026-12-17T17:20:52.382Z",
+      "output": "1|John|john@example.com\n2|Jane|jane@example.com"
     },
     "tips/sql/database-views-a2": {
       "id": "b-826a8d68bb2040ab",
