@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:20:15.992Z",
+  "updatedAt": "2026-12-17T16:21:07.004Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -367,6 +367,13 @@
       "hash": "b9355aec41a6b61dae12eb33a28208988288dd6cb7df9d52ca7d96ddbc96ec66",
       "checkedAt": "2026-12-17T12:19:30.730Z",
       "output": "Apps available in Android Automotive OS:\n - Navigation\n - Music\n - Phone\n - Messages\nUse voice commands to stay safe while driving."
+    },
+    "tips/kotlin/android-things-iot-development": {
+      "id": "b-f2bb67006a994700",
+      "status": "passed",
+      "hash": "5c4a7afa3a65deda64a76756878023bba4d14085aa5c1875d0b14e919a415a77",
+      "checkedAt": "2026-12-17T16:20:39.305Z",
+      "output": "Device: Robot\nStatus: Online"
     },
     "tips/kotlin/contextual-action-bar": {
       "id": "b-9bb3a4adb238415b",
@@ -1844,6 +1851,14 @@
       "hash": "4602502280cfa31098ddf1f6f71941648cb2ce41aa7c75f0c8b66287c9c679fc",
       "checkedAt": "2026-12-16T17:19:38.761Z",
       "output": "users|user information\norders|order history"
+    },
+    "tips/sql/data-discovery-techniques": {
+      "id": "b-3ddd962e2bb94371",
+      "status": "failed",
+      "hash": "ab9b70770351c7e3d13781aabf16c6f7e8de0c733b8d0933b7af9d15cf870e29",
+      "checkedAt": "2026-12-17T16:20:52.201Z",
+      "output": "laptop|5\nphone|18",
+      "message": "Output differs from expected.txt:\nphone|23\nlaptop|5"
     },
     "tips/sql/data-distribution-methods": {
       "id": "b-8c46d01f874d4879",
