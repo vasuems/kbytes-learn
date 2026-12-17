@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:21:07.453Z",
+  "updatedAt": "2026-12-17T14:20:15.992Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -637,6 +637,13 @@
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:3:58: error: unsupported escape sequence.\n    val pattern = Regex(\"[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}\")\n                                                         ^^\n"
     },
+    "tips/kotlin/kotlin-runtime-type-checking": {
+      "id": "b-9376bef08fef46e5",
+      "status": "passed",
+      "hash": "d287e1b8f2446259b0adc418039fb0a5ae76d2621ac3ecbfde1fb2a4224d009f",
+      "checkedAt": "2026-12-17T14:19:43.135Z",
+      "output": "5\n124"
+    },
     "tips/kotlin/kotlin-scripting": {
       "id": "b-55b0d3f1af8942ce",
       "status": "passed",
@@ -946,6 +953,12 @@
       "checkedAt": "2026-12-10T12:19:27.867Z",
       "output": "",
       "message": "Output differs from expected.txt:\nnot syncing: Fatal exception"
+    },
+    "tips/linux/linux-ssh-keys": {
+      "id": "b-608637bb0aac44e3",
+      "status": "not-runnable",
+      "hash": "d1b076365376e260c296d565788854507b323fa0dc2dfff717ed90360f0b76c9",
+      "checkedAt": "2026-12-17T14:19:58.325Z"
     },
     "tips/linux/linux-syscall-table-a2": {
       "id": "b-9fd1a04cecac4bbe",
