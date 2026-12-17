@@ -1,0 +1,6 @@
+Apps available in Android Automotive OS:
+ - Navigation
+ - Music
+ - Phone
+ - Messages
+Use voice commands to stay safe while driving.
