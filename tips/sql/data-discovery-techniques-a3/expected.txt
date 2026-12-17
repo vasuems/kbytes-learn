@@ -1,0 +1,2 @@
+South|Phone|200
+South|Laptop|150
