@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:20:29.509Z",
+  "updatedAt": "2026-12-17T12:20:00.729Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -360,6 +360,13 @@
       "checkedAt": "2026-12-11T22:20:16.149Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'android'.\nimport android.accessibilityservice.AccessibilityServiceInfo\n       ^^^^^^^\n"
+    },
+    "tips/kotlin/android-automotive-os-a2": {
+      "id": "b-f1509c4ae6044289",
+      "status": "passed",
+      "hash": "b9355aec41a6b61dae12eb33a28208988288dd6cb7df9d52ca7d96ddbc96ec66",
+      "checkedAt": "2026-12-17T12:19:30.730Z",
+      "output": "Apps available in Android Automotive OS:\n - Navigation\n - Music\n - Phone\n - Messages\nUse voice commands to stay safe while driving."
     },
     "tips/kotlin/contextual-action-bar": {
       "id": "b-9bb3a4adb238415b",
