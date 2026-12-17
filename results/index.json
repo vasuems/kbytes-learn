@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T10:10:41.530Z",
+  "updatedAt": "2026-12-17T11:20:29.509Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -546,6 +546,14 @@
       "hash": "983d9518b20f9bd26d1103d89542d4919e1737268053fc2c64ac806470181962",
       "checkedAt": "2026-12-01T10:18:51.951Z",
       "output": "Transaction occurred"
+    },
+    "tips/kotlin/kotlin-compile-time-evaluation": {
+      "id": "b-40c35768fb634907",
+      "status": "failed",
+      "hash": "745dfdbb9633f525c713a0d6fada7603b8268fb6fc986d882e180b67e34d8978",
+      "checkedAt": "2026-12-17T11:20:01.947Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:2:5: error: modifier 'const' is not applicable to 'local variable'.\n    const val PI = 3.14\n    ^^^^^\n"
     },
     "tips/kotlin/kotlin-coroutines-debugging": {
       "id": "b-dd564aa0eb4b4746",
@@ -2075,6 +2083,14 @@
       "hash": "39274947a6d339a0eecfb70ee8cc85cd92aa96dacc2defe7d0298cb2abe93a83",
       "checkedAt": "2026-12-14T11:19:40.149Z",
       "output": "1|present\n2|unknown"
+    },
+    "tips/sql/realtime-data-validation-a2": {
+      "id": "b-6cf95e8aea6f4efa",
+      "status": "failed",
+      "hash": "60177803fddf5f29ad2a07e1212f44364946f3ca390eb386c0876c539fc9da5f",
+      "checkedAt": "2026-12-17T11:20:14.830Z",
+      "output": "",
+      "message": "Exit code 1\nTraceback (most recent call last):\n  File \"/runner/sql_harness.py\", line 38, in <module>\n    main(sys.argv[1])\n  File \"/runner/sql_harness.py\", line 27, in main\n    cursor = connection.execute(statement)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsqlite3.IntegrityError: UNIQUE constraint failed: users.username\n"
     },
     "tips/sql/referential-integrity-a3": {
       "id": "b-141cc76d19e24fe3",
