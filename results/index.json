@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:19:54.732Z",
+  "updatedAt": "2026-12-17T00:20:58.379Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -259,6 +259,13 @@
       "hash": "709a6080cdd8499f541088e8335a33fe497b2a4fee09f3baeabb6d53e51bccbb",
       "checkedAt": "2026-12-16T07:19:36.676Z",
       "output": "Hello, World!"
+    },
+    "tips/java/primitive-data-types": {
+      "id": "b-f0e823e74a05469e",
+      "status": "passed",
+      "hash": "48f925a07e1d493c62e1752174bf4a1c602b3bd8a7da4f27e38c92aed6eb7cfe",
+      "checkedAt": "2026-12-17T00:20:28.823Z",
+      "output": "10\n10.5"
     },
     "tips/java/records": {
       "id": "b-94da599be0a34353",
