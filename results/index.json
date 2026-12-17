@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T18:21:25.143Z",
+  "updatedAt": "2026-12-17T19:19:57.376Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1923,6 +1923,14 @@
       "hash": "649b109fab91ac1dcd70ebe9b315b75d5f27d4ed586cd889f15b2f96f4beb18a",
       "checkedAt": "2026-12-05T10:19:16.864Z",
       "output": "Alice|123 Maple Street\nBob|456 Oak Avenue"
+    },
+    "tips/sql/data-retention-policies-a2": {
+      "id": "b-68411ce522404a14",
+      "status": "failed",
+      "hash": "e4036de926e916e5c5444bc47c0eb6123c9a6c9061cb817fc1eb7e6b78c893cb",
+      "checkedAt": "2026-12-17T19:19:41.532Z",
+      "output": "3|info3|2023-10-01",
+      "message": "Output differs from expected.txt:\n2|info2|2023-03-01\n3|info3|2023-10-01"
     },
     "tips/sql/data-skew-handling": {
       "id": "b-eab0659a1ddc436c",
