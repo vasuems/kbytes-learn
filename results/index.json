@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:20:58.379Z",
+  "updatedAt": "2026-12-17T02:21:12.783Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -123,6 +123,13 @@
       "hash": "c22d4bb841aaae16f9c9ee8d27c175d40bf25e82344ed62c7b80f95c508dd29b",
       "checkedAt": "2026-12-08T11:19:06.726Z",
       "output": "The animal makes a sound\nThe animal makes a sound"
+    },
+    "tips/java/bitwise-operators": {
+      "id": "b-13dc46e827fe4b21",
+      "status": "passed",
+      "hash": "68c29d03b10017a922913ef167edeec19a1002998e197b263dd47b318f8b6add",
+      "checkedAt": "2026-12-17T02:20:41.781Z",
+      "output": "5\n10"
     },
     "tips/java/constructor-chaining": {
       "id": "b-5f5ad73d46704381",
