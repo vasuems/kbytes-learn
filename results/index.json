@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:20:00.729Z",
+  "updatedAt": "2026-12-17T13:21:07.453Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -559,6 +559,14 @@
       "status": "failed",
       "hash": "745dfdbb9633f525c713a0d6fada7603b8268fb6fc986d882e180b67e34d8978",
       "checkedAt": "2026-12-17T11:20:01.947Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:2:5: error: modifier 'const' is not applicable to 'local variable'.\n    const val PI = 3.14\n    ^^^^^\n"
+    },
+    "tips/kotlin/kotlin-compile-time-evaluation-a2": {
+      "id": "b-1599d7f2b7cc4e63",
+      "status": "failed",
+      "hash": "b70a24692702b46d7175c8f54bb9ab4c2f021e651a0c89eba8515e86808abedd",
+      "checkedAt": "2026-12-17T13:20:45.740Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:2:5: error: modifier 'const' is not applicable to 'local variable'.\n    const val PI = 3.14\n    ^^^^^\n"
     },
