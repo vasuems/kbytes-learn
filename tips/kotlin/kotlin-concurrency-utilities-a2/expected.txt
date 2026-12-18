@@ -1,0 +1,3 @@
+Main thread continues
+Background task started
+Background task finished

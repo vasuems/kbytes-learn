@@ -1,0 +1,2 @@
+Team A|1
+Team B|0
