@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:20:52.060Z",
+  "updatedAt": "2026-12-18T08:20:43.607Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -367,6 +367,13 @@
       "hash": "b9355aec41a6b61dae12eb33a28208988288dd6cb7df9d52ca7d96ddbc96ec66",
       "checkedAt": "2026-12-17T12:19:30.730Z",
       "output": "Apps available in Android Automotive OS:\n - Navigation\n - Music\n - Phone\n - Messages\nUse voice commands to stay safe while driving."
+    },
+    "tips/kotlin/android-machine-learning-kit-a2": {
+      "id": "b-799cd4729a7449a1",
+      "status": "passed",
+      "hash": "3b9d494c904956997b7909a971215cbf047b2b0707e11f45aa78208ee1a828f8",
+      "checkedAt": "2026-12-18T08:20:20.623Z",
+      "output": "Detected label: Person"
     },
     "tips/kotlin/android-things-iot-development": {
       "id": "b-f2bb67006a994700",
