@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:20:57.169Z",
+  "updatedAt": "2026-12-18T06:20:52.060Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -583,6 +583,14 @@
       "hash": "248109393cba366ccfe304bdde8b9dc071374d13d6d1e4c5cde26c5062d4b05e",
       "checkedAt": "2026-12-17T17:20:38.710Z",
       "output": "Hello World!\nHello Alice!"
+    },
+    "tips/kotlin/kotlin-concurrency-utilities-a2": {
+      "id": "b-fbe9c3709b0c4fe8",
+      "status": "failed",
+      "hash": "8ed96074a3878f4a2c8c4fe674a7603dd066c4edfa2b474baac02e2f869c9d55",
+      "checkedAt": "2026-12-18T06:20:23.720Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:4:5: error: unresolved reference 'GlobalScope'.\n    GlobalScope.launch {\n    ^^^^^^^^^^^\n/tip/main.kt:6:9: error: unresolved reference 'delay'.\n        delay(1000)\n        ^^^^^\n"
     },
     "tips/kotlin/kotlin-coroutines-debugging": {
       "id": "b-dd564aa0eb4b4746",
@@ -2176,6 +2184,13 @@
       "hash": "39274947a6d339a0eecfb70ee8cc85cd92aa96dacc2defe7d0298cb2abe93a83",
       "checkedAt": "2026-12-14T11:19:40.149Z",
       "output": "1|present\n2|unknown"
+    },
+    "tips/sql/realtime-data-processing-a3": {
+      "id": "b-cb0369288924465f",
+      "status": "passed",
+      "hash": "f027564c3d6d76d583e6b7ce64e6162179478824f7966364affc8da9e951f779",
+      "checkedAt": "2026-12-18T06:20:36.386Z",
+      "output": "Team A|1\nTeam B|0"
     },
     "tips/sql/realtime-data-validation-a2": {
       "id": "b-6cf95e8aea6f4efa",
