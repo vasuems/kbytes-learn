@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T09:52:47.162Z",
+  "updatedAt": "2026-12-18T19:20:09.638Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -367,6 +367,13 @@
       "hash": "b9355aec41a6b61dae12eb33a28208988288dd6cb7df9d52ca7d96ddbc96ec66",
       "checkedAt": "2026-12-17T12:19:30.730Z",
       "output": "Apps available in Android Automotive OS:\n - Navigation\n - Music\n - Phone\n - Messages\nUse voice commands to stay safe while driving."
+    },
+    "tips/kotlin/android-game-development-a2": {
+      "id": "b-6f5acc524ca5498c",
+      "status": "passed",
+      "hash": "3565b31e0ea1f6bab708b9c2ad50490081f556cab2fe8e2ad077873d5d173dfc",
+      "checkedAt": "2026-12-18T19:19:44.228Z",
+      "output": "Game started: score 0, lives 3\nGame updated: score 10, lives 2"
     },
     "tips/kotlin/android-machine-learning-kit-a2": {
       "id": "b-799cd4729a7449a1",
