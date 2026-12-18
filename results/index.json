@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:20:43.607Z",
+  "updatedAt": "2026-12-18T09:21:06.666Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2025,6 +2025,13 @@
       "hash": "644ddb244f52924b181572692df2cb267368284afeff6d73a9b2ec88227b04b1",
       "checkedAt": "2026-12-09T17:19:59.765Z",
       "output": "1|John\n2|Jane"
+    },
+    "tips/sql/database-microservices-a2": {
+      "id": "b-c1c5c96cd30c48f7",
+      "status": "passed",
+      "hash": "c9605c859593a44c00fe44d1e0dc7f738d2fe2b5dc6bccd5d3f9baaf1a33d3a9",
+      "checkedAt": "2026-12-18T09:20:42.191Z",
+      "output": "1|100.0\n2|200.0\n1|John\n2|Jane"
     },
     "tips/sql/database-sizing-estimation-a2": {
       "id": "b-996715f96a3d4250",
