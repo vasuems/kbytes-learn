@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:20:48.328Z",
+  "updatedAt": "2026-12-19T21:20:24.419Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -928,6 +928,13 @@
       "checkedAt": "2026-11-14T14:18:33.940Z",
       "output": "/tmp\n/tmp\n/tmp\n/tmp",
       "message": "Output differs from expected.txt:\n/tmp\n/home/user\n/tmp"
+    },
+    "tips/linux/cgroup-v2-cpu-weight": {
+      "id": "b-c322d64683184522",
+      "status": "passed",
+      "hash": "22bd47e968490079a7771d836a8eed4eb7c23ba4bc9ea0346916fde018b4d956",
+      "checkedAt": "2026-12-19T21:20:09.498Z",
+      "output": "Task1 weight: 10\nTask2 weight: 20\n0.333333\n0.666667"
     },
     "tips/linux/chmod-a3": {
       "id": "b-ff8f57e0b1eb4059",
@@ -2328,6 +2335,13 @@
       "checkedAt": "2026-12-19T19:20:32.030Z",
       "output": "70-79|1\n80-89|2\n90-100|2",
       "message": "Output differs from expected.txt:\n90-100|2\n80-89|2\n70-79|1"
+    },
+    "tips/sql/statistics-histograms-a3": {
+      "id": "b-88421b2a138d4609",
+      "status": "passed",
+      "hash": "b7472315966e4816ee5f902f11c2c1312ce4b6bc0b80879d99e8310835b0fbcd",
+      "checkedAt": "2026-12-19T21:20:11.888Z",
+      "output": "10|2\n20|1"
     },
     "tips/sql/subqueries-in-select": {
       "id": "b-f11e1b314aba456e",
