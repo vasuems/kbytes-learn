@@ -1,0 +1,6 @@
+Kotlin code: println('Hello, World!')
+Bytecode generation starts...
+Bytecode generated successfully
+Executing bytecode...
+Hello, World!
+Execution completed
