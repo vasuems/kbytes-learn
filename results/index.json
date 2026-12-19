@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:20:46.108Z",
+  "updatedAt": "2026-12-19T16:20:57.324Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1002,6 +1002,14 @@
       "checkedAt": "2026-12-05T20:18:27.920Z",
       "output": "",
       "message": "Exit code 2\ndu: cannot access '*': No such file or directory\n/tip/main.sh: line 2: syntax error near unexpected token `|'\n/tip/main.sh: line 2: `| sort -h -r '\n"
+    },
+    "tips/linux/kubernetes-network-attachment-a2": {
+      "id": "b-7bd1d2cfeffa4493",
+      "status": "failed",
+      "hash": "ce5c852415a3a137ddbcb07d17bc47db0baa19a4488b6be6aee9afc72f71d669",
+      "checkedAt": "2026-12-19T16:20:34.202Z",
+      "output": "pod1:Pod 1: 10.0.0.1\npod2:Pod 2: 10.0.0.2\n10.0.0.1\n10.0.0.2",
+      "message": "Output differs from expected.txt:\nPod 1: 10.0.0.1\nPod 2: 10.0.0.2\n10.0.0.1\n10.0.0.2"
     },
     "tips/linux/linux-disk-buffering": {
       "id": "b-71ac61db5e974d96",
