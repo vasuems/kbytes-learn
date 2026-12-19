@@ -1,0 +1,2 @@
+The latest Android version is Tiramisu
+It has improved performance and security
