@@ -1,0 +1,4 @@
+Task1 weight: 10
+Task2 weight: 20
+0.333333
+0.666667
