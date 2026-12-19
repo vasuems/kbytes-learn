@@ -1,0 +1,4 @@
+1|aaaabbbbcccc
+2|abcabcabcabc
+1|a4b4c4
+2|abc4
