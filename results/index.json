@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:20:57.324Z",
+  "updatedAt": "2026-12-19T19:20:48.328Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1924,6 +1924,13 @@
       "checkedAt": "2026-12-16T17:19:38.761Z",
       "output": "users|user information\norders|order history"
     },
+    "tips/sql/data-compression-ratio": {
+      "id": "b-8b0e13c60fef437e",
+      "status": "passed",
+      "hash": "5f321906be2da30afd21102400ed0f96ae80a953e1c531cdef7f11278597aa0c",
+      "checkedAt": "2026-12-19T19:20:27.755Z",
+      "output": "1|aaaabbbbcccc\n2|abcabcabcabc\n1|a4b4c4\n2|abc4"
+    },
     "tips/sql/data-discovery-techniques": {
       "id": "b-3ddd962e2bb94371",
       "status": "failed",
@@ -2313,6 +2320,14 @@
       "hash": "d4aa4f44c0d89aeee280a8bbe40c7bcf0c683791b82bf248d9ccdf5dbb1bb149",
       "checkedAt": "2026-12-10T03:19:08.202Z",
       "output": "20.0|3"
+    },
+    "tips/sql/statistics-histograms-a2": {
+      "id": "b-f2205bf027984166",
+      "status": "failed",
+      "hash": "82f1aca1d6da9fc052f170b6d2f9251554e83aafcbaf174f72136fb2bedadd09",
+      "checkedAt": "2026-12-19T19:20:32.030Z",
+      "output": "70-79|1\n80-89|2\n90-100|2",
+      "message": "Output differs from expected.txt:\n90-100|2\n80-89|2\n70-79|1"
     },
     "tips/sql/subqueries-in-select": {
       "id": "b-f11e1b314aba456e",
