@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:20:59.742Z",
+  "updatedAt": "2026-12-19T13:20:09.341Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -374,6 +374,13 @@
       "hash": "b9355aec41a6b61dae12eb33a28208988288dd6cb7df9d52ca7d96ddbc96ec66",
       "checkedAt": "2026-12-17T12:19:30.730Z",
       "output": "Apps available in Android Automotive OS:\n - Navigation\n - Music\n - Phone\n - Messages\nUse voice commands to stay safe while driving."
+    },
+    "tips/kotlin/android-device-administration-a2": {
+      "id": "b-24b2898c7bb5427d",
+      "status": "passed",
+      "hash": "33980b64c29ff29c6446af30e09f7a7b582e7c44e492e96bd166614cead88349",
+      "checkedAt": "2026-12-19T13:19:41.380Z",
+      "output": "Device locked due to security policy."
     },
     "tips/kotlin/android-game-development-a2": {
       "id": "b-6f5acc524ca5498c",
