@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:20:09.341Z",
+  "updatedAt": "2026-12-19T15:20:46.108Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -402,6 +402,13 @@
       "hash": "5c4a7afa3a65deda64a76756878023bba4d14085aa5c1875d0b14e919a415a77",
       "checkedAt": "2026-12-17T16:20:39.305Z",
       "output": "Device: Robot\nStatus: Online"
+    },
+    "tips/kotlin/android-tiramisu": {
+      "id": "b-43b283db6f6b4aaf",
+      "status": "passed",
+      "hash": "6f9a59ac4f6c9f7d5350612fa65d6a70377b62cca8cdfabd172013de694a77a7",
+      "checkedAt": "2026-12-19T15:20:20.676Z",
+      "output": "The latest Android version is Tiramisu\nIt has improved performance and security"
     },
     "tips/kotlin/contextual-action-bar": {
       "id": "b-9bb3a4adb238415b",
