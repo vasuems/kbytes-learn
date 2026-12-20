@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:20:53.583Z",
+  "updatedAt": "2026-12-20T20:20:55.396Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -775,6 +775,13 @@
       "hash": "9fdbc91dd8cd5920d249f736b10d60b5aabde698d725e1aab12e98fc359cb67a",
       "checkedAt": "2026-12-07T21:19:11.960Z",
       "output": "4\n9"
+    },
+    "tips/kotlin/kotlin-sealed-class-inheritance-a2": {
+      "id": "b-dc5daa9cf2384906",
+      "status": "passed",
+      "hash": "8351850bad48ea772267b96ad2e6e0fb797bbd0f83599ff7911961950fd01607",
+      "checkedAt": "2026-12-20T20:20:11.259Z",
+      "output": "Won\nLost"
     },
     "tips/kotlin/kotlin-string-formatting": {
       "id": "b-5a6e85e503e542c5",
@@ -2063,6 +2070,13 @@
       "hash": "5bc15a06059164050afa0d4997fd9897016ef1359f8c46812c1f9f47cfec5284",
       "checkedAt": "2026-12-13T12:19:29.604Z",
       "output": "1|John\n2|Jane"
+    },
+    "tips/sql/data-placement-strategies": {
+      "id": "b-688c66b19bc94d93",
+      "status": "passed",
+      "hash": "9d968806adaa22dd41ef8a8a263f505dc1e2ff1615a4a8a72b5c639c079d3873",
+      "checkedAt": "2026-12-20T20:20:30.268Z",
+      "output": "quick\nslow"
     },
     "tips/sql/data-provenance-tracking-a3": {
       "id": "b-c9f95b241def468c",
