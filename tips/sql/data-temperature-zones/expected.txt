@@ -1,0 +1,4 @@
+1|recent sale
+2|another recent sale
+1|old sale
+2|another old sale
