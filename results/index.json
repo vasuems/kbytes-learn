@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:20:33.532Z",
+  "updatedAt": "2026-12-20T07:20:30.707Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -691,6 +691,13 @@
       "hash": "b8cb4f004b18c3abc20c018efd26228e63f1368fa0684dc684280fe501762fdb",
       "checkedAt": "2026-12-15T23:18:54.959Z",
       "output": "[B, C]\n[A, D]"
+    },
+    "tips/kotlin/kotlin-memoization": {
+      "id": "b-b122876cbdc94588",
+      "status": "passed",
+      "hash": "83a8bb0dc4b141abf47b4fd15ea1b56d9011eff752d9f769c44a74f4f0e14039",
+      "checkedAt": "2026-12-20T07:20:03.951Z",
+      "output": "120\n120"
     },
     "tips/kotlin/kotlin-native-concurrency": {
       "id": "b-ca01ce88ad5e4283",
@@ -2054,6 +2061,13 @@
       "hash": "f38cec1f12918ded98c1177137207bf04ec88fd44d1a0a6cc2c67204cc9b7b03",
       "checkedAt": "2026-12-12T01:19:35.018Z",
       "output": "1|a\n2|a\n3|a\n4|b\n1|a\n2|b\n3|c\n4|d"
+    },
+    "tips/sql/data-temperature-zones": {
+      "id": "b-23f8826ec8804277",
+      "status": "passed",
+      "hash": "0b4b409e971a7c5627bfec009e9ca49f87314beddcfec968cfb4b6753985d6cf",
+      "checkedAt": "2026-12-20T07:20:16.825Z",
+      "output": "1|recent sale\n2|another recent sale\n1|old sale\n2|another old sale"
     },
     "tips/sql/data-typing": {
       "id": "b-915dfd5bc5d44d85",
