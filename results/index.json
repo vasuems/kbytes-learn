@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:20:24.106Z",
+  "updatedAt": "2026-12-20T15:21:04.837Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -700,6 +700,14 @@
       "hash": "3845f375922d1cd27a50db61d35a2b444cf3ba252caf7cb27341213a7b59d9aa",
       "checkedAt": "2026-12-09T18:19:28.178Z",
       "output": "Caught exception: Something went wrong\nApp is still running"
+    },
+    "tips/kotlin/kotlin-flow-retry-a3": {
+      "id": "b-5951fb9cdbdd43ca",
+      "status": "failed",
+      "hash": "196e1d89254d61bda908884d7596d2b650ef655e3939b704bcbbcb53e0c40848",
+      "checkedAt": "2026-12-20T15:20:38.458Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.flow.flow\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.flow.retry\n       ^^^^^^^\n/tip/main.kt:3:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.runBlocking\n       ^^^^^^^\n/tip/main.kt:5:14: error: unresolved reference 'runBlocking'.\nfun main() = runBlocking {\n             ^^^^^^^^^^^\n/tip/main.kt:6:20: error: unresolved reference 'flow'.\n    val dataFlow = flow {\n                   ^^^^\n"
     },
     "tips/kotlin/kotlin-graph-algorithms-a2": {
       "id": "b-c2b0182a26714958",
