@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:20:08.183Z",
+  "updatedAt": "2026-12-20T13:20:24.106Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2142,6 +2142,14 @@
       "hash": "5889406983cfda12f95e038b4c43419b90f6f7f037a8ed3c0aed43325b811946",
       "checkedAt": "2026-12-08T07:18:48.576Z",
       "output": "1|added table\n2|updated column"
+    },
+    "tips/sql/database-change-tracking": {
+      "id": "b-4fed062ad4a24bcd",
+      "status": "failed",
+      "hash": "cbd4279b2aad0f8bda67b1b5ebb49f2992b51439ced6e2f4fff519167efcd1cc",
+      "checkedAt": "2026-12-20T13:20:10.091Z",
+      "output": "",
+      "message": "Exit code 1\nIncomplete SQL statement at the end: CREATE TABLE orders (id INTEGER, total REAL)\nINSERT INTO orders VALUES (1, 10.0)\n"
     },
     "tips/sql/database-memory-management-a2": {
       "id": "b-86ce433ff1564a20",
