@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T09:35:42.100Z",
+  "updatedAt": "2026-12-20T11:20:08.183Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -671,6 +671,14 @@
       "checkedAt": "2026-12-20T09:20:06.752Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:4:5: error: unresolved reference 'runBlocking'.\n    runBlocking {\n    ^^^^^^^^^^^\n/tip/main.kt:6:13: error: unresolved reference 'withTimeout'.\n            withTimeout(100) {\n            ^^^^^^^^^^^\n/tip/main.kt:7:17: error: unresolved reference 'delay'.\n                delay(1000)\n                ^^^^^\n/tip/main.kt:10:21: error: unresolved reference 'TimeoutCancellationException'.\n        } catch (e: TimeoutCancellationException) {\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"
+    },
+    "tips/kotlin/kotlin-coroutines-timeout-a2": {
+      "id": "b-9d090912b35e41df",
+      "status": "failed",
+      "hash": "b0fd0d5de99072c63663183f1e70161d3b6696e41d77d9de12d665c63b132959",
+      "checkedAt": "2026-12-20T11:19:37.804Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:4:5: error: unresolved reference 'runBlocking'.\n    runBlocking {\n    ^^^^^^^^^^^\n/tip/main.kt:6:13: error: unresolved reference 'withTimeout'.\n            withTimeout(1000) {\n            ^^^^^^^^^^^\n/tip/main.kt:7:17: error: unresolved reference 'delay'.\n                delay(2000)\n                ^^^^^\n/tip/main.kt:10:21: error: unresolved reference 'TimeoutCancellationException'.\n        } catch (e: TimeoutCancellationException) {\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"
     },
     "tips/kotlin/kotlin-dsl-creation": {
       "id": "b-3902227e60a34cc8",
