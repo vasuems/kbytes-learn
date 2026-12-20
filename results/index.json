@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:21:04.837Z",
+  "updatedAt": "2026-12-20T17:21:15.304Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -775,6 +775,13 @@
       "hash": "9fdbc91dd8cd5920d249f736b10d60b5aabde698d725e1aab12e98fc359cb67a",
       "checkedAt": "2026-12-07T21:19:11.960Z",
       "output": "4\n9"
+    },
+    "tips/kotlin/kotlin-string-formatting": {
+      "id": "b-5a6e85e503e542c5",
+      "status": "passed",
+      "hash": "a35f6cfc27d82ec58c63b01102ffaae827e05234c5c9b289aec6f692f76b0fc3",
+      "checkedAt": "2026-12-20T17:20:51.989Z",
+      "output": "Hello, Alice! You are 30 years old.\nYou walked 5000 steps today!"
     },
     "tips/kotlin/kotlinx-serialization": {
       "id": "b-baac623e1b1f4b18",
