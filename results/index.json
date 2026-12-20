@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:20:27.271Z",
+  "updatedAt": "2026-12-20T06:20:33.532Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -699,6 +699,14 @@
       "checkedAt": "2026-12-20T04:20:17.929Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:4:5: error: unresolved reference 'GlobalScope'.\n    GlobalScope.launch {\n    ^^^^^^^^^^^\n/tip/main.kt:5:9: error: unresolved reference 'delay'.\n        delay(1000)\n        ^^^^^\n/tip/main.kt:8:5: error: unresolved reference 'GlobalScope'.\n    GlobalScope.launch {\n    ^^^^^^^^^^^\n/tip/main.kt:9:9: error: unresolved reference 'delay'.\n        delay(500)\n        ^^^^^\n"
+    },
+    "tips/kotlin/kotlin-native-concurrency-a2": {
+      "id": "b-304bd278a02048f0",
+      "status": "failed",
+      "hash": "9563ed9b2b7d942d5272391fdeb652d02b7e873e8c21ea9525d8285a8327b11f",
+      "checkedAt": "2026-12-20T06:20:05.558Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:4:5: error: unresolved reference 'GlobalScope'.\n    GlobalScope.launch {\n    ^^^^^^^^^^^\n/tip/main.kt:6:9: error: unresolved reference 'delay'.\n        delay(1000)\n        ^^^^^\n/tip/main.kt:9:5: error: unresolved reference 'GlobalScope'.\n    GlobalScope.launch {\n    ^^^^^^^^^^^\n/tip/main.kt:11:9: error: unresolved reference 'delay'.\n        delay(500)\n        ^^^^^\n"
     },
     "tips/kotlin/kotlin-property-delegates-a2": {
       "id": "b-65ee72d9aa7944ee",
