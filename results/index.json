@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:21:15.304Z",
+  "updatedAt": "2026-12-20T18:20:53.583Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1101,6 +1101,14 @@
       "output": "",
       "message": "Output differs from expected.txt:\nnot syncing: Fatal exception"
     },
+    "tips/linux/linux-network-traffic-control-a2": {
+      "id": "b-73a3420d5f9d405b",
+      "status": "failed",
+      "hash": "592902a0055287f5e02c0b3727fa4a2b1e7e640703ae3986cb3caba58a8f0968",
+      "checkedAt": "2026-12-20T18:20:31.390Z",
+      "output": "",
+      "message": "Exit code 127\n/tip/main.sh: line 1: tc: command not found\n/tip/main.sh: line 2: tc: command not found\n/tip/main.sh: line 3: tc: command not found\n"
+    },
     "tips/linux/linux-ssh-keys": {
       "id": "b-608637bb0aac44e3",
       "status": "not-runnable",
@@ -2122,6 +2130,13 @@
       "checkedAt": "2026-12-16T10:19:35.822Z",
       "output": "",
       "message": "Exit code 1\nTraceback (most recent call last):\n  File \"/runner/sql_harness.py\", line 38, in <module>\n    main(sys.argv[1])\n  File \"/runner/sql_harness.py\", line 27, in main\n    cursor = connection.execute(statement)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsqlite3.OperationalError: no such table: main.sales\n"
+    },
+    "tips/sql/data-warehouse-optimization": {
+      "id": "b-955053d0a2a14793",
+      "status": "passed",
+      "hash": "1c42a6b793aac06182bddc617cc58e1371022b31df76e2f25d7da7a1cbd46b65",
+      "checkedAt": "2026-12-20T18:20:34.246Z",
+      "output": "2|200.0"
     },
     "tips/sql/data-warehouse-schema": {
       "id": "b-c9ee973148194d3f",
