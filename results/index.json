@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:20:24.419Z",
+  "updatedAt": "2026-12-20T02:20:30.064Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -409,6 +409,13 @@
       "hash": "6f9a59ac4f6c9f7d5350612fa65d6a70377b62cca8cdfabd172013de694a77a7",
       "checkedAt": "2026-12-19T15:20:20.676Z",
       "output": "The latest Android version is Tiramisu\nIt has improved performance and security"
+    },
+    "tips/kotlin/android-virtual-reality": {
+      "id": "b-04e777049f284583",
+      "status": "passed",
+      "hash": "ef8b80095fa017892017f6fc905f726f168fae548710ce307317dc93e8142815",
+      "checkedAt": "2026-12-20T02:20:07.958Z",
+      "output": "Android VR\nImmersive apps\n3D tour"
     },
     "tips/kotlin/contextual-action-bar": {
       "id": "b-9bb3a4adb238415b",
