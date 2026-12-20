@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:20:47.755Z",
+  "updatedAt": "2026-12-20T05:20:27.271Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1981,6 +1981,13 @@
       "hash": "67228ae8a8b6a5982a0a23e5c16daedd706cec17cfe44ebffc90850062dd4b96",
       "checkedAt": "2026-12-18T04:20:42.478Z",
       "output": "2|item2|2022-01-15"
+    },
+    "tips/sql/data-freshness-thresholds": {
+      "id": "b-e8a6c4b23a3d4aeb",
+      "status": "passed",
+      "hash": "ee61b04cded2e0814d04aa21eaa6e6986265708a3f04a633975272243121a81e",
+      "checkedAt": "2026-12-20T05:20:14.118Z",
+      "output": "2|2022-01-02 12:00:00"
     },
     "tips/sql/data-lineage-tracking-a3": {
       "id": "b-66f1ac8248894e34",
