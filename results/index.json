@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:21:07.862Z",
+  "updatedAt": "2026-12-21T10:20:03.055Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -722,6 +722,14 @@
       "hash": "b8cb4f004b18c3abc20c018efd26228e63f1368fa0684dc684280fe501762fdb",
       "checkedAt": "2026-12-15T23:18:54.959Z",
       "output": "[B, C]\n[A, D]"
+    },
+    "tips/kotlin/kotlin-http-client": {
+      "id": "b-56c4528570cb4b3b",
+      "status": "failed",
+      "hash": "70e59e7bb8271c942a439eacce08dd9ba54a6435644ffbb7ee235afe1c19cd3e",
+      "checkedAt": "2026-12-21T10:19:38.665Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.runBlocking\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'io'.\nimport io.ktor.client.*\n       ^^\n/tip/main.kt:3:8: error: unresolved reference 'io'.\nimport io.ktor.client.request.*\n       ^^\n/tip/main.kt:5:14: error: unresolved reference 'runBlocking'.\nfun main() = runBlocking {\n             ^^^^^^^^^^^\n/tip/main.kt:5:26: error: unresolved reference 'close'.\nfun main() = runBlocking {\n                         ^\n/tip/main.kt:6:18: error: unresolved reference 'HttpClient'.\n    val client = HttpClient()\n                 ^^^^^^^^^^\n/tip/main.kt:8:33: error: unresolved reference 'body'.\n    val responseBody = response.body<String>()\n                                ^^^^\n"
     },
     "tips/kotlin/kotlin-memoization": {
       "id": "b-b122876cbdc94588",
