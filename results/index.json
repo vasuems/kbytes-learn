@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:20:13.619Z",
+  "updatedAt": "2026-12-21T21:21:57.788Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2382,6 +2382,14 @@
       "checkedAt": "2026-12-19T09:20:38.961Z",
       "output": "2|0|0|SCAN users",
       "message": "Output differs from expected.txt:\n0|0|0|SCAN TABLE users"
+    },
+    "tips/sql/query-result-sampling-a2": {
+      "id": "b-c4964bf9a9bd4ad9",
+      "status": "failed",
+      "hash": "f0f6c8f94a8c3378ed589ed29456bb23a945895d499c78b35c5c8d7bce55ba2d",
+      "checkedAt": "2026-12-21T21:21:35.558Z",
+      "output": "",
+      "message": "Exit code 1\nIncomplete SQL statement at the end: CREATE TABLE customers (id, name, age)\nINSERT INTO customers VALUES (1, 'John', \n"
     },
     "tips/sql/query-rewrite-techniques-a2": {
       "id": "b-e7e989fd5cdc4849",
