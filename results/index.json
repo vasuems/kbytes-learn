@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:21:56.191Z",
+  "updatedAt": "2026-12-21T01:21:07.862Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2013,6 +2013,13 @@
       "hash": "4602502280cfa31098ddf1f6f71941648cb2ce41aa7c75f0c8b66287c9c679fc",
       "checkedAt": "2026-12-16T17:19:38.761Z",
       "output": "users|user information\norders|order history"
+    },
+    "tips/sql/data-center-energy-efficiency": {
+      "id": "b-746f33f88c034171",
+      "status": "passed",
+      "hash": "0501b0af861661c78c0653c2d3412306992673ec9e9a60bf85f45a36c2fe070f",
+      "checkedAt": "2026-12-21T01:20:54.630Z",
+      "output": "A|220\nB|50"
     },
     "tips/sql/data-compression-ratio": {
       "id": "b-8b0e13c60fef437e",
