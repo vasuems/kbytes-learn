@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:22:01.188Z",
+  "updatedAt": "2026-12-22T14:21:17.422Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -722,6 +722,14 @@
       "checkedAt": "2026-12-22T12:21:33.405Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.flow.flow\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.flow.collect\n       ^^^^^^^\n/tip/main.kt:3:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.runBlocking\n       ^^^^^^^\n/tip/main.kt:5:14: error: unresolved reference 'runBlocking'.\nfun main() = runBlocking {\n             ^^^^^^^^^^^\n/tip/main.kt:5:26: error: unresolved reference 'collect'.\nfun main() = runBlocking {\n                         ^\n/tip/main.kt:6:21: error: unresolved reference 'flow'.\n    val fruitFlow = flow {\n                    ^^^^\n/tip/main.kt:9:13: error: unresolved reference 'emit'.\n            emit(fruit)\n            ^^^^\n/tip/main.kt:12:25: error: cannot infer type for this parameter. Please specify it explicitly.\n    fruitFlow.collect { fruit -> println(fruit) }\n                        ^^^^^\n"
+    },
+    "tips/kotlin/kotlin-flow-context-a3": {
+      "id": "b-bac29be39d0a4e39",
+      "status": "failed",
+      "hash": "22a7d2de6eb4490e234332ae1ad385ce179be17b38db312a83ee290d9e8ad0e9",
+      "checkedAt": "2026-12-22T14:20:54.072Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:3:14: error: unresolved reference 'runBlocking'.\nfun main() = runBlocking {\n             ^^^^^^^^^^^\n/tip/main.kt:3:26: error: unresolved reference 'collect'.\nfun main() = runBlocking {\n                         ^\n/tip/main.kt:4:23: error: unresolved reference 'asFlow'.\n    val flow = (1..3).asFlow().onEach { delay(100) }\n                      ^^^^^^\n/tip/main.kt:4:39: error: unresolved reference 'delay'.\n    val flow = (1..3).asFlow().onEach { delay(100) }\n                                      ^^^^^^^^^^^^^^\n/tip/main.kt:4:41: error: unresolved reference 'delay'.\n    val flow = (1..3).asFlow().onEach { delay(100) }\n                                        ^^^^^\n/tip/main.kt:5:10: error: unresolved reference 'flowOn'.\n    flow.flowOn(Dispatchers.IO).collect { value ->\n         ^^^^^^\n/tip/main.kt:5:17: error: unresolved reference 'Dispatchers'.\n    flow.flowOn(Dispatchers.IO).collect { value ->\n                ^^^^^^^^^^^\n/tip/main.kt:5:43: error: cannot infer type for this parameter. Please specify it explicitly.\n    flow.flowOn(Dispatchers.IO).collect { value ->\n                                          ^^^^^\n"
     },
     "tips/kotlin/kotlin-flow-exception-handling": {
       "id": "b-411f8d85e97545f6",
