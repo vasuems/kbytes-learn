@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T18:20:40.680Z",
+  "updatedAt": "2026-12-22T20:21:29.563Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2151,6 +2151,14 @@
       "checkedAt": "2026-12-22T18:20:26.786Z",
       "output": "1|initial\n2|updated",
       "message": "Output differs from expected.txt:\n1 | initial\n2 | updated"
+    },
+    "tips/sql/data-pipeline-versioning-a2": {
+      "id": "b-9196110fd9684299",
+      "status": "failed",
+      "hash": "811559332d6ba883582338c39d2ad106862b4bc47a3c6fa2f5b72f8dbb50554e",
+      "checkedAt": "2026-12-22T20:21:15.156Z",
+      "output": "1|initial data\n2|updated data",
+      "message": "Output differs from expected.txt:\n1 | initial data\n2 | updated data"
     },
     "tips/sql/data-placement-strategies": {
       "id": "b-688c66b19bc94d93",
