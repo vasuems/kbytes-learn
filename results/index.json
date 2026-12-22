@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T21:21:12.649Z",
+  "updatedAt": "2026-12-22T22:20:53.356Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -820,6 +820,14 @@
       "checkedAt": "2026-12-16T10:19:20.393Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:3:58: error: unsupported escape sequence.\n    val pattern = Regex(\"[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}\")\n                                                         ^^\n"
+    },
+    "tips/kotlin/kotlin-runtime-assertions-a3": {
+      "id": "b-1beb83aeb4b04473",
+      "status": "failed",
+      "hash": "8d57686cdde49a3ff30781a791cd6867dec4b2b6c8fd4e3196c096e00e0b0757",
+      "checkedAt": "2026-12-22T22:20:23.184Z",
+      "output": "Account balance is valid",
+      "message": "Output differs from expected.txt:\nAccount balance is valid\nAccount balance is invalid"
     },
     "tips/kotlin/kotlin-runtime-type-checking": {
       "id": "b-9376bef08fef46e5",
@@ -2164,6 +2172,14 @@
       "status": "failed",
       "hash": "811559332d6ba883582338c39d2ad106862b4bc47a3c6fa2f5b72f8dbb50554e",
       "checkedAt": "2026-12-22T20:21:15.156Z",
+      "output": "1|initial data\n2|updated data",
+      "message": "Output differs from expected.txt:\n1 | initial data\n2 | updated data"
+    },
+    "tips/sql/data-pipeline-versioning-a3": {
+      "id": "b-964272bafd5040c7",
+      "status": "failed",
+      "hash": "811559332d6ba883582338c39d2ad106862b4bc47a3c6fa2f5b72f8dbb50554e",
+      "checkedAt": "2026-12-22T22:20:39.018Z",
       "output": "1|initial data\n2|updated data",
       "message": "Output differs from expected.txt:\n1 | initial data\n2 | updated data"
     },
