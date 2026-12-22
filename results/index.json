@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:21:41.989Z",
+  "updatedAt": "2026-12-22T18:20:40.680Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2144,6 +2144,14 @@
       "checkedAt": "2026-12-13T12:19:29.604Z",
       "output": "1|John\n2|Jane"
     },
+    "tips/sql/data-pipeline-versioning": {
+      "id": "b-2e78b9a101c64981",
+      "status": "failed",
+      "hash": "7a7da4199d7be6caf96900693d826a4d5c8dd96aa4d72da8bab657fbdc7734a3",
+      "checkedAt": "2026-12-22T18:20:26.786Z",
+      "output": "1|initial\n2|updated",
+      "message": "Output differs from expected.txt:\n1 | initial\n2 | updated"
+    },
     "tips/sql/data-placement-strategies": {
       "id": "b-688c66b19bc94d93",
       "status": "passed",
@@ -2426,6 +2434,14 @@
       "checkedAt": "2026-12-19T09:20:38.961Z",
       "output": "2|0|0|SCAN users",
       "message": "Output differs from expected.txt:\n0|0|0|SCAN TABLE users"
+    },
+    "tips/sql/query-result-replication-a3": {
+      "id": "b-84349164b1044b99",
+      "status": "failed",
+      "hash": "257647e04279533d862e8af63173f312f4e060f1620254c6249cab90501a5158",
+      "checkedAt": "2026-12-22T18:20:30.052Z",
+      "output": "",
+      "message": "Exit code 1\nIncomplete SQL statement at the end: CREATE TABLE test (id, name)\nINSERT INTO test VALUES (1, 'John')\nINSERT INTO tes\n"
     },
     "tips/sql/query-result-sampling-a2": {
       "id": "b-c4964bf9a9bd4ad9",
