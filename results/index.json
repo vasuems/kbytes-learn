@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:21:57.788Z",
+  "updatedAt": "2026-12-22T01:20:03.849Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -374,6 +374,13 @@
       "hash": "b9355aec41a6b61dae12eb33a28208988288dd6cb7df9d52ca7d96ddbc96ec66",
       "checkedAt": "2026-12-17T12:19:30.730Z",
       "output": "Apps available in Android Automotive OS:\n - Navigation\n - Music\n - Phone\n - Messages\nUse voice commands to stay safe while driving."
+    },
+    "tips/kotlin/android-bluetooth-low-energy": {
+      "id": "b-2b852756f3264225",
+      "status": "passed",
+      "hash": "7278bdea3f97b251bd0f0c55dcd2c59ec9d3b55f7144f0be09054070a0c92b77",
+      "checkedAt": "2026-12-22T01:19:36.974Z",
+      "output": "Scanning for Fitness Tracker...\nConnected to Fitness Tracker.\nReceiving data from Fitness Tracker..."
     },
     "tips/kotlin/android-device-administration-a2": {
       "id": "b-24b2898c7bb5427d",
