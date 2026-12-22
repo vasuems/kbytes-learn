@@ -1,0 +1,6 @@
+CREATE TABLE test (id, name)
+INSERT INTO test VALUES (1, 'John')
+INSERT INTO test VALUES (2, 'Jane')
+SELECT * FROM test
+UNION ALL
+SELECT * FROM test
