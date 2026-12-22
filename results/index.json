@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T10:31:43.009Z",
+  "updatedAt": "2026-12-22T12:22:01.188Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -714,6 +714,14 @@
       "hash": "2ba96d56f6760d0f540c5f3eb1c97a26e0db18c25d1e1fbad081ac5ebf0bf2b1",
       "checkedAt": "2026-12-12T05:19:35.331Z",
       "output": "Method 1 called\nMethod 2 called"
+    },
+    "tips/kotlin/kotlin-flow-context": {
+      "id": "b-550a169d50ee4ff9",
+      "status": "failed",
+      "hash": "8a1dea3354e8e17e080a8b10b749edbbd17e4a1305f56c9efb62793bd37fb161",
+      "checkedAt": "2026-12-22T12:21:33.405Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.flow.flow\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.flow.collect\n       ^^^^^^^\n/tip/main.kt:3:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.runBlocking\n       ^^^^^^^\n/tip/main.kt:5:14: error: unresolved reference 'runBlocking'.\nfun main() = runBlocking {\n             ^^^^^^^^^^^\n/tip/main.kt:5:26: error: unresolved reference 'collect'.\nfun main() = runBlocking {\n                         ^\n/tip/main.kt:6:21: error: unresolved reference 'flow'.\n    val fruitFlow = flow {\n                    ^^^^\n/tip/main.kt:9:13: error: unresolved reference 'emit'.\n            emit(fruit)\n            ^^^^\n/tip/main.kt:12:25: error: cannot infer type for this parameter. Please specify it explicitly.\n    fruitFlow.collect { fruit -> println(fruit) }\n                        ^^^^^\n"
     },
     "tips/kotlin/kotlin-flow-exception-handling": {
       "id": "b-411f8d85e97545f6",
@@ -2007,6 +2015,13 @@
       "checkedAt": "2026-12-09T01:19:30.184Z",
       "output": "1|insert|1\n2|insert|2",
       "message": "Output differs from expected.txt:\n1 | insert | 1\n2 | insert | 2"
+    },
+    "tips/sql/automated-data-validation-a2": {
+      "id": "b-d4848deb19564982",
+      "status": "passed",
+      "hash": "5459cb0478eb20f18364d709bc5ec270c1a5513d8950440c81bf8b96c5a9e04a",
+      "checkedAt": "2026-12-22T12:21:45.826Z",
+      "output": "John|25\nJane|-1\nJohn|25"
     },
     "tips/sql/cardinality-estimation": {
       "id": "b-12e0eeeb56494035",
