@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:21:17.422Z",
+  "updatedAt": "2026-12-22T17:21:41.989Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -767,6 +767,13 @@
       "checkedAt": "2026-12-21T10:19:38.665Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.runBlocking\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'io'.\nimport io.ktor.client.*\n       ^^\n/tip/main.kt:3:8: error: unresolved reference 'io'.\nimport io.ktor.client.request.*\n       ^^\n/tip/main.kt:5:14: error: unresolved reference 'runBlocking'.\nfun main() = runBlocking {\n             ^^^^^^^^^^^\n/tip/main.kt:5:26: error: unresolved reference 'close'.\nfun main() = runBlocking {\n                         ^\n/tip/main.kt:6:18: error: unresolved reference 'HttpClient'.\n    val client = HttpClient()\n                 ^^^^^^^^^^\n/tip/main.kt:8:33: error: unresolved reference 'body'.\n    val responseBody = response.body<String>()\n                                ^^^^\n"
+    },
+    "tips/kotlin/kotlin-lambda-expressions-a2": {
+      "id": "b-e9df8cbdf5084209",
+      "status": "passed",
+      "hash": "469c6d6de57896de1e415b3a60ec8efc140176f1942e78b44ee61a97f88cf984",
+      "checkedAt": "2026-12-22T17:21:18.051Z",
+      "output": "[Bob, John, Alice]\n[Alice, Bob, John]"
     },
     "tips/kotlin/kotlin-memoization": {
       "id": "b-b122876cbdc94588",
