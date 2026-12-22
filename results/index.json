@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:20:03.849Z",
+  "updatedAt": "2026-12-22T02:20:11.334Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -729,6 +729,13 @@
       "checkedAt": "2026-12-20T15:20:38.458Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.flow.flow\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.flow.retry\n       ^^^^^^^\n/tip/main.kt:3:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.runBlocking\n       ^^^^^^^\n/tip/main.kt:5:14: error: unresolved reference 'runBlocking'.\nfun main() = runBlocking {\n             ^^^^^^^^^^^\n/tip/main.kt:6:20: error: unresolved reference 'flow'.\n    val dataFlow = flow {\n                   ^^^^\n"
+    },
+    "tips/kotlin/kotlin-generics": {
+      "id": "b-9c3ee50814dd45ff",
+      "status": "passed",
+      "hash": "50c05f7924ebf98dbb4a969d0efc1f6e086bf4ed4611d866beffcdc393bf42e0",
+      "checkedAt": "2026-12-22T02:19:34.075Z",
+      "output": "10\nhello"
     },
     "tips/kotlin/kotlin-graph-algorithms-a2": {
       "id": "b-c2b0182a26714958",
