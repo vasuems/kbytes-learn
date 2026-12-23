@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:20:48.376Z",
+  "updatedAt": "2026-12-23T19:20:31.176Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2493,6 +2493,14 @@
       "checkedAt": "2026-12-23T17:20:36.372Z",
       "output": "Alice|100.25\nAlice|150.5\nBob|200.75",
       "message": "Output differs from expected.txt:\nAlice|150.5\nAlice|100.25\nBob|200.75"
+    },
+    "tips/sql/join-order-selection-a3": {
+      "id": "b-b02612f3151b49a6",
+      "status": "failed",
+      "hash": "77218ebcafdc6a5acf3df8523a8f800afb379a71be61eb4c9bc157587591ccd6",
+      "checkedAt": "2026-12-23T19:20:16.360Z",
+      "output": "Alice|150.5\nBob|200.75\nAlice|150.5\nBob|200.75",
+      "message": "Output differs from expected.txt:\nAlice|150.50\nBob|200.75"
     },
     "tips/sql/like-patterns": {
       "id": "b-05d2f88e008046d8",
