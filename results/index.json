@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T16:21:07.720Z",
+  "updatedAt": "2026-12-23T17:20:49.044Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2485,6 +2485,14 @@
       "hash": "6ccf74d59406e051e08dce12b9e0adb86d454c538f39cf86fa4c6783a1180591",
       "checkedAt": "2026-11-13T21:18:13.874Z",
       "output": "1|John"
+    },
+    "tips/sql/join-order-selection": {
+      "id": "b-47f4628ea03a4da7",
+      "status": "failed",
+      "hash": "f96da5168e91dda29b6f963a5f14ddc650275a906046207ebfdce74288d04a53",
+      "checkedAt": "2026-12-23T17:20:36.372Z",
+      "output": "Alice|100.25\nAlice|150.5\nBob|200.75",
+      "message": "Output differs from expected.txt:\nAlice|150.5\nAlice|100.25\nBob|200.75"
     },
     "tips/sql/like-patterns": {
       "id": "b-05d2f88e008046d8",
