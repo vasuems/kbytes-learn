@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:20:47.928Z",
+  "updatedAt": "2026-12-23T04:21:06.249Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2204,6 +2204,13 @@
       "checkedAt": "2026-12-22T22:20:39.018Z",
       "output": "1|initial data\n2|updated data",
       "message": "Output differs from expected.txt:\n1 | initial data\n2 | updated data"
+    },
+    "tips/sql/data-placement-optimization-a3": {
+      "id": "b-752dc82a13bf455a",
+      "status": "passed",
+      "hash": "8d4e72baabc18377e442ee066985fddcddc832eb64cd378ca45bfdcbc3e69b56",
+      "checkedAt": "2026-12-23T04:20:54.070Z",
+      "output": "1|important\n2|archived"
     },
     "tips/sql/data-placement-strategies": {
       "id": "b-688c66b19bc94d93",
