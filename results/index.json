@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:21:16.279Z",
+  "updatedAt": "2026-12-23T08:20:59.525Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -803,6 +803,13 @@
       "hash": "83a8bb0dc4b141abf47b4fd15ea1b56d9011eff752d9f769c44a74f4f0e14039",
       "checkedAt": "2026-12-20T07:20:03.951Z",
       "output": "120\n120"
+    },
+    "tips/kotlin/kotlin-multiplatform-frameworks-a2": {
+      "id": "b-849236e1cd114f2d",
+      "status": "passed",
+      "hash": "7f16978d6dfe3da2d307f237d1df3feaeada6fe560720f64e70825e3ebd11812",
+      "checkedAt": "2026-12-23T08:20:28.915Z",
+      "output": "Shared code for Android and iOS\nUsing Kotlin Multiplatform for cross-platform development"
     },
     "tips/kotlin/kotlin-multiplatform-plugins-a3": {
       "id": "b-4b0ea60591cc4e74",
@@ -2299,6 +2306,14 @@
       "checkedAt": "2026-12-16T10:19:35.822Z",
       "output": "",
       "message": "Exit code 1\nTraceback (most recent call last):\n  File \"/runner/sql_harness.py\", line 38, in <module>\n    main(sys.argv[1])\n  File \"/runner/sql_harness.py\", line 27, in main\n    cursor = connection.execute(statement)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsqlite3.OperationalError: no such table: main.sales\n"
+    },
+    "tips/sql/data-warehouse-data-quality": {
+      "id": "b-10915ab3f50c4c1c",
+      "status": "failed",
+      "hash": "dde073f2523b5999d38169017cbe6201eecb536e19110a6b71616472dcdb4c11",
+      "checkedAt": "2026-12-23T08:20:44.663Z",
+      "output": "",
+      "message": "Exit code 1\nIncomplete SQL statement at the end: CREATE TABLE customers (id, name, email)\nINSERT INTO customers VALUES (1, 'John'\n"
     },
     "tips/sql/data-warehouse-optimization": {
       "id": "b-955053d0a2a14793",
