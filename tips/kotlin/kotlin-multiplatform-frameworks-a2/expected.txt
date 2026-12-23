@@ -1,0 +1,2 @@
+Shared code for Android and iOS
+Using Kotlin Multiplatform for cross-platform development
