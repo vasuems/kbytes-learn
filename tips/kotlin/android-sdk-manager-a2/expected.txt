@@ -1,0 +1,3 @@
+Android Sdk Manager updates platforms and tools
+Before: old Android version
+After: new Android version
