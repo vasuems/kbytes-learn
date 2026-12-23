@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T04:21:06.249Z",
+  "updatedAt": "2026-12-23T07:21:16.279Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -668,6 +668,13 @@
       "hash": "248109393cba366ccfe304bdde8b9dc071374d13d6d1e4c5cde26c5062d4b05e",
       "checkedAt": "2026-12-17T17:20:38.710Z",
       "output": "Hello World!\nHello Alice!"
+    },
+    "tips/kotlin/kotlin-compiler-inlining": {
+      "id": "b-f91796f7c46e48e4",
+      "status": "passed",
+      "hash": "761254d5c02cdc7e73d10b783ead58dd780ce8605a1fb2a10b2326be6310e571",
+      "checkedAt": "2026-12-23T07:20:37.809Z",
+      "output": "5"
     },
     "tips/kotlin/kotlin-concurrency-utilities-a2": {
       "id": "b-fbe9c3709b0c4fe8",
@@ -2180,6 +2187,13 @@
       "hash": "5bc15a06059164050afa0d4997fd9897016ef1359f8c46812c1f9f47cfec5284",
       "checkedAt": "2026-12-13T12:19:29.604Z",
       "output": "1|John\n2|Jane"
+    },
+    "tips/sql/data-pipeline-resilience": {
+      "id": "b-3bf9eb32796241b8",
+      "status": "passed",
+      "hash": "7fbbd047849edbcc52fe42e781091887953d4ec4f280c9f253a159bda6717552",
+      "checkedAt": "2026-12-23T07:20:52.169Z",
+      "output": "1|100.0\n2|200.0"
     },
     "tips/sql/data-pipeline-versioning": {
       "id": "b-2e78b9a101c64981",
