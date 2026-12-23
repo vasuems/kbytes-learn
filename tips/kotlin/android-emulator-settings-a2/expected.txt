@@ -1,0 +1,2 @@
+Emulator settings: {device=Pixel 4, os=Android 11, screen=1080x1920}
+Updated emulator settings: {device=Pixel 4, os=Android 11, screen=1080x1920, storage=16GB}
