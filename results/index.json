@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T19:20:31.176Z",
+  "updatedAt": "2026-12-23T20:21:07.290Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2582,6 +2582,14 @@
       "checkedAt": "2026-12-23T18:20:35.037Z",
       "output": "2|0|0|SEARCH test USING INTEGER PRIMARY KEY (rowid=?)\n2|0|0|SEARCH test USING INTEGER PRIMARY KEY (rowid=?)",
       "message": "Output differs from expected.txt:\n0|0|0|SEARCH TABLE test USING INTEGER PRIMARY KEY (rowid=?)\n0|0|0|SEARCH TABLE test USING INTEGER PRIMARY KEY (rowid=?)"
+    },
+    "tips/sql/query-plan-caching-a2": {
+      "id": "b-f6daf1e20e0d457c",
+      "status": "failed",
+      "hash": "072794cee6aef13b9d5a9908305ca6781b11efda976208cd97671a5bb395e982",
+      "checkedAt": "2026-12-23T20:20:45.567Z",
+      "output": "2|0|0|SEARCH test USING INTEGER PRIMARY KEY (rowid=?)\n2|0|0|SEARCH test USING INTEGER PRIMARY KEY (rowid=?)",
+      "message": "Output differs from expected.txt:\n0|0|0|SEARCH TABLE test USING INTEGER PRIMARY KEY (id=?)\n0|0|0|SEARCH TABLE test USING INTEGER PRIMARY KEY (id=?)"
     },
     "tips/sql/query-plan-generation": {
       "id": "b-8c224256d90f4a96",
