@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:21:00.956Z",
+  "updatedAt": "2026-12-23T03:20:47.928Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -281,6 +281,14 @@
       "checkedAt": "2026-11-12T03:46:54.688Z",
       "output": "Person[name=Alice, age=30]\nAlice\n30"
     },
+    "tips/java/semaphore-synchronization-a3": {
+      "id": "b-4973de0f1ee5428a",
+      "status": "failed",
+      "hash": "85a2844ff6d8cc7fb27504f5e71aa6a2358e7970e05658d085b084497cf1a987",
+      "checkedAt": "2026-12-23T03:20:22.156Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/Main.java:3: error: cannot find symbol\n        Semaphore semaphore = new Semaphore(2);\n        ^\n  symbol:   class Semaphore\n  location: class Main\n/tip/Main.java:3: error: cannot find symbol\n        Semaphore semaphore = new Semaphore(2);\n                                  ^\n  symbol:   class Semaphore\n  location: class Main\n2 errors\nerror: compilation failed\n"
+    },
     "tips/java/static-inner-classes-a2": {
       "id": "b-75a097ca3b484227",
       "status": "passed",
@@ -402,6 +410,13 @@
       "hash": "3b9d494c904956997b7909a971215cbf047b2b0707e11f45aa78208ee1a828f8",
       "checkedAt": "2026-12-18T08:20:20.623Z",
       "output": "Detected label: Person"
+    },
+    "tips/kotlin/android-sdk-manager-a2": {
+      "id": "b-1012f29540c24c13",
+      "status": "passed",
+      "hash": "557ad7f3dcd4844aadae2906a24312aba0b14652b38cb078fffdd243305c8e90",
+      "checkedAt": "2026-12-23T03:20:31.341Z",
+      "output": "Android Sdk Manager updates platforms and tools\nBefore: old Android version\nAfter: new Android version"
     },
     "tips/kotlin/android-things-iot-development": {
       "id": "b-f2bb67006a994700",
