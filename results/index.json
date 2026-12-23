@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:20:49.044Z",
+  "updatedAt": "2026-12-23T18:20:48.376Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2566,6 +2566,14 @@
       "hash": "8446cf50b8cdcacda161d6f42231eed53da330ce0d39eec1bf7d1f56dda7117e",
       "checkedAt": "2026-11-30T14:19:34.113Z",
       "output": "1|John"
+    },
+    "tips/sql/query-plan-caching": {
+      "id": "b-9f9406fd83614462",
+      "status": "failed",
+      "hash": "263e25905b4065a253dcabd57927cc6c07d5f77bf2ab68e5d36afa9f2c30d191",
+      "checkedAt": "2026-12-23T18:20:35.037Z",
+      "output": "2|0|0|SEARCH test USING INTEGER PRIMARY KEY (rowid=?)\n2|0|0|SEARCH test USING INTEGER PRIMARY KEY (rowid=?)",
+      "message": "Output differs from expected.txt:\n0|0|0|SEARCH TABLE test USING INTEGER PRIMARY KEY (rowid=?)\n0|0|0|SEARCH TABLE test USING INTEGER PRIMARY KEY (rowid=?)"
     },
     "tips/sql/query-plan-generation": {
       "id": "b-8c224256d90f4a96",
