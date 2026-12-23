@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:20:42.524Z",
+  "updatedAt": "2026-12-23T02:21:00.956Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -781,6 +781,13 @@
       "hash": "83a8bb0dc4b141abf47b4fd15ea1b56d9011eff752d9f769c44a74f4f0e14039",
       "checkedAt": "2026-12-20T07:20:03.951Z",
       "output": "120\n120"
+    },
+    "tips/kotlin/kotlin-multiplatform-plugins-a3": {
+      "id": "b-4b0ea60591cc4e74",
+      "status": "passed",
+      "hash": "18f9058125ca14e6f36e485e9c18928c3be99067b2a6648a60c562d1f7470857",
+      "checkedAt": "2026-12-23T02:20:34.988Z",
+      "output": "Shared code: Hello, World!\nAndroid says Hello, World!\niOS says Hello, World!"
     },
     "tips/kotlin/kotlin-native-concurrency": {
       "id": "b-ca01ce88ad5e4283",
