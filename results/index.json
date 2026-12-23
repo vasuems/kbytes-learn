@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:21:02.804Z",
+  "updatedAt": "2026-12-23T16:21:07.720Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -137,6 +137,13 @@
       "hash": "05c300d13ec93ed3710fc08fa6ed7773f8a6405a5eec3536ef0843264379fe5c",
       "checkedAt": "2026-12-07T22:19:41.670Z",
       "output": "Character created with 10 health\nCharacter created with 50 health"
+    },
+    "tips/java/copy-constructors": {
+      "id": "b-ee82a83082a74471",
+      "status": "passed",
+      "hash": "8cd2a1b5c8442b4f546c1a4c392f779cd8aef9dad2d80703593cec32106dbd50",
+      "checkedAt": "2026-12-23T16:20:42.194Z",
+      "output": "Person 1: Alice, 25\nPerson 2: Alice, 25"
     },
     "tips/java/enum-classes": {
       "id": "b-88ce83b101b74ef3",
