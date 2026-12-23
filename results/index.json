@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:20:53.356Z",
+  "updatedAt": "2026-12-23T01:20:42.524Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2406,6 +2406,14 @@
       "hash": "7fddded4e925c0b3432782cccbaf020dc65320f8a91674e4aeeae79ec7d81601",
       "checkedAt": "2026-11-19T19:18:16.028Z",
       "output": "1|John\n2|Jane"
+    },
+    "tips/sql/query-execution-control-a2": {
+      "id": "b-23f650a6f3934dfa",
+      "status": "failed",
+      "hash": "d9e578d9134f3ee9f0f96fadb0da442f31d1558b5f30449c67c7c359a4c0c745",
+      "checkedAt": "2026-12-23T01:20:26.413Z",
+      "output": "3|0|0|SEARCH products USING INDEX idx_name (name=?)",
+      "message": "Output differs from expected.txt:\n0|0|0|SEARCH TABLE products USING INDEX idx_name (name=?)"
     },
     "tips/sql/query-execution-engines-a2": {
       "id": "b-01a8d1d5e75c445f",
