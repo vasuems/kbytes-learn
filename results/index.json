@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:20:59.525Z",
+  "updatedAt": "2026-12-23T10:19:57.929Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -396,6 +396,13 @@
       "hash": "33980b64c29ff29c6446af30e09f7a7b582e7c44e492e96bd166614cead88349",
       "checkedAt": "2026-12-19T13:19:41.380Z",
       "output": "Device locked due to security policy."
+    },
+    "tips/kotlin/android-emulator-settings-a2": {
+      "id": "b-05b8965e63d243a3",
+      "status": "passed",
+      "hash": "2a6c84c61c318bef94dd5d606f851a78875797922eb45f229abd2b05e4a1b585",
+      "checkedAt": "2026-12-23T10:19:19.845Z",
+      "output": "Emulator settings: {device=Pixel 4, os=Android 11, screen=1080x1920}\nUpdated emulator settings: {device=Pixel 4, os=Android 11, screen=1080x1920, storage=16GB}"
     },
     "tips/kotlin/android-game-development-a2": {
       "id": "b-6f5acc524ca5498c",
@@ -2314,6 +2321,13 @@
       "checkedAt": "2026-12-23T08:20:44.663Z",
       "output": "",
       "message": "Exit code 1\nIncomplete SQL statement at the end: CREATE TABLE customers (id, name, email)\nINSERT INTO customers VALUES (1, 'John'\n"
+    },
+    "tips/sql/data-warehouse-data-quality-a2": {
+      "id": "b-f342456f23e34725",
+      "status": "passed",
+      "hash": "7313d8281cac3eef869fb19bfc68b3514945288c0ceecb15702681d38c9509a1",
+      "checkedAt": "2026-12-23T10:19:34.586Z",
+      "output": "1|John|john@example.com\n2|Jane|jane@example.com"
     },
     "tips/sql/data-warehouse-optimization": {
       "id": "b-955053d0a2a14793",
