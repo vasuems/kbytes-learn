@@ -1,0 +1,2 @@
+1|users|insert|2022-01-01
+2|users|update|2022-01-02
