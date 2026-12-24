@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T20:21:07.290Z",
+  "updatedAt": "2026-12-24T00:20:57.639Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -920,6 +920,13 @@
       "hash": "a35f6cfc27d82ec58c63b01102ffaae827e05234c5c9b289aec6f692f76b0fc3",
       "checkedAt": "2026-12-20T17:20:51.989Z",
       "output": "Hello, Alice! You are 30 years old.\nYou walked 5000 steps today!"
+    },
+    "tips/kotlin/kotlin-symbolic-debugging": {
+      "id": "b-673fbe5103aa4d42",
+      "status": "passed",
+      "hash": "6bf7c0bc7b0f4393646654a5cafaf8bbdf7751661201a9b89280a83df239454f",
+      "checkedAt": "2026-12-24T00:20:30.585Z",
+      "output": "/ by zero"
     },
     "tips/kotlin/kotlin-symbolic-expression-a2": {
       "id": "b-2f5e9a75fae446f8",
