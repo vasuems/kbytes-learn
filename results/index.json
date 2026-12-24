@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T10:43:09.490Z",
+  "updatedAt": "2026-12-24T12:20:53.785Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -802,6 +802,14 @@
       "checkedAt": "2026-12-20T15:20:38.458Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.flow.flow\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.flow.retry\n       ^^^^^^^\n/tip/main.kt:3:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.runBlocking\n       ^^^^^^^\n/tip/main.kt:5:14: error: unresolved reference 'runBlocking'.\nfun main() = runBlocking {\n             ^^^^^^^^^^^\n/tip/main.kt:6:20: error: unresolved reference 'flow'.\n    val dataFlow = flow {\n                   ^^^^\n"
+    },
+    "tips/kotlin/kotlin-flow-zip": {
+      "id": "b-b1378be64d604a67",
+      "status": "failed",
+      "hash": "65b441142f83ff9c145496a1e999e95f2fc2f4bb3d9b90dd0f4eb3068fe9682f",
+      "checkedAt": "2026-12-24T12:20:29.895Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.flow.flowOf\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.flow.zip\n       ^^^^^^^\n/tip/main.kt:3:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.runBlocking\n       ^^^^^^^\n/tip/main.kt:5:14: error: unresolved reference 'runBlocking'.\nfun main() = runBlocking {\n             ^^^^^^^^^^^\n/tip/main.kt:5:26: error: unresolved reference 'collect'.\nfun main() = runBlocking {\n                         ^\n/tip/main.kt:6:17: error: unresolved reference 'flowOf'.\n    val names = flowOf(\"Alice\", \"Bob\", \"Charlie\")\n                ^^^^^^\n/tip/main.kt:7:16: error: unresolved reference 'flowOf'.\n    val ages = flowOf(25, 30)\n               ^^^^^^\n/tip/main.kt:8:38: error: cannot infer type for this parameter. Please specify it explicitly.\n    val combined = names.zip(ages) { name, age -> \"$name is $age years old\" }\n                                     ^^^^\n/tip/main.kt:8:44: error: cannot infer type for this parameter. Please specify it explicitly.\n    val combined = names.zip(ages) { name, age -> \"$name is $age years old\" }\n                                           ^^^\n/tip/main.kt:9:14: error: unresolved reference 'collect'.\n    combined.collect { println(it) }\n             ^^^^^^^\n/tip/main.kt:9:32: error: unresolved reference 'it'.\n    combined.collect { println(it) }\n                               ^^\n"
     },
     "tips/kotlin/kotlin-generics": {
       "id": "b-9c3ee50814dd45ff",
