@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:19:52.207Z",
+  "updatedAt": "2026-12-24T23:20:00.946Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -711,6 +711,14 @@
       "checkedAt": "2026-12-18T06:20:23.720Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:4:5: error: unresolved reference 'GlobalScope'.\n    GlobalScope.launch {\n    ^^^^^^^^^^^\n/tip/main.kt:6:9: error: unresolved reference 'delay'.\n        delay(1000)\n        ^^^^^\n"
+    },
+    "tips/kotlin/kotlin-coroutine-dispatchers-a3": {
+      "id": "b-aea09b4ba7cf4fe7",
+      "status": "failed",
+      "hash": "81c28f42b5477f4f7d5c524c69535e6076b87790e9c7a7919ceeba8c74873ae5",
+      "checkedAt": "2026-12-24T23:19:33.106Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:4:5: error: unresolved reference 'runBlocking'.\n    runBlocking {\n    ^^^^^^^^^^^\n/tip/main.kt:4:17: error: unresolved reference 'launch'.\n    runBlocking {\n                ^\n/tip/main.kt:5:9: error: unresolved reference 'launch'.\n        launch(Dispatchers.Default) {\n        ^^^^^^\n/tip/main.kt:5:16: error: unresolved reference 'Dispatchers'.\n        launch(Dispatchers.Default) {\n               ^^^^^^^^^^^\n/tip/main.kt:7:13: error: unresolved reference 'delay'.\n            delay(100)\n            ^^^^^\n/tip/main.kt:10:9: error: unresolved reference 'launch'.\n        launch(Dispatchers.IO) {\n        ^^^^^^\n/tip/main.kt:10:16: error: unresolved reference 'Dispatchers'.\n        launch(Dispatchers.IO) {\n               ^^^^^^^^^^^\n/tip/main.kt:12:13: error: unresolved reference 'delay'.\n            delay(50)\n            ^^^^^\n"
     },
     "tips/kotlin/kotlin-coroutines-debugging": {
       "id": "b-dd564aa0eb4b4746",
