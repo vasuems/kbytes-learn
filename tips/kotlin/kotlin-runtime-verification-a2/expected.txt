@@ -1,0 +1,2 @@
+Balance is valid
+Balance cannot be negative
