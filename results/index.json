@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T04:19:39.015Z",
+  "updatedAt": "2026-12-24T06:21:19.433Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -646,6 +646,13 @@
       "checkedAt": "2026-12-01T10:18:51.951Z",
       "output": "Transaction occurred"
     },
+    "tips/kotlin/kotlin-array-extensions": {
+      "id": "b-6104e81c9c584a4b",
+      "status": "passed",
+      "hash": "8763b21b0deacf1b6e1e0bc7db8a5673d851b0e759e28fdb6081682d2a209736",
+      "checkedAt": "2026-12-24T06:20:50.822Z",
+      "output": "[2, 4]\n[2, 4, 6, 8, 10]"
+    },
     "tips/kotlin/kotlin-bit-manipulation": {
       "id": "b-933a9ae947184a8e",
       "status": "passed",
@@ -899,6 +906,14 @@
       "hash": "d287e1b8f2446259b0adc418039fb0a5ae76d2621ac3ecbfde1fb2a4224d009f",
       "checkedAt": "2026-12-17T14:19:43.135Z",
       "output": "5\n124"
+    },
+    "tips/kotlin/kotlin-runtime-verification-a2": {
+      "id": "b-9dbc3fdfaa294ddc",
+      "status": "failed",
+      "hash": "ac7fb9794fc0ee6f8ded9726edc536a6eee23fad08ee09124bfd77591df2f420",
+      "checkedAt": "2026-12-24T06:21:03.538Z",
+      "output": "Balance is valid",
+      "message": "Output differs from expected.txt:\nBalance is valid\nBalance cannot be negative"
     },
     "tips/kotlin/kotlin-scripting": {
       "id": "b-55b0d3f1af8942ce",
