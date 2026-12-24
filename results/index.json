@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:21:04.355Z",
+  "updatedAt": "2026-12-24T22:19:52.207Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -907,6 +907,14 @@
       "checkedAt": "2026-12-24T20:20:28.873Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:2:25: error: unresolved reference 'Delegates'.\n    var name: String by Delegates.observable(\"\") {\n                        ^^^^^^^^^\n/tip/main.kt:3:9: error: cannot infer type for this parameter. Please specify it explicitly.\n        _, _, newValue -> \n        ^\n/tip/main.kt:3:12: error: cannot infer type for this parameter. Please specify it explicitly.\n        _, _, newValue -> \n           ^\n/tip/main.kt:3:15: error: cannot infer type for this parameter. Please specify it explicitly.\n        _, _, newValue -> \n              ^^^^^^^^\n"
+    },
+    "tips/kotlin/kotlin-property-observers-a2": {
+      "id": "b-a94671aefb064d7e",
+      "status": "failed",
+      "hash": "77d194e6b86da7fffd657982262da0d55c3d835fbd7eea395f04bf66daede12a",
+      "checkedAt": "2026-12-24T22:19:29.384Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:2:23: error: unresolved reference 'Delegates'.\n    var score: Int by Delegates.observable(0) { _, old, new -> \n                      ^^^^^^^^^\n/tip/main.kt:2:49: error: cannot infer type for this parameter. Please specify it explicitly.\n    var score: Int by Delegates.observable(0) { _, old, new -> \n                                                ^\n/tip/main.kt:2:52: error: cannot infer type for this parameter. Please specify it explicitly.\n    var score: Int by Delegates.observable(0) { _, old, new -> \n                                                   ^^^\n/tip/main.kt:2:57: error: cannot infer type for this parameter. Please specify it explicitly.\n    var score: Int by Delegates.observable(0) { _, old, new -> \n                                                        ^^^\n"
     },
     "tips/kotlin/kotlin-regular-expressions": {
       "id": "b-8944dcc367dd42b0",
