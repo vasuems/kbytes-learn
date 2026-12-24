@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:20:57.639Z",
+  "updatedAt": "2026-12-24T04:19:39.015Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1118,6 +1118,13 @@
       "hash": "73e06f237fd5ffc3cb0172a2fb96d2d848901b18776d994a01a5c4de0dba4899",
       "checkedAt": "2026-11-14T18:18:16.100Z",
       "output": "two\nother"
+    },
+    "tips/linux/advanced-bash-scripting-a3": {
+      "id": "b-ec5ca119ca174305",
+      "status": "passed",
+      "hash": "2c00bb8d273085ee0a0a12daadcb56facbd5da4d4d4ec039fa6b4caa67d38f4b",
+      "checkedAt": "2026-12-24T04:19:22.487Z",
+      "output": "HELLO WORLD\nhello world"
     },
     "tips/linux/advanced-shell-scripting-a2": {
       "id": "b-aa15f350612444d8",
@@ -2384,6 +2391,13 @@
       "hash": "974151ed35ac89acafce8306c0f44a7d511618cfbf405101caaf7595d601c827",
       "checkedAt": "2026-12-16T13:18:46.759Z",
       "output": "1|John\n2|Jane"
+    },
+    "tips/sql/database-audit-trails-a2": {
+      "id": "b-04646187cacc4e2d",
+      "status": "passed",
+      "hash": "2ecac6f3c31af32d0de5f0d43e945e4b962928b32a145252912bdb00d5b26111",
+      "checkedAt": "2026-12-24T04:19:24.694Z",
+      "output": "1|users|insert|2022-01-01\n2|users|update|2022-01-02"
     },
     "tips/sql/database-backup": {
       "id": "b-a2381b200d404d2b",
