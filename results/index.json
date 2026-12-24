@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:21:19.433Z",
+  "updatedAt": "2026-12-24T09:19:50.688Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -928,6 +928,13 @@
       "hash": "8351850bad48ea772267b96ad2e6e0fb797bbd0f83599ff7911961950fd01607",
       "checkedAt": "2026-12-20T20:20:11.259Z",
       "output": "Won\nLost"
+    },
+    "tips/kotlin/kotlin-sequence-operations": {
+      "id": "b-0217e3030c7d4f0b",
+      "status": "passed",
+      "hash": "08312c50ef2ef6c59d1ea8fe178a0325465b3c56f7c32bdcdf853120195f83bd",
+      "checkedAt": "2026-12-24T09:19:25.389Z",
+      "output": "[2, 4]"
     },
     "tips/kotlin/kotlin-string-formatting": {
       "id": "b-5a6e85e503e542c5",
