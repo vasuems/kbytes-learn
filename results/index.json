@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T16:21:06.145Z",
+  "updatedAt": "2026-12-24T20:21:04.355Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -899,6 +899,14 @@
       "hash": "e9c178918456fbc4624ae38e1f0515a9eb64b90ff5ebd2c4e18c1f71a1872d6e",
       "checkedAt": "2026-12-09T11:19:27.612Z",
       "output": "Name changed from  to John\nName changed from John to Jane"
+    },
+    "tips/kotlin/kotlin-property-observers": {
+      "id": "b-50fdddc1cb9c4bc5",
+      "status": "failed",
+      "hash": "13a2fb1ecbf34ee899ee1ea410062817bf90b1f0033ffe52b9b1fee63c72b4fb",
+      "checkedAt": "2026-12-24T20:20:28.873Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:2:25: error: unresolved reference 'Delegates'.\n    var name: String by Delegates.observable(\"\") {\n                        ^^^^^^^^^\n/tip/main.kt:3:9: error: cannot infer type for this parameter. Please specify it explicitly.\n        _, _, newValue -> \n        ^\n/tip/main.kt:3:12: error: cannot infer type for this parameter. Please specify it explicitly.\n        _, _, newValue -> \n           ^\n/tip/main.kt:3:15: error: cannot infer type for this parameter. Please specify it explicitly.\n        _, _, newValue -> \n              ^^^^^^^^\n"
     },
     "tips/kotlin/kotlin-regular-expressions": {
       "id": "b-8944dcc367dd42b0",
