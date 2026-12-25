@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:19:37.931Z",
+  "updatedAt": "2026-12-25T03:20:45.405Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1329,6 +1329,14 @@
       "hash": "75c8fd45487a484515745a94f1dd48844a01018ec1b2e42aa2614e847ca17ad0",
       "checkedAt": "2026-12-10T00:18:46.900Z",
       "output": "Elevator algorithm\nBefore: sequential access\n1\n2\n3\n4\n5\nAfter: optimized access\n1\n3\n5\n2\n4"
+    },
+    "tips/linux/linux-filesystem-subtree-a3": {
+      "id": "b-d2e480225c7548bf",
+      "status": "failed",
+      "hash": "534a163658a4bc55caaf20529dbfb5ff795895d8233831a5e9089fabd252cb1e",
+      "checkedAt": "2026-12-25T03:20:29.751Z",
+      "output": "Directory structure:\n/home/user\n/home/user/documents\n/home/user/pictures",
+      "message": "Output differs from expected.txt:\nDirectory structure:\n/home/user\n  /home/user/documents\n  /home/user/pictures"
     },
     "tips/linux/linux-kernel-panic": {
       "id": "b-e54c20f454164f8b",
