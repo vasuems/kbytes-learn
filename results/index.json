@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:21:35.644Z",
+  "updatedAt": "2026-12-25T16:21:08.325Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -447,6 +447,13 @@
       "hash": "3565b31e0ea1f6bab708b9c2ad50490081f556cab2fe8e2ad077873d5d173dfc",
       "checkedAt": "2026-12-18T19:19:44.228Z",
       "output": "Game started: score 0, lives 3\nGame updated: score 10, lives 2"
+    },
+    "tips/kotlin/android-gesture-recognition-a2": {
+      "id": "b-a4d228f046e04480",
+      "status": "passed",
+      "hash": "b4dc95171a3587444a2ebe2d843f335c60da98982746f4fb27188c0202c8f492",
+      "checkedAt": "2026-12-25T16:20:40.997Z",
+      "output": "Change track"
     },
     "tips/kotlin/android-machine-learning-kit-a2": {
       "id": "b-799cd4729a7449a1",
