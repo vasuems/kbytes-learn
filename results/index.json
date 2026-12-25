@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:19:32.829Z",
+  "updatedAt": "2026-12-25T15:21:35.644Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -726,6 +726,13 @@
       "hash": "761254d5c02cdc7e73d10b783ead58dd780ce8605a1fb2a10b2326be6310e571",
       "checkedAt": "2026-12-23T07:20:37.809Z",
       "output": "5"
+    },
+    "tips/kotlin/kotlin-concurrency-control": {
+      "id": "b-0c8a33a0cc92438a",
+      "status": "passed",
+      "hash": "7cf5691bc775182e74e646476293c59cef0d7d81ca0ff79c2c59fbafb4fa3cb5",
+      "checkedAt": "2026-12-25T15:21:05.911Z",
+      "output": "2"
     },
     "tips/kotlin/kotlin-concurrency-utilities-a2": {
       "id": "b-fbe9c3709b0c4fe8",
