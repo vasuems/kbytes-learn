@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:19:53.712Z",
+  "updatedAt": "2026-12-25T13:19:32.829Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -359,6 +359,14 @@
       "checkedAt": "2026-12-25T11:19:30.296Z",
       "output": "",
       "message": "Exit code 1\n/tip/Main.java:7: error: cannot find symbol\n        ExecutorService executor = Executors.newFixedThreadPool(2);\n        ^\n  symbol:   class ExecutorService\n  location: class Main\n/tip/Main.java:7: error: cannot find symbol\n        ExecutorService executor = Executors.newFixedThreadPool(2);\n                                   ^\n  symbol:   variable Executors\n  location: class Main\n2 errors\nerror: compilation failed\n"
+    },
+    "tips/java/thread-pooling-a3": {
+      "id": "b-2759d27e723a4210",
+      "status": "failed",
+      "hash": "20844866edd60b4751d233164828858c818697c60ac5de31e47576af211b7c7f",
+      "checkedAt": "2026-12-25T13:19:14.698Z",
+      "output": "0\n3\n1\n2\n4\n5\n6\n8\n9\n7",
+      "message": "Output differs from expected.txt:\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9"
     },
     "tips/java/try-with-resources": {
       "id": "b-47b6491ac6e44fc6",
