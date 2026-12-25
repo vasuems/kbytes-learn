@@ -1,0 +1,4 @@
+Directory structure:
+/home/user
+  /home/user/documents
+  /home/user/pictures
