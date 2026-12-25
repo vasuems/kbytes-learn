@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:20:45.405Z",
+  "updatedAt": "2026-12-25T04:19:54.841Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -884,6 +884,13 @@
       "hash": "18f9058125ca14e6f36e485e9c18928c3be99067b2a6648a60c562d1f7470857",
       "checkedAt": "2026-12-23T02:20:34.988Z",
       "output": "Shared code: Hello, World!\nAndroid says Hello, World!\niOS says Hello, World!"
+    },
+    "tips/kotlin/kotlin-multithreading": {
+      "id": "b-5cb07efe65894bfd",
+      "status": "passed",
+      "hash": "07212379cc6e41f873359a6ad97721ba0bf91b0228c80ee6461b12582d5a946f",
+      "checkedAt": "2026-12-25T04:19:31.348Z",
+      "output": "Task 1 running\nTask 2 running"
     },
     "tips/kotlin/kotlin-native-concurrency": {
       "id": "b-ca01ce88ad5e4283",
