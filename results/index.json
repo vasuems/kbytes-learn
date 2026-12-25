@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:19:24.619Z",
+  "updatedAt": "2026-12-25T19:19:41.837Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -696,6 +696,14 @@
       "checkedAt": "2026-12-25T17:20:23.332Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:4:5: error: unresolved reference 'GlobalScope'.\n    GlobalScope.launch {\n    ^^^^^^^^^^^\n/tip/main.kt:5:9: error: unresolved reference 'delay'.\n        delay(1000)\n        ^^^^^\n"
+    },
+    "tips/kotlin/kotlin-async-programming-a2": {
+      "id": "b-7df0d2ec686e499e",
+      "status": "failed",
+      "hash": "8f57867d33640b92b6f8cf17f03ecbc7c69dff23a8134b110796d5f3168bda2d",
+      "checkedAt": "2026-12-25T19:19:18.233Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:4:5: error: unresolved reference 'runBlocking'.\n    runBlocking {\n    ^^^^^^^^^^^\n/tip/main.kt:5:24: error: unresolved reference 'async'.\n        val deferred = async { 42 }\n                       ^^^^^\n"
     },
     "tips/kotlin/kotlin-bit-manipulation": {
       "id": "b-933a9ae947184a8e",
