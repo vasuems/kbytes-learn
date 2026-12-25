@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T04:19:54.841Z",
+  "updatedAt": "2026-12-25T06:19:39.821Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -259,6 +259,13 @@
       "hash": "3772dd9e6db3de1dd50f083e67c32b97a8f2734f7fbb489827c2041aadfe9718",
       "checkedAt": "2026-12-15T12:19:49.893Z",
       "output": "John"
+    },
+    "tips/java/object-serialization-a2": {
+      "id": "b-971a32b31fd94b36",
+      "status": "passed",
+      "hash": "c875947420f630ef47dcb1eea9b5b739051607f96ad0526aaa3408cbc8e020d4",
+      "checkedAt": "2026-12-25T06:19:21.781Z",
+      "output": "Hello World"
     },
     "tips/java/optional-a2": {
       "id": "b-1bd72072a7bb46b9",
