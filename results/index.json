@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T17:20:55.791Z",
+  "updatedAt": "2026-12-25T18:19:24.619Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -468,6 +468,12 @@
       "hash": "557ad7f3dcd4844aadae2906a24312aba0b14652b38cb078fffdd243305c8e90",
       "checkedAt": "2026-12-23T03:20:31.341Z",
       "output": "Android Sdk Manager updates platforms and tools\nBefore: old Android version\nAfter: new Android version"
+    },
+    "tips/kotlin/android-speech-recognition": {
+      "id": "b-0deae5772fe34598",
+      "status": "not-runnable",
+      "hash": "90a09978b21fde075bca6d03552ddf889414c8bc4522bb69aaa2b3f9cf15bc5c",
+      "checkedAt": "2026-12-25T18:19:12.160Z"
     },
     "tips/kotlin/android-things-iot-development": {
       "id": "b-f2bb67006a994700",
