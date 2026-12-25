@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T16:21:08.325Z",
+  "updatedAt": "2026-12-25T17:20:55.791Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -682,6 +682,14 @@
       "hash": "8763b21b0deacf1b6e1e0bc7db8a5673d851b0e759e28fdb6081682d2a209736",
       "checkedAt": "2026-12-24T06:20:50.822Z",
       "output": "[2, 4]\n[2, 4, 6, 8, 10]"
+    },
+    "tips/kotlin/kotlin-async-programming": {
+      "id": "b-e33845942aaf4e47",
+      "status": "failed",
+      "hash": "4728754e8e5c918c4293b0742c6bfde106c99d937e7b2f248aba4cde4f755c33",
+      "checkedAt": "2026-12-25T17:20:23.332Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:4:5: error: unresolved reference 'GlobalScope'.\n    GlobalScope.launch {\n    ^^^^^^^^^^^\n/tip/main.kt:5:9: error: unresolved reference 'delay'.\n        delay(1000)\n        ^^^^^\n"
     },
     "tips/kotlin/kotlin-bit-manipulation": {
       "id": "b-933a9ae947184a8e",
@@ -2485,6 +2493,13 @@
       "checkedAt": "2026-12-16T10:19:35.822Z",
       "output": "",
       "message": "Exit code 1\nTraceback (most recent call last):\n  File \"/runner/sql_harness.py\", line 38, in <module>\n    main(sys.argv[1])\n  File \"/runner/sql_harness.py\", line 27, in main\n    cursor = connection.execute(statement)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsqlite3.OperationalError: no such table: main.sales\n"
+    },
+    "tips/sql/data-warehouse-data-governance-a3": {
+      "id": "b-62374f9324d142df",
+      "status": "passed",
+      "hash": "9ca0055c07f7c3ab756d699d6bd9c39609ddb26ef96f386ea4dcb38200a4b95a",
+      "checkedAt": "2026-12-25T17:20:36.293Z",
+      "output": "Customer Data|Admin|Compliant\nSales Data|Manager|Compliant"
     },
     "tips/sql/data-warehouse-data-quality": {
       "id": "b-10915ab3f50c4c1c",
