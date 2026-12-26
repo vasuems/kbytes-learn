@@ -1,0 +1,8 @@
+CREATE TABLE oltp (id INTEGER, name TEXT);
+INSERT INTO oltp VALUES (1, 'order1');
+INSERT INTO oltp VALUES (2, 'order2');
+CREATE TABLE olap (id INTEGER, total REAL);
+INSERT INTO olap VALUES (1, 100.0);
+INSERT INTO olap VALUES (2, 200.0);
+SELECT * FROM oltp;
+SELECT * FROM olap;
