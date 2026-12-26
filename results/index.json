@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T18:20:40.559Z",
+  "updatedAt": "2026-12-26T19:20:44.213Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2723,6 +2723,13 @@
       "hash": "88a3e10d0eb8801af8d1dd59d8dc22f875b6decadefca942db82981feacb9953",
       "checkedAt": "2026-11-17T22:18:30.339Z",
       "output": "John\nJoan"
+    },
+    "tips/sql/oltp-vs-olap": {
+      "id": "b-099001b1f08e45ac",
+      "status": "passed",
+      "hash": "9607270eafa120f84ed025282fb26957bac7a4f5c1770a080f38eb24e4cc0d0d",
+      "checkedAt": "2026-12-26T19:20:22.848Z",
+      "output": "1|order1\n2|order2\n1|100.0\n2|200.0"
     },
     "tips/sql/primary-keys": {
       "id": "b-e6cf089a1a634cf1",
