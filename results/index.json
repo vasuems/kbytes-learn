@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:20:57.581Z",
+  "updatedAt": "2026-12-26T09:20:56.164Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2853,6 +2853,13 @@
       "output": "",
       "message": "Exit code 1\nTraceback (most recent call last):\n  File \"/runner/sql_harness.py\", line 38, in <module>\n    main(sys.argv[1])\n  File \"/runner/sql_harness.py\", line 27, in main\n    cursor = connection.execute(statement)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsqlite3.IntegrityError: UNIQUE constraint failed: users.username\n"
     },
+    "tips/sql/recursive-queries": {
+      "id": "b-612f42d4c3294498",
+      "status": "passed",
+      "hash": "f65a33c97f5bd23e6e93addb6e91c8d78af55e61b68b9de2fb80f13e176cc89c",
+      "checkedAt": "2026-12-26T09:20:41.353Z",
+      "output": "John\nAlice\nBob\nCharlie"
+    },
     "tips/sql/referential-integrity-a3": {
       "id": "b-141cc76d19e24fe3",
       "status": "not-runnable",
@@ -2880,6 +2887,14 @@
       "checkedAt": "2026-11-23T08:18:14.778Z",
       "output": "Jane|John",
       "message": "Output differs from expected.txt:\nJohn|Jane"
+    },
+    "tips/sql/set-operations": {
+      "id": "b-6adac5b1e48543b2",
+      "status": "failed",
+      "hash": "b4e9150c3372a1afa0d4dd34de01f550a17687412ca69e52a0a3bcae21c17863",
+      "checkedAt": "2026-12-26T09:20:44.820Z",
+      "output": "",
+      "message": "Exit code 1\nIncomplete SQL statement at the end: CREATE TABLE store1 (id, name)\nINSERT INTO store1 VALUES (1, 'John')\nINSERT INTO\n"
     },
     "tips/sql/sql-code-review-best-a2": {
       "id": "b-d01329020247477f",
