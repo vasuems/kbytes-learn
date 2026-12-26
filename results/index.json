@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:19:41.837Z",
+  "updatedAt": "2026-12-26T05:20:57.581Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -390,6 +390,13 @@
       "checkedAt": "2026-12-14T15:21:39.446Z",
       "output": "Thread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nTh",
       "message": "Output differs from expected.txt:\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread is running\nThread should stop"
+    },
+    "tips/kotlin/android-15-features": {
+      "id": "b-50847392779b4639",
+      "status": "passed",
+      "hash": "e835fd16200e1c36cf8adddca19802a422825daeb98cb9b469e206ccaa209bde",
+      "checkedAt": "2026-12-26T05:20:34.784Z",
+      "output": "Current Android version: 15\nYou are using Android 15"
     },
     "tips/kotlin/android-accessibility-features": {
       "id": "b-40a30f3a8a724ec3",
