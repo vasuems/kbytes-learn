@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:21:20.800Z",
+  "updatedAt": "2026-12-26T13:19:35.360Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2917,6 +2917,14 @@
       "checkedAt": "2026-12-26T11:19:24.661Z",
       "output": "",
       "message": "Exit code 1\nIncomplete SQL statement at the end: CREATE TABLE store1 (id, name)\nINSERT INTO store1 VALUES (1, 'John')\nINSERT INTO\n"
+    },
+    "tips/sql/set-operations-a3": {
+      "id": "b-a41cd0c2065e4425",
+      "status": "failed",
+      "hash": "17e885352603001db43233da18c50054d342f1ee6617feb8f6ddaa04f8075853",
+      "checkedAt": "2026-12-26T13:19:16.583Z",
+      "output": "",
+      "message": "Exit code 1\nIncomplete SQL statement at the end: CREATE TABLE sales (id INTEGER PRIMARY KEY, name TEXT)\nCREATE TABLE marketing (i\n"
     },
     "tips/sql/sql-code-review-best-a2": {
       "id": "b-d01329020247477f",
