@@ -1,0 +1,2 @@
+Current Android version: 15
+You are using Android 15
