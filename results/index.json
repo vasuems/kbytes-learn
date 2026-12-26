@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:19:35.360Z",
+  "updatedAt": "2026-12-26T18:20:40.559Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2395,6 +2395,13 @@
       "hash": "7af58dc146d40dd0f9e6ba2519fef178fdd406b9def11caee9eac5a5430273ff",
       "checkedAt": "2026-12-07T20:18:39.458Z",
       "output": "1|100|user_input\n2|200|calculation"
+    },
+    "tips/sql/data-mart-architecture": {
+      "id": "b-601be281147b4341",
+      "status": "passed",
+      "hash": "ff9d54a494f69af50041370eed6557b3f3522034864b90609915d55d6d68de3e",
+      "checkedAt": "2026-12-26T18:20:20.944Z",
+      "output": "North|100\nSouth|200"
     },
     "tips/sql/data-masking-techniques-a2": {
       "id": "b-595dae0a0823410d",
