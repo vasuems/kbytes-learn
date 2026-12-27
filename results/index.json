@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T10:32:27.006Z",
+  "updatedAt": "2026-12-27T11:20:53.352Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2857,6 +2857,13 @@
       "hash": "8ea83b711bc63f2b2101f9779b1ddb9f670274c0229f913dfee01a57679a93c9",
       "checkedAt": "2026-12-15T04:19:19.224Z",
       "output": "2|200.0"
+    },
+    "tips/sql/query-tagging-a2": {
+      "id": "b-e4065b8c67644458",
+      "status": "passed",
+      "hash": "7ac8ebb308d479c6e08d797df32aa0980ba29d28e99d676cc7761fbe8e4d9e2e",
+      "checkedAt": "2026-12-27T11:20:30.568Z",
+      "output": "Sales|North|100\nSales|South|200"
     },
     "tips/sql/range-based-queries": {
       "id": "b-274c88c767bf4120",
