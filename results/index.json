@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:20:41.131Z",
+  "updatedAt": "2026-12-27T20:21:02.536Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2526,6 +2526,14 @@
       "hash": "f38cec1f12918ded98c1177137207bf04ec88fd44d1a0a6cc2c67204cc9b7b03",
       "checkedAt": "2026-12-12T01:19:35.018Z",
       "output": "1|a\n2|a\n3|a\n4|b\n1|a\n2|b\n3|c\n4|d"
+    },
+    "tips/sql/data-structure-optimization-a3": {
+      "id": "b-90793a28d7454daf",
+      "status": "failed",
+      "hash": "a4641b4bd9d256d142c475e95fd4781f6cee9598ac2087143d550c41f57dcabe",
+      "checkedAt": "2026-12-27T20:20:49.404Z",
+      "output": "text\ninteger",
+      "message": "Output differs from expected.txt:\nTEXT\nINTEGER"
     },
     "tips/sql/data-temperature-zones": {
       "id": "b-23f8826ec8804277",
