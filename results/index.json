@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:21:02.536Z",
+  "updatedAt": "2026-12-27T22:20:42.777Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -509,6 +509,13 @@
       "hash": "ef8b80095fa017892017f6fc905f726f168fae548710ce307317dc93e8142815",
       "checkedAt": "2026-12-20T02:20:07.958Z",
       "output": "Android VR\nImmersive apps\n3D tour"
+    },
+    "tips/kotlin/chaos-engineering-principles": {
+      "id": "b-1180448ca9044fb3",
+      "status": "passed",
+      "hash": "ca0e8106bcb6783ead758af972278f0af5618c72fe6ed718fa6eef5098df10de",
+      "checkedAt": "2026-12-27T22:20:19.027Z",
+      "output": "Error occurred: Simulated failure\nSystem recovered"
     },
     "tips/kotlin/contextual-action-bar": {
       "id": "b-9bb3a4adb238415b",
