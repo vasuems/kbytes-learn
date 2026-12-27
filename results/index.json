@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:20:44.213Z",
+  "updatedAt": "2026-12-27T00:19:41.796Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2915,6 +2915,14 @@
       "checkedAt": "2026-11-23T08:18:14.778Z",
       "output": "Jane|John",
       "message": "Output differs from expected.txt:\nJohn|Jane"
+    },
+    "tips/sql/set-data-type-a2": {
+      "id": "b-96d799b37ebc4d3e",
+      "status": "failed",
+      "hash": "e19a1f8dd7b463b78a6b6559f32640973742e0d18893fea2de6435636fe5cd2a",
+      "checkedAt": "2026-12-27T00:19:27.384Z",
+      "output": "",
+      "message": "Exit code 1\nIncomplete SQL statement at the end: CREATE TABLE items (value TEXT)\nINSERT INTO items VALUES ('apple')\nINSERT INTO i\n"
     },
     "tips/sql/set-operations": {
       "id": "b-6adac5b1e48543b2",
