@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:20:53.352Z",
+  "updatedAt": "2026-12-27T12:20:34.711Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -987,6 +987,13 @@
       "checkedAt": "2026-12-20T06:20:05.558Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:4:5: error: unresolved reference 'GlobalScope'.\n    GlobalScope.launch {\n    ^^^^^^^^^^^\n/tip/main.kt:6:9: error: unresolved reference 'delay'.\n        delay(1000)\n        ^^^^^\n/tip/main.kt:9:5: error: unresolved reference 'GlobalScope'.\n    GlobalScope.launch {\n    ^^^^^^^^^^^\n/tip/main.kt:11:9: error: unresolved reference 'delay'.\n        delay(500)\n        ^^^^^\n"
+    },
+    "tips/kotlin/kotlin-native-modules-a3": {
+      "id": "b-87a31f164a0347b5",
+      "status": "passed",
+      "hash": "627bd4f90073f30447bd5af23b8f27459a769de210aa0f75b218720a9f8c29d4",
+      "checkedAt": "2026-12-27T12:20:09.593Z",
+      "output": "Hello, Native World!\nKotlin Native Modules"
     },
     "tips/kotlin/kotlin-property-delegates-a2": {
       "id": "b-65ee72d9aa7944ee",
