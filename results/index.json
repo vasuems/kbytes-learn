@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T00:19:41.796Z",
+  "updatedAt": "2026-12-27T02:20:25.003Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2923,6 +2923,14 @@
       "checkedAt": "2026-12-27T00:19:27.384Z",
       "output": "",
       "message": "Exit code 1\nIncomplete SQL statement at the end: CREATE TABLE items (value TEXT)\nINSERT INTO items VALUES ('apple')\nINSERT INTO i\n"
+    },
+    "tips/sql/set-data-type-a3": {
+      "id": "b-6e2d8ce139e8426f",
+      "status": "failed",
+      "hash": "dd9f0faa7958d5b087c3f607179d87762d23b11aef157adde5d9a372df6a9db5",
+      "checkedAt": "2026-12-27T02:20:08.571Z",
+      "output": "",
+      "message": "Exit code 1\nTraceback (most recent call last):\n  File \"/runner/sql_harness.py\", line 38, in <module>\n    main(sys.argv[1])\n  File \"/runner/sql_harness.py\", line 27, in main\n    cursor = connection.execute(statement)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsqlite3.IntegrityError: UNIQUE constraint failed: unique_categories.name\n"
     },
     "tips/sql/set-operations": {
       "id": "b-6adac5b1e48543b2",
