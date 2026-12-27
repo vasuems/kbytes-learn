@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T04:21:09.113Z",
+  "updatedAt": "2026-12-27T05:20:28.135Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1416,6 +1416,13 @@
       "hash": "2c419144b7239b03c9695fd8177653b3f0ca653a2a2c21fe6d12c3ca8a54a4c2",
       "checkedAt": "2026-12-12T02:19:16.184Z",
       "output": "Hello\nWorld"
+    },
+    "tips/linux/linux-disk-i-o-caching-a3": {
+      "id": "b-16cac8cf64ef464b",
+      "status": "passed",
+      "hash": "09054b80a046bfe2e433d6b855358881393f7e8506ac1ea86798c3ee6ddfe92e",
+      "checkedAt": "2026-12-27T05:20:14.860Z",
+      "output": "Cache before sync\nCache after sync"
     },
     "tips/linux/linux-disk-i-o-scheduling": {
       "id": "b-5221ee3032234a50",
