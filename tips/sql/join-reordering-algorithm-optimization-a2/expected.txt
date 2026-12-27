@@ -1,0 +1,2 @@
+1|Alice|Laptop
+2|Bob|Phone
