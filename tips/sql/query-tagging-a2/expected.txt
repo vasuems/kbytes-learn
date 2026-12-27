@@ -1,0 +1,2 @@
+Sales|North|100
+Sales|South|200
