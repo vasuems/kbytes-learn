@@ -1,0 +1,2 @@
+Hello, Native World!
+Kotlin Native Modules
