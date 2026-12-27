@@ -1,0 +1,2 @@
+Error occurred: Simulated failure
+System recovered
