@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:56:59.450Z",
+  "updatedAt": "2026-12-28T12:21:22.634Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2614,6 +2614,13 @@
       "hash": "7313d8281cac3eef869fb19bfc68b3514945288c0ceecb15702681d38c9509a1",
       "checkedAt": "2026-12-23T10:19:34.586Z",
       "output": "1|John|john@example.com\n2|Jane|jane@example.com"
+    },
+    "tips/sql/data-warehouse-data-validation-a3": {
+      "id": "b-caa07a519dd34628",
+      "status": "passed",
+      "hash": "c1cc36af14cc3c91260af603b92d4194993aeaf9f9a9faefa49ee04ca0311623",
+      "checkedAt": "2026-12-28T12:20:56.287Z",
+      "output": "1|John|123 Main St"
     },
     "tips/sql/data-warehouse-optimization": {
       "id": "b-955053d0a2a14793",
