@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:21:02.867Z",
+  "updatedAt": "2026-12-28T06:20:57.772Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2380,6 +2380,13 @@
       "hash": "0501b0af861661c78c0653c2d3412306992673ec9e9a60bf85f45a36c2fe070f",
       "checkedAt": "2026-12-21T01:20:54.630Z",
       "output": "A|220\nB|50"
+    },
+    "tips/sql/data-center-resource-management": {
+      "id": "b-5269c59acfa743a8",
+      "status": "passed",
+      "hash": "b1887f73768937562d0c16c5cf95e7ea9e0afa92e0c802e74f86e4fec1802095",
+      "checkedAt": "2026-12-28T06:20:36.800Z",
+      "output": "server|1\nstorage|0"
     },
     "tips/sql/data-compression-ratio": {
       "id": "b-8b0e13c60fef437e",
