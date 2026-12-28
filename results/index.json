@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:20:42.777Z",
+  "updatedAt": "2026-12-28T01:21:02.867Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1179,6 +1179,13 @@
       "hash": "f04d24d51a3b2f06374b68e1881554df2a61fc764fa8e6967d8340d27c2f80df",
       "checkedAt": "2026-11-19T08:18:26.807Z",
       "output": "Vector(x=4, y=6)"
+    },
+    "tips/kotlin/ota-update-security-measures-a2": {
+      "id": "b-acb8e8d562c94331",
+      "status": "passed",
+      "hash": "0f7dfc9f8811f5e7fc72e0ddf3bff97119464a07bb1373932c288f13a0535e7c",
+      "checkedAt": "2026-12-28T01:20:37.147Z",
+      "output": "Update is secure\nUpdate successful"
     },
     "tips/kotlin/paging-library": {
       "id": "b-dc5a70c665274ed5",
