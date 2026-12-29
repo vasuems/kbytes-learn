@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T21:21:23.431Z",
+  "updatedAt": "2026-12-29T22:20:58.223Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -260,6 +260,13 @@
       "hash": "b8958691f8e01a16e16636df01a29319b24bbc0c055e1f04493574c55966e552",
       "checkedAt": "2026-12-26T12:20:56.563Z",
       "output": "Hello"
+    },
+    "tips/java/java-reflection-api-a3": {
+      "id": "b-16b7c1e8f3c841b9",
+      "status": "passed",
+      "hash": "80fbeb4c3fa84104f3e33caeee0adcc2fc9c093acf560bd03728468243804271",
+      "checkedAt": "2026-12-29T22:20:20.358Z",
+      "output": "java.lang.String\nlength"
     },
     "tips/java/lambda-expressions": {
       "id": "b-492940ea8ea74072",
@@ -1193,6 +1200,13 @@
       "hash": "d703f7bac4cb170dc3aa92db0c1fea075e0e9c38eb7a177c60e5298582867039",
       "checkedAt": "2026-12-22T21:20:49.322Z",
       "output": "Expression 1: 8\nExpression 2: 15"
+    },
+    "tips/kotlin/kotlin-type-safety": {
+      "id": "b-8aa1619f89bf43cb",
+      "status": "passed",
+      "hash": "e4c2e350ee63b9dbdd856c7312a9702a20da0e0f1ceeef47ce796000d4bef65d",
+      "checkedAt": "2026-12-29T22:20:36.800Z",
+      "output": "10\nhello"
     },
     "tips/kotlin/kotlin-web-development-a2": {
       "id": "b-29c3718a5e0142d9",
