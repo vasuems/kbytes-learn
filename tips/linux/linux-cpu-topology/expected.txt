@@ -1,0 +1,2 @@
+CPU cores: 8
+CPU threads: 16
