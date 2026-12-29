@@ -1,0 +1,2 @@
+Operation took 2000000000 nanoseconds
+Operation took 1000000000 nanoseconds
