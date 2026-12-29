@@ -1,0 +1,6 @@
+Java Flight Recorder example
+Recording events...
+Done recording.
+Printing results...
+Example event: memory allocation
+Example event: thread execution
