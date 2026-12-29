@@ -1,0 +1,4 @@
+Total CPUs: 8
+Cores per socket: 4
+Physical processors: 2
+Threads per core: 2
