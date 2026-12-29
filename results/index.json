@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:21:33.686Z",
+  "updatedAt": "2026-12-29T19:21:16.158Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -889,6 +889,13 @@
       "hash": "86bd7d37ea4709fafe287ee813adf02595e11a92fa308cdab27760e5123c390b",
       "checkedAt": "2026-12-21T14:19:44.203Z",
       "output": "Original: Hello\nEncrypted: Ifmmp\nDecrypted: Hello"
+    },
+    "tips/kotlin/kotlin-dependency-injection": {
+      "id": "b-c54caf7181a84720",
+      "status": "passed",
+      "hash": "c35bb239a3e62279109c3f461b9925a4d06a9d959baa875176246921bfa757f0",
+      "checkedAt": "2026-12-29T19:20:45.044Z",
+      "output": "Hello, world!"
     },
     "tips/kotlin/kotlin-dsl-creation": {
       "id": "b-3902227e60a34cc8",
