@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:21:40.477Z",
+  "updatedAt": "2026-12-29T18:21:33.686Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1107,6 +1107,14 @@
       "checkedAt": "2026-12-22T22:20:23.184Z",
       "output": "Account balance is valid",
       "message": "Output differs from expected.txt:\nAccount balance is valid\nAccount balance is invalid"
+    },
+    "tips/kotlin/kotlin-runtime-metrics-a2": {
+      "id": "b-00933925343a4129",
+      "status": "failed",
+      "hash": "9c0ed81dda6dc85cfdd323062bd5e739e7b7d255f05e97b91f5412166d5f0207",
+      "checkedAt": "2026-12-29T18:21:07.482Z",
+      "output": "Operation took 2000234642 nanoseconds\nOperation took 1000091147 nanoseconds",
+      "message": "Output differs from expected.txt:\nOperation took 2000000000 nanoseconds\nOperation took 1000000000 nanoseconds"
     },
     "tips/kotlin/kotlin-runtime-type-checking": {
       "id": "b-9376bef08fef46e5",
