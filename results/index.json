@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:21:17.501Z",
+  "updatedAt": "2026-12-29T16:21:08.492Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -267,6 +267,13 @@
       "hash": "473e80d55223efa52fcdcdebff56eda25270d8ed4651174a441c166dea4fced4",
       "checkedAt": "2026-11-12T08:18:08.651Z",
       "output": "John\n30"
+    },
+    "tips/java/method-handle-api": {
+      "id": "b-2ffa0ba0aee34801",
+      "status": "passed",
+      "hash": "6ae7601fdd195343a43b81a99337edb583186c8473b7a108f585e6037e4862d4",
+      "checkedAt": "2026-12-29T16:20:43.099Z",
+      "output": "Hello, Alice!\nHello, Bob!"
     },
     "tips/java/method-references": {
       "id": "b-b05c4ba819a34425",
@@ -1475,6 +1482,14 @@
       "checkedAt": "2026-12-29T14:20:58.478Z",
       "output": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           48 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  4\nOn-line CPU(s) list:                     0-3\nVendor ID:                               AuthenticAMD\nModel name:                              AMD EPYC 9V74 80-Core Processor\nCPU family:                              25\nModel:                                   17\nThread(s) per core:                      2\nCore(s) per socket:                      2\nSocket(s):                               1\nStepping:                                1\nBogoMIPS:                                5192.26\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid aperfmperf tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves user_shstk avx512_bf16 clzero xsaveerptr rdpru arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold v_vmsave_vmload avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nVirtualization:                          AMD-V\nHypervisor vendor:                       Microsoft\nVirtualization type:                     full\nL1d cache:                               64 KiB (2 instances)\nL1i cache:                               64 KiB (2 instances)\nL2 cache:                                2 MiB (2 instances)\nL3 cach",
       "message": "Output differs from expected.txt:\nCPU cores: 8\nCPU threads: 16"
+    },
+    "tips/linux/linux-cpu-topology-a2": {
+      "id": "b-a53e420327804065",
+      "status": "failed",
+      "hash": "509fa01ce99ec9548dab79e5a7f2d907f7c9d9d45c413241bae286adc4aff048",
+      "checkedAt": "2026-12-29T16:20:52.877Z",
+      "output": "Total CPUs: 4\nTotal CPUs: CPU(s)\nThreads per core: 2\nCores per socket: 2\nPhysical processors: 1\nTotal CPUs: node0",
+      "message": "Output differs from expected.txt:\nTotal CPUs: 8\nCores per socket: 4\nPhysical processors: 2\nThreads per core: 2"
     },
     "tips/linux/linux-disk-buffering": {
       "id": "b-71ac61db5e974d96",
