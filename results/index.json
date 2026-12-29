@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:21:08.492Z",
+  "updatedAt": "2026-12-29T17:21:40.477Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -246,6 +246,13 @@
       "hash": "cb8e7b27f64992563196c236c589c71c6442b568acde920de055186656c1e83d",
       "checkedAt": "2026-12-15T08:21:21.888Z",
       "output": "The dog barks"
+    },
+    "tips/java/java-flight-recorder-a3": {
+      "id": "b-201ac3d38a2841f8",
+      "status": "passed",
+      "hash": "6c5330533566e2077ea67aa74f76c49438251c463d9a86f12c03eb66da4ffd43",
+      "checkedAt": "2026-12-29T17:21:19.051Z",
+      "output": "Java Flight Recorder example\nRecording events...\nDone recording.\nPrinting results...\nExample event: memory allocation\nExample event: thread execution"
     },
     "tips/java/java-nio-basics": {
       "id": "b-6d3947ec0cb541d4",
