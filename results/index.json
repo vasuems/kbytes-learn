@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:21:08.054Z",
+  "updatedAt": "2026-12-29T11:21:19.905Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -159,6 +159,14 @@
       "checkedAt": "2026-12-29T09:20:55.527Z",
       "output": "",
       "message": "Exit code 1\n/tip/Main.java:3: error: cannot find symbol\n        List<String> foods = new ArrayList<>(){\n        ^\n  symbol:   class List\n  location: class Main\n/tip/Main.java:3: error: cannot find symbol\n        List<String> foods = new ArrayList<>(){\n                                 ^\n  symbol:   class ArrayList\n  location: class Main\n/tip/Main.java:5: error: cannot find symbol\n                add(\"Pizza\");\n                ^\n  symbol: method add(String)\n/tip/Main.java:6: error: cannot find symbol\n                add(\"Sushi\");\n                ^\n  symbol: method add(String)\n4 errors\nerror: compilation failed\n"
+    },
+    "tips/java/double-brace-initialization-a3": {
+      "id": "b-eabdad839d1249df",
+      "status": "failed",
+      "hash": "6fd7a3b0bae3960dcf44e6c0f0ccc09a2177514fa3c2883d2efcbb9f8e0de464",
+      "checkedAt": "2026-12-29T11:20:59.954Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/Main.java:3: error: cannot find symbol\n        List<String> list1 = new ArrayList<>(){\n        ^\n  symbol:   class List\n  location: class Main\n/tip/Main.java:3: error: cannot find symbol\n        List<String> list1 = new ArrayList<>(){\n                                 ^\n  symbol:   class ArrayList\n  location: class Main\n/tip/Main.java:5: error: cannot find symbol\n                add(\"apple\");\n                ^\n  symbol: method add(String)\n/tip/Main.java:6: error: cannot find symbol\n                add(\"banana\");\n                ^\n  symbol: method add(String)\n/tip/Main.java:9: error: cannot find symbol\n        List<String> list2 = new ArrayList<>(){\n        ^\n  symbol:   class List\n  location: class Main\n/tip/Main.java:9: error: cannot find symbol\n        List<String> list2 = new ArrayList<>(){\n                                 ^\n  symbol:   class ArrayList\n  location: class Main\n/tip/Main.java:11: error: cannot find symbol\n                add(\"car\");\n                ^\n  symbol: method add(String)\n/tip/Main.java:12: error: cannot find symbol\n                add(\"dog\");\n                ^\n  symbol: method add(String)\n8 errors\nerror: compilation failed\n"
     },
     "tips/java/enum-classes": {
       "id": "b-88ce83b101b74ef3",
