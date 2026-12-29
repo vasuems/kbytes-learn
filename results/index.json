@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T03:19:59.778Z",
+  "updatedAt": "2026-12-29T09:21:08.054Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -131,6 +131,13 @@
       "checkedAt": "2026-12-17T02:20:41.781Z",
       "output": "5\n10"
     },
+    "tips/java/class-loading-mechanism": {
+      "id": "b-e0b51e1b576e4917",
+      "status": "passed",
+      "hash": "c82b3c1cd02df44e3b84cc5f42cc6490e3afde3027d107427330ed59fbd1c067",
+      "checkedAt": "2026-12-29T09:20:47.086Z",
+      "output": "MyClass\nMyOtherClass"
+    },
     "tips/java/constructor-chaining": {
       "id": "b-5f5ad73d46704381",
       "status": "passed",
@@ -144,6 +151,14 @@
       "hash": "8cd2a1b5c8442b4f546c1a4c392f779cd8aef9dad2d80703593cec32106dbd50",
       "checkedAt": "2026-12-23T16:20:42.194Z",
       "output": "Person 1: Alice, 25\nPerson 2: Alice, 25"
+    },
+    "tips/java/double-brace-initialization-a2": {
+      "id": "b-2055bc4b3c544c46",
+      "status": "failed",
+      "hash": "65ffad28197618cee89fbfef67263653808e6481550b131e76a316c6f00e8f7b",
+      "checkedAt": "2026-12-29T09:20:55.527Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/Main.java:3: error: cannot find symbol\n        List<String> foods = new ArrayList<>(){\n        ^\n  symbol:   class List\n  location: class Main\n/tip/Main.java:3: error: cannot find symbol\n        List<String> foods = new ArrayList<>(){\n                                 ^\n  symbol:   class ArrayList\n  location: class Main\n/tip/Main.java:5: error: cannot find symbol\n                add(\"Pizza\");\n                ^\n  symbol: method add(String)\n/tip/Main.java:6: error: cannot find symbol\n                add(\"Sushi\");\n                ^\n  symbol: method add(String)\n4 errors\nerror: compilation failed\n"
     },
     "tips/java/enum-classes": {
       "id": "b-88ce83b101b74ef3",
