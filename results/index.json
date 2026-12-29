@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:21:39.417Z",
+  "updatedAt": "2026-12-29T21:21:23.431Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -477,6 +477,13 @@
       "hash": "7278bdea3f97b251bd0f0c55dcd2c59ec9d3b55f7144f0be09054070a0c92b77",
       "checkedAt": "2026-12-22T01:19:36.974Z",
       "output": "Scanning for Fitness Tracker...\nConnected to Fitness Tracker.\nReceiving data from Fitness Tracker..."
+    },
+    "tips/kotlin/android-cloud-services-a2": {
+      "id": "b-d4f54a9ff129416a",
+      "status": "passed",
+      "hash": "681f4d57b9d5ccec1fe736e9e88c6da0061a497fcc20cb17e67be879fe29132e",
+      "checkedAt": "2026-12-29T21:20:57.752Z",
+      "output": "Uploaded: Hello, Cloud!"
     },
     "tips/kotlin/android-device-administration-a2": {
       "id": "b-24b2898c7bb5427d",
