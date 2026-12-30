@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:21:36.041Z",
+  "updatedAt": "2026-12-30T16:21:28.345Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1045,6 +1045,13 @@
       "hash": "6078fb0521814cf665d3ddb05208870e2157fa1b7a1cf32c368792f2c42c46a1",
       "checkedAt": "2026-12-27T04:20:43.655Z",
       "output": "[B, C]"
+    },
+    "tips/kotlin/kotlin-graphql-api": {
+      "id": "b-bbb67267b4c043a6",
+      "status": "passed",
+      "hash": "e8d14f86e1d96f3964316f2c932588ded319e5924237c8781b97bae9ad799758",
+      "checkedAt": "2026-12-30T16:21:02.074Z",
+      "output": "{name=John}"
     },
     "tips/kotlin/kotlin-http-client": {
       "id": "b-56c4528570cb4b3b",
