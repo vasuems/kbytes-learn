@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:57:44.680Z",
+  "updatedAt": "2026-12-30T14:21:24.248Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1060,6 +1060,13 @@
       "hash": "469c6d6de57896de1e415b3a60ec8efc140176f1942e78b44ee61a97f88cf984",
       "checkedAt": "2026-12-22T17:21:18.051Z",
       "output": "[Bob, John, Alice]\n[Alice, Bob, John]"
+    },
+    "tips/kotlin/kotlin-markdown-parser-a2": {
+      "id": "b-3c0af4e8f8284c22",
+      "status": "passed",
+      "hash": "d73b4913880cbd5d2850b00c751bc2a6c7db99046bc4e15a8d4503d4cf7c1052",
+      "checkedAt": "2026-12-30T14:20:54.927Z",
+      "output": "<h1>Hello World</h1>"
     },
     "tips/kotlin/kotlin-memoization": {
       "id": "b-b122876cbdc94588",
