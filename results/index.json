@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:20:58.223Z",
+  "updatedAt": "2026-12-30T00:21:16.845Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -931,6 +931,13 @@
       "hash": "2ba96d56f6760d0f540c5f3eb1c97a26e0db18c25d1e1fbad081ac5ebf0bf2b1",
       "checkedAt": "2026-12-12T05:19:35.331Z",
       "output": "Method 1 called\nMethod 2 called"
+    },
+    "tips/kotlin/kotlin-error-handling": {
+      "id": "b-99802ee860b64b60",
+      "status": "passed",
+      "hash": "915b0b18a6c57c87d186bd101d265d7b5ab2762bd6d6cec4de66756e6e2debb9",
+      "checkedAt": "2026-12-30T00:20:47.029Z",
+      "output": "Error: cannot divide by zero\nApp still running"
     },
     "tips/kotlin/kotlin-flow-context": {
       "id": "b-550a169d50ee4ff9",
