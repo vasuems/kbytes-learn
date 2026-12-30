@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T05:20:08.747Z",
+  "updatedAt": "2026-12-30T07:20:54.871Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -783,6 +783,14 @@
       "checkedAt": "2026-12-30T05:19:48.947Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:4:5: error: unresolved reference 'runBlocking'.\n    runBlocking {\n    ^^^^^^^^^^^\n/tip/main.kt:6:24: error: unresolved reference 'async'.\n        val deferred = async { delay(1000); \"Async result\" }\n                       ^^^^^\n/tip/main.kt:6:32: error: unresolved reference 'delay'.\n        val deferred = async { delay(1000); \"Async result\" }\n                               ^^^^^\n"
+    },
+    "tips/kotlin/kotlin-async-await-a3": {
+      "id": "b-9a6dbd52e80b4e97",
+      "status": "failed",
+      "hash": "2fad23bf05848d620c8b22e34f1930318268fc70cfaf209389deef3060073f35",
+      "checkedAt": "2026-12-30T07:20:30.430Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:4:5: error: unresolved reference 'runBlocking'.\n    runBlocking {\n    ^^^^^^^^^^^\n/tip/main.kt:5:21: error: unresolved reference 'async'.\n        val task1 = async { task(\"Task 1\") }\n                    ^^^^^\n/tip/main.kt:5:29: error: suspend function 'suspend fun task(name: String): String' should be called only from a coroutine or another suspend function.\n        val task1 = async { task(\"Task 1\") }\n                            ^^^^\n/tip/main.kt:6:21: error: unresolved reference 'async'.\n        val task2 = async { task(\"Task 2\") }\n                    ^^^^^\n/tip/main.kt:6:29: error: suspend function 'suspend fun task(name: String): String' should be called only from a coroutine or another suspend function.\n        val task2 = async { task(\"Task 2\") }\n                            ^^^^\n/tip/main.kt:13:5: error: unresolved reference 'delay'.\n    delay(1000)\n    ^^^^^\n"
     },
     "tips/kotlin/kotlin-async-programming": {
       "id": "b-e33845942aaf4e47",
