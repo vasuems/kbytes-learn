@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:21:14.266Z",
+  "updatedAt": "2026-12-30T22:20:30.576Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2616,6 +2616,13 @@
       "hash": "b5c26f6608fe9907d227484f22eac871ad3cb74daef7fcc4ede60c9c14f03b60",
       "checkedAt": "2026-12-10T15:19:27.759Z",
       "output": "1|John\n2|Jane\n3|Bob\n4|Alice"
+    },
+    "tips/sql/data-driven-decision-making": {
+      "id": "b-a817b7a4033342ba",
+      "status": "passed",
+      "hash": "9210b19381f908221134025ece5d01ed082d0759e4e74a98c7a966bfbb5e2523",
+      "checkedAt": "2026-12-30T22:20:14.286Z",
+      "output": "Product B|200"
     },
     "tips/sql/data-freshness-monitoring": {
       "id": "b-b9929c001c284752",
