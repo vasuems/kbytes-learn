@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:21:28.345Z",
+  "updatedAt": "2026-12-30T20:20:16.453Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1074,6 +1074,13 @@
       "hash": "d73b4913880cbd5d2850b00c751bc2a6c7db99046bc4e15a8d4503d4cf7c1052",
       "checkedAt": "2026-12-30T14:20:54.927Z",
       "output": "<h1>Hello World</h1>"
+    },
+    "tips/kotlin/kotlin-markdown-rendering-a3": {
+      "id": "b-f9c9ad1d8ac94db1",
+      "status": "passed",
+      "hash": "ee42c47a89e033921337164db0b04d3a4f90e390c314931177eca57887d946d3",
+      "checkedAt": "2026-12-30T20:19:43.776Z",
+      "output": "<b>Hello World</b>"
     },
     "tips/kotlin/kotlin-memoization": {
       "id": "b-b122876cbdc94588",
@@ -2623,6 +2630,13 @@
       "hash": "7af58dc146d40dd0f9e6ba2519fef178fdd406b9def11caee9eac5a5430273ff",
       "checkedAt": "2026-12-07T20:18:39.458Z",
       "output": "1|100|user_input\n2|200|calculation"
+    },
+    "tips/sql/data-lineage-visualization-a3": {
+      "id": "b-1daf5e9c4c084c16",
+      "status": "passed",
+      "hash": "0a16bd406aaa3f89de5d34ad8d38ea15d72b8837b310c8bdd370021d15283ea6",
+      "checkedAt": "2026-12-30T20:20:00.706Z",
+      "output": "example|user_input\ntest|database"
     },
     "tips/sql/data-mart-architecture": {
       "id": "b-601be281147b4341",
