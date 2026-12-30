@@ -1,0 +1,4 @@
+Available schedulers:
+noop [deadline] cfq
+Current scheduler:
+noop [deadline] cfq
