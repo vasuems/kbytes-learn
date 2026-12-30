@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:20:16.453Z",
+  "updatedAt": "2026-12-30T21:21:14.266Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2525,6 +2525,13 @@
       "checkedAt": "2026-12-30T15:21:20.318Z",
       "output": "2|Phone|-50.0\n3|Tablet|"
     },
+    "tips/sql/automated-data-storytelling": {
+      "id": "b-e649736827814c77",
+      "status": "passed",
+      "hash": "686a17885067ec4aea1827a3b2429ecb35b0a25f2259c55652335a54093aab0e",
+      "checkedAt": "2026-12-30T21:20:55.042Z",
+      "output": "North|100\nSouth|200"
+    },
     "tips/sql/automated-data-validation-a2": {
       "id": "b-d4848deb19564982",
       "status": "passed",
@@ -3136,6 +3143,13 @@
       "hash": "39274947a6d339a0eecfb70ee8cc85cd92aa96dacc2defe7d0298cb2abe93a83",
       "checkedAt": "2026-12-14T11:19:40.149Z",
       "output": "1|present\n2|unknown"
+    },
+    "tips/sql/realtime-data-monitoring": {
+      "id": "b-f673ab07e5854d46",
+      "status": "passed",
+      "hash": "a8ca8076a2458935bbfb99faebcc48e138ce150b1d629a5103b1e11a09dd8065",
+      "checkedAt": "2026-12-30T21:20:58.347Z",
+      "output": "A|1\nB|0"
     },
     "tips/sql/realtime-data-processing-a3": {
       "id": "b-cb0369288924465f",
