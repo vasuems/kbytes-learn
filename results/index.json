@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:20:54.871Z",
+  "updatedAt": "2026-12-30T09:21:07.109Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -3219,6 +3219,14 @@
       "hash": "e49448ea63a061cc1333f75a2e01236da937de227d4141504d2c0ae09e0f0123",
       "checkedAt": "2026-12-07T13:19:12.206Z",
       "output": "1|101\n2|101"
+    },
+    "tips/sql/temporal-data-warehousing-a2": {
+      "id": "b-e7e7682ce82a4be2",
+      "status": "failed",
+      "hash": "db6a701aec43c3bc43dbbec09ec319ed2f2f22603fea35d03ffd2ecb17d530f7",
+      "checkedAt": "2026-12-30T09:20:46.414Z",
+      "output": "",
+      "message": "Exit code 1\nTraceback (most recent call last):\n  File \"/runner/sql_harness.py\", line 38, in <module>\n    main(sys.argv[1])\n  File \"/runner/sql_harness.py\", line 27, in main\n    cursor = connection.execute(statement)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsqlite3.IntegrityError: UNIQUE constraint failed: customer.id\n"
     },
     "tips/sql/time-series-data-modeling": {
       "id": "b-d11aea344af74694",
