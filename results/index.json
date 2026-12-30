@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:21:24.248Z",
+  "updatedAt": "2026-12-30T15:21:36.041Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1593,6 +1593,14 @@
       "checkedAt": "2026-12-27T05:20:14.860Z",
       "output": "Cache before sync\nCache after sync"
     },
+    "tips/linux/linux-disk-i-o-scheduler-algorithm-a2": {
+      "id": "b-ae4e6765344f4970",
+      "status": "failed",
+      "hash": "baf16d0b27f6f0bc92cdca63a5df518907d8a4c03e79b8443cfd4bae273c3ffa",
+      "checkedAt": "2026-12-30T15:21:17.423Z",
+      "output": "Available schedulers:\nCurrent scheduler:",
+      "message": "Exit code 1\nls: cannot access '/sys/block/sda/queue/scheduler': No such file or directory\ncat: /sys/block/sda/queue/scheduler: No such file or directory\n"
+    },
     "tips/linux/linux-disk-i-o-scheduler-queue-management": {
       "id": "b-19e648ceac714ee8",
       "status": "failed",
@@ -2495,6 +2503,13 @@
       "checkedAt": "2026-12-09T01:19:30.184Z",
       "output": "1|insert|1\n2|insert|2",
       "message": "Output differs from expected.txt:\n1 | insert | 1\n2 | insert | 2"
+    },
+    "tips/sql/automated-data-quality": {
+      "id": "b-40849517f6014400",
+      "status": "passed",
+      "hash": "2a56980924ace796e8633b5a68177c943f3d519bb221626d6e3ca7d51709b629",
+      "checkedAt": "2026-12-30T15:21:20.318Z",
+      "output": "2|Phone|-50.0\n3|Tablet|"
     },
     "tips/sql/automated-data-validation-a2": {
       "id": "b-d4848deb19564982",
