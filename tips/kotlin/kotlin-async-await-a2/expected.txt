@@ -1,0 +1,3 @@
+Before async
+After async
+Async result
