@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:20:30.576Z",
+  "updatedAt": "2026-12-31T01:21:12.210Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1067,6 +1067,14 @@
       "hash": "469c6d6de57896de1e415b3a60ec8efc140176f1942e78b44ee61a97f88cf984",
       "checkedAt": "2026-12-22T17:21:18.051Z",
       "output": "[Bob, John, Alice]\n[Alice, Bob, John]"
+    },
+    "tips/kotlin/kotlin-markdown-converter-a2": {
+      "id": "b-8a39798d8d934d55",
+      "status": "failed",
+      "hash": "e15a6847031272eece4ef0eff72bab12abff7befceab4f2d31daa9be122aefed",
+      "checkedAt": "2026-12-31T01:20:49.404Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:2:29: error: syntax error: Expecting '\"'.\n    val markdown = \"# Header\n                            ^\n/tip/main.kt:2:29: error: syntax error: Incorrect template entry: .\n    val markdown = \"# Header\n                            ^\n/tip/main.kt:3:1: error: syntax error: Expecting an element.\n**Bold** and *Italic*\"\n^\n/tip/main.kt:3:2: error: syntax error: Unexpected tokens (use ';' to separate expressions on the same line).\n**Bold** and *Italic*\"\n ^^^^^^^^^^^^^^^^^^^^^\n/tip/main.kt:6:25: error: unsupported escape sequence.\n        .replace(Regex(\"\\*\\*(.*)\\*\\*\"), \"<b>$1</b>\")\n                        ^^\n/tip/main.kt:6:27: error: unsupported escape sequence.\n        .replace(Regex(\"\\*\\*(.*)\\*\\*\"), \"<b>$1</b>\")\n                          ^^\n/tip/main.kt:6:33: error: unsupported escape sequence.\n        .replace(Regex(\"\\*\\*(.*)\\*\\*\"), \"<b>$1</b>\")\n                                ^^\n/tip/main.kt:6:35: error: unsupported escape sequence.\n        .replace(Regex(\"\\*\\*(.*)\\*\\*\"), \"<b>$1</b>\")\n                                  ^^\n/tip/main.kt:7:25: error: unsupported escape sequence.\n        .replace(Regex(\"\\*(.*)\\*\"), \"<i>$1</i>\")\n                        ^^\n/tip/main.kt:7:31: error: unsupported escape sequence.\n        .replace(Regex(\"\\*(.*)\\*\"), \"<i>$1</i>\")\n                              ^^\n"
     },
     "tips/kotlin/kotlin-markdown-parser-a2": {
       "id": "b-3c0af4e8f8284c22",
