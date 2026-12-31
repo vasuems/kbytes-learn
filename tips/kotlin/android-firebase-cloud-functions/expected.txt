@@ -1,0 +1,3 @@
+Cloud Functions handle requests
+They scale automatically
+Calling authenticateUser
