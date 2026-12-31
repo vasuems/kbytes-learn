@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:21:25.314Z",
+  "updatedAt": "2026-12-31T22:20:46.731Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -374,6 +374,14 @@
       "checkedAt": "2026-12-23T03:20:22.156Z",
       "output": "",
       "message": "Exit code 1\n/tip/Main.java:3: error: cannot find symbol\n        Semaphore semaphore = new Semaphore(2);\n        ^\n  symbol:   class Semaphore\n  location: class Main\n/tip/Main.java:3: error: cannot find symbol\n        Semaphore semaphore = new Semaphore(2);\n                                  ^\n  symbol:   class Semaphore\n  location: class Main\n2 errors\nerror: compilation failed\n"
+    },
+    "tips/java/stack-frame-analysis-a2": {
+      "id": "b-2eb176cb1b77444e",
+      "status": "failed",
+      "hash": "cd1d3c93b73d6bd281ee0b76d29d8996fefe46cc19833a1ef7ffd4ba64d7f156",
+      "checkedAt": "2026-12-31T22:20:22.768Z",
+      "output": "",
+      "message": "Output differs from expected.txt:\njava.lang.Exception: Stack trace\n        at java.base/java.lang.Thread.dumpStack(Thread.java:1384)\n        at Main.methodB(Main.java:7)\n        at Main.methodA(Main.java:4)\n        at Main.main(Main.java:2)"
     },
     "tips/java/static-inner-classes-a2": {
       "id": "b-75a097ca3b484227",
@@ -3430,6 +3438,13 @@
       "checkedAt": "2026-11-17T00:18:14.696Z",
       "output": "",
       "message": "Exit code 1\nTraceback (most recent call last):\n  File \"/runner/sql_harness.py\", line 38, in <module>\n    main(sys.argv[1])\n  File \"/runner/sql_harness.py\", line 27, in main\n    cursor = connection.execute(statement)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsqlite3.OperationalError: cannot start a transaction within a transaction\n"
+    },
+    "tips/sql/type-2-scd-history": {
+      "id": "b-5d8a911b2d6e41ac",
+      "status": "passed",
+      "hash": "ef6059548a0c5a4dd6d7a0706e65e0c11ed6d5b59cba47fe4fa672956ba19cbb",
+      "checkedAt": "2026-12-31T22:20:30.256Z",
+      "output": "1|Alice|Manager|2020-01-01|2023-01-01\n1|Alice|Senior Manager|2023-01-01|9999-12-31\n2|Bob|Developer|2020-01-01|9999-12-31"
     }
   }
 }
