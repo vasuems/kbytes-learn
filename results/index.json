@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:20:46.731Z",
+  "updatedAt": "2026-12-31T23:20:54.149Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -507,6 +507,13 @@
       "checkedAt": "2026-12-31T21:21:06.422Z",
       "output": "Security issues found:\n  - Insecure data storage\n  - Unsafe data handling",
       "message": "Output differs from expected.txt:\nSecurity issues found:\n  - Insecure data storage\n  - Unsafe data handling\n  - Code is not obfuscated"
+    },
+    "tips/kotlin/android-app-security-audit-a3": {
+      "id": "b-4a3c17d276b040bd",
+      "status": "passed",
+      "hash": "779b99772c8dee2a10e3964ffe7afb9f6232d76596de276490064e1191d46947",
+      "checkedAt": "2026-12-31T23:20:19.113Z",
+      "output": "My App audit result: Secure\nNo vulnerabilities found"
     },
     "tips/kotlin/android-automotive-os-a2": {
       "id": "b-f1509c4ae6044289",
@@ -3445,6 +3452,13 @@
       "hash": "ef6059548a0c5a4dd6d7a0706e65e0c11ed6d5b59cba47fe4fa672956ba19cbb",
       "checkedAt": "2026-12-31T22:20:30.256Z",
       "output": "1|Alice|Manager|2020-01-01|2023-01-01\n1|Alice|Senior Manager|2023-01-01|9999-12-31\n2|Bob|Developer|2020-01-01|9999-12-31"
+    },
+    "tips/sql/type-3-scd-versions-a2": {
+      "id": "b-c696ac46376c4716",
+      "status": "passed",
+      "hash": "a47d8bd4ef99d88af5276b83a9aa0ee0a7bcbf3bc172d19fa535c40b73dfb191",
+      "checkedAt": "2026-12-31T23:20:33.466Z",
+      "output": "1|Widget|19.99|24.99\n2|Gadget|9.99|"
     }
   }
 }
