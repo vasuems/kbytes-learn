@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:18:36.598Z",
+  "updatedAt": "2026-12-31T14:21:34.883Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2971,6 +2971,13 @@
       "hash": "e41c4b9b8844144da706fa60359de8ae3913f6f8802d9ff511b6bc154548a687",
       "checkedAt": "2026-11-30T19:21:27.429Z",
       "output": "1|10.5\n2|20.0"
+    },
+    "tips/sql/fact-table-basics": {
+      "id": "b-701acb00997d4f3c",
+      "status": "passed",
+      "hash": "7717e3ad2fbeef07da99bb09008f4db09b35e94b1082e865c547a145ffa624f6",
+      "checkedAt": "2026-12-31T14:20:59.544Z",
+      "output": "phone|100\nlaptop|50"
     },
     "tips/sql/frequency-distribution-queries": {
       "id": "b-1608d0ad59914366",
