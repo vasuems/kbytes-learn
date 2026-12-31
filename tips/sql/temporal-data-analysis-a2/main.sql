@@ -1,0 +1,5 @@
+CREATE TABLE sales (date TEXT, amount INTEGER);
+INSERT INTO sales VALUES ('2022-01-01', 100);
+INSERT INTO sales VALUES ('2022-01-02', 120);
+INSERT INTO sales VALUES ('2022-01-03', 110);
+SELECT date, amount FROM sales ORDER BY date;
