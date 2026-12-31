@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:21:34.883Z",
+  "updatedAt": "2026-12-31T15:20:06.091Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2957,6 +2957,13 @@
       "checkedAt": "2026-11-25T09:18:31.357Z",
       "output": "300",
       "message": "Output differs from expected.txt:\n300.00"
+    },
+    "tips/sql/dimension-table-basics": {
+      "id": "b-e81b74738f974873",
+      "status": "passed",
+      "hash": "09cb3b8dcbb259f0f4b20798279e6de1ca169d2a331d9d308d20e93ecdd20153",
+      "checkedAt": "2026-12-31T15:19:42.551Z",
+      "output": "1|1|2022\n2|1|2022"
     },
     "tips/sql/entity-relationship-modeling": {
       "id": "b-a1adad8448ba46ab",
