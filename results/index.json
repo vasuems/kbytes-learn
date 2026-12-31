@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:20:55.575Z",
+  "updatedAt": "2026-12-31T03:21:18.777Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1075,6 +1075,13 @@
       "checkedAt": "2026-12-31T01:20:49.404Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:2:29: error: syntax error: Expecting '\"'.\n    val markdown = \"# Header\n                            ^\n/tip/main.kt:2:29: error: syntax error: Incorrect template entry: .\n    val markdown = \"# Header\n                            ^\n/tip/main.kt:3:1: error: syntax error: Expecting an element.\n**Bold** and *Italic*\"\n^\n/tip/main.kt:3:2: error: syntax error: Unexpected tokens (use ';' to separate expressions on the same line).\n**Bold** and *Italic*\"\n ^^^^^^^^^^^^^^^^^^^^^\n/tip/main.kt:6:25: error: unsupported escape sequence.\n        .replace(Regex(\"\\*\\*(.*)\\*\\*\"), \"<b>$1</b>\")\n                        ^^\n/tip/main.kt:6:27: error: unsupported escape sequence.\n        .replace(Regex(\"\\*\\*(.*)\\*\\*\"), \"<b>$1</b>\")\n                          ^^\n/tip/main.kt:6:33: error: unsupported escape sequence.\n        .replace(Regex(\"\\*\\*(.*)\\*\\*\"), \"<b>$1</b>\")\n                                ^^\n/tip/main.kt:6:35: error: unsupported escape sequence.\n        .replace(Regex(\"\\*\\*(.*)\\*\\*\"), \"<b>$1</b>\")\n                                  ^^\n/tip/main.kt:7:25: error: unsupported escape sequence.\n        .replace(Regex(\"\\*(.*)\\*\"), \"<i>$1</i>\")\n                        ^^\n/tip/main.kt:7:31: error: unsupported escape sequence.\n        .replace(Regex(\"\\*(.*)\\*\"), \"<i>$1</i>\")\n                              ^^\n"
+    },
+    "tips/kotlin/kotlin-markdown-converter-a3": {
+      "id": "b-8efb0d0d5ff74600",
+      "status": "passed",
+      "hash": "7c16e75a2ee101626c71008a5c1b0dbe29ecf86a9fe78321e7995e501b151b48",
+      "checkedAt": "2026-12-31T03:20:53.638Z",
+      "output": "<h1>Hello World</h1>"
     },
     "tips/kotlin/kotlin-markdown-parser-a2": {
       "id": "b-3c0af4e8f8284c22",
