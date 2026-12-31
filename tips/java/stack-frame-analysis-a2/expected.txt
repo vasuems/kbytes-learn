@@ -1,0 +1,5 @@
+java.lang.Exception: Stack trace
+        at java.base/java.lang.Thread.dumpStack(Thread.java:1384)
+        at Main.methodB(Main.java:7)
+        at Main.methodA(Main.java:4)
+        at Main.main(Main.java:2)
