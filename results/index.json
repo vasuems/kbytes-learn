@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:21:01.039Z",
+  "updatedAt": "2026-12-31T08:20:11.641Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1059,6 +1059,13 @@
       "hash": "e8d14f86e1d96f3964316f2c932588ded319e5924237c8781b97bae9ad799758",
       "checkedAt": "2026-12-30T16:21:02.074Z",
       "output": "{name=John}"
+    },
+    "tips/kotlin/kotlin-graphql-mutation-a3": {
+      "id": "b-7a552ee6fc444406",
+      "status": "passed",
+      "hash": "91e09e2deb6e9d280e1d09ea04f7701241e2507bc245a8ab91ae7c423e0bdd68",
+      "checkedAt": "2026-12-31T08:19:39.054Z",
+      "output": "mutation {\n        updateName(name: \"John Doe\")\n    }\nName updated to John Doe"
     },
     "tips/kotlin/kotlin-http-client": {
       "id": "b-56c4528570cb4b3b",
@@ -2739,6 +2746,13 @@
       "hash": "9d968806adaa22dd41ef8a8a263f505dc1e2ff1615a4a8a72b5c639c079d3873",
       "checkedAt": "2026-12-20T20:20:30.268Z",
       "output": "quick\nslow"
+    },
+    "tips/sql/data-provenance-models-a2": {
+      "id": "b-0d9fd32f30b74050",
+      "status": "passed",
+      "hash": "d3a4def2328f69fe4a9adb13110797f41b961f55b6faa698fda97728a5bbb11b",
+      "checkedAt": "2026-12-31T08:19:52.176Z",
+      "output": "1|patient1|doctor1|2022-01-01\n1|patient1_updated|nurse1|2022-01-02"
     },
     "tips/sql/data-provenance-tracking-a3": {
       "id": "b-c9f95b241def468c",
