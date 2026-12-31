@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:20:44.686Z",
+  "updatedAt": "2026-12-31T18:22:13.485Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -137,6 +137,13 @@
       "hash": "c82b3c1cd02df44e3b84cc5f42cc6490e3afde3027d107427330ed59fbd1c067",
       "checkedAt": "2026-12-29T09:20:47.086Z",
       "output": "MyClass\nMyOtherClass"
+    },
+    "tips/java/concurrent-collections": {
+      "id": "b-0523749fa21d43e1",
+      "status": "passed",
+      "hash": "552fe45a314497513b0457f9996f60c6ed7f1ae41c8c142b35920999ae0acc8a",
+      "checkedAt": "2026-12-31T18:21:46.600Z",
+      "output": "[Apple, Cherry]"
     },
     "tips/java/constructor-chaining": {
       "id": "b-5f5ad73d46704381",
