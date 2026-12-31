@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:21:17.223Z",
+  "updatedAt": "2026-12-31T21:21:25.314Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -268,6 +268,13 @@
       "checkedAt": "2026-12-29T17:21:19.051Z",
       "output": "Java Flight Recorder example\nRecording events...\nDone recording.\nPrinting results...\nExample event: memory allocation\nExample event: thread execution"
     },
+    "tips/java/java-native-memory-tracking-a2": {
+      "id": "b-94bf5f758f054a7d",
+      "status": "passed",
+      "hash": "e7b53331d9907b0a012b8269b9e34deec4d1091348dfc8ff2922d7509a554ba2",
+      "checkedAt": "2026-12-31T21:20:55.216Z",
+      "output": "Enable Native Memory Tracking with:\n    -XX:NativeMemoryTracking=summary\nRun your app, then use jcmd to print memory use.\nExample command:\n    jcmd <pid> VM.native_memory summary"
+    },
     "tips/java/java-nio-basics": {
       "id": "b-6d3947ec0cb541d4",
       "status": "passed",
@@ -484,6 +491,14 @@
       "hash": "19bad0de6c5e02a36a07cd9877e3fa4377f921e04e9f8858c21c9ae2b5db22af",
       "checkedAt": "2026-12-19T04:20:25.988Z",
       "output": "Module 1\nModule 2"
+    },
+    "tips/kotlin/android-app-security-audit-a2": {
+      "id": "b-5b445f7d15c7420e",
+      "status": "failed",
+      "hash": "3c0567c3fee383610a5005d6b7258ca9d76482a014c0296cd06d1110c201bdd3",
+      "checkedAt": "2026-12-31T21:21:06.422Z",
+      "output": "Security issues found:\n  - Insecure data storage\n  - Unsafe data handling",
+      "message": "Output differs from expected.txt:\nSecurity issues found:\n  - Insecure data storage\n  - Unsafe data handling\n  - Code is not obfuscated"
     },
     "tips/kotlin/android-automotive-os-a2": {
       "id": "b-f1509c4ae6044289",
