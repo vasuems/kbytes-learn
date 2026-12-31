@@ -1,0 +1,5 @@
+Enable Native Memory Tracking with:
+    -XX:NativeMemoryTracking=summary
+Run your app, then use jcmd to print memory use.
+Example command:
+    jcmd <pid> VM.native_memory summary

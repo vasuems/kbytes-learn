@@ -1,0 +1,4 @@
+Security issues found:
+  - Insecure data storage
+  - Unsafe data handling
+  - Code is not obfuscated
