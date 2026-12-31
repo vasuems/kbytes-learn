@@ -1,0 +1,4 @@
+mutation {
+        updateName(name: "John Doe")
+    }
+Name updated to John Doe

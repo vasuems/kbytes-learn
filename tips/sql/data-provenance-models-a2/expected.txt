@@ -1,0 +1,2 @@
+1|patient1|doctor1|2022-01-01
+1|patient1_updated|nurse1|2022-01-02
