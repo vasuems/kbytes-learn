@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:20:06.091Z",
+  "updatedAt": "2026-12-31T16:20:44.686Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1073,6 +1073,14 @@
       "hash": "91e09e2deb6e9d280e1d09ea04f7701241e2507bc245a8ab91ae7c423e0bdd68",
       "checkedAt": "2026-12-31T08:19:39.054Z",
       "output": "mutation {\n        updateName(name: \"John Doe\")\n    }\nName updated to John Doe"
+    },
+    "tips/kotlin/kotlin-graphql-subscription": {
+      "id": "b-1b94843b2ea8429c",
+      "status": "failed",
+      "hash": "648584ab57b6bec1365d4195bd82acabcddc1f113e0a51c01f319410a141f406",
+      "checkedAt": "2026-12-31T16:20:21.333Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.runBlocking\n       ^^^^^^^\n/tip/main.kt:8:9: error: unresolved reference 'runBlocking'.\n        runBlocking {\n        ^^^^^^^^^^^\n/tip/main.kt:9:13: error: unresolved reference 'kotlinx'.\n            kotlinx.coroutines.delay(1000)\n            ^^^^^^^\n"
     },
     "tips/kotlin/kotlin-http-client": {
       "id": "b-56c4528570cb4b3b",
