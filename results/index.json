@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:22:13.485Z",
+  "updatedAt": "2026-12-31T20:21:17.223Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1238,6 +1238,13 @@
       "checkedAt": "2026-12-22T22:20:23.184Z",
       "output": "Account balance is valid",
       "message": "Output differs from expected.txt:\nAccount balance is valid\nAccount balance is invalid"
+    },
+    "tips/kotlin/kotlin-runtime-bytecode-a2": {
+      "id": "b-d4cabaf49b704908",
+      "status": "passed",
+      "hash": "8254ddd86f1157f650882ed6347ed49664ceafb63c97fe6da17806ba7eef1d59",
+      "checkedAt": "2026-12-31T20:20:44.039Z",
+      "output": "Hello, Kotlin!\nCompiled to Java bytecode"
     },
     "tips/kotlin/kotlin-runtime-metrics-a2": {
       "id": "b-00933925343a4129",
@@ -3319,6 +3326,13 @@
       "checkedAt": "2026-12-26T13:19:16.583Z",
       "output": "",
       "message": "Exit code 1\nIncomplete SQL statement at the end: CREATE TABLE sales (id INTEGER PRIMARY KEY, name TEXT)\nCREATE TABLE marketing (i\n"
+    },
+    "tips/sql/slowly-changing-dimensions": {
+      "id": "b-5a38518b2a2a47dc",
+      "status": "passed",
+      "hash": "8cc683299260860e8e8741f968b85ed58f522455de99f3c62f59d04739c3c57d",
+      "checkedAt": "2026-12-31T20:21:00.009Z",
+      "output": "1|John|NY\n2|Jane|LA"
     },
     "tips/sql/sql-code-review-best-a2": {
       "id": "b-d01329020247477f",
