@@ -1,0 +1,2 @@
+phone|100
+laptop|50
