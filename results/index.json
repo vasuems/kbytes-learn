@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T15:20:42.719Z",
+  "updatedAt": "2027-01-01T16:24:36.818Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -260,6 +260,14 @@
       "hash": "cb8e7b27f64992563196c236c589c71c6442b568acde920de055186656c1e83d",
       "checkedAt": "2026-12-15T08:21:21.888Z",
       "output": "The dog barks"
+    },
+    "tips/java/java-application-logging-a2": {
+      "id": "b-6f648f18093c4ed0",
+      "status": "failed",
+      "hash": "f28919c33df42f3c3ff9684ca68b67270ae47d9f3837556b8503324d61b7ae83",
+      "checkedAt": "2027-01-01T16:24:18.971Z",
+      "output": "Normal message",
+      "message": "Output differs from expected.txt:\nNormal message\nError message"
     },
     "tips/java/java-flight-recorder-a3": {
       "id": "b-201ac3d38a2841f8",
