@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:21:04.646Z",
+  "updatedAt": "2027-01-01T11:20:42.409Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -267,6 +267,13 @@
       "hash": "6c5330533566e2077ea67aa74f76c49438251c463d9a86f12c03eb66da4ffd43",
       "checkedAt": "2026-12-29T17:21:19.051Z",
       "output": "Java Flight Recorder example\nRecording events...\nDone recording.\nPrinting results...\nExample event: memory allocation\nExample event: thread execution"
+    },
+    "tips/java/java-garbage-collection-logs-a3": {
+      "id": "b-4ef9e601a3b2458c",
+      "status": "passed",
+      "hash": "d2f393b37a309a2da0dea2a86bf2cad606e678d6cc11f7d36463e5bea81fc783",
+      "checkedAt": "2027-01-01T11:20:23.255Z",
+      "output": "Before GC\nAfter GC"
     },
     "tips/java/java-native-memory-tracking-a2": {
       "id": "b-94bf5f758f054a7d",
