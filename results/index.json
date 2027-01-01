@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:20:40.461Z",
+  "updatedAt": "2027-01-01T15:20:42.719Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1762,6 +1762,14 @@
       "checkedAt": "2026-12-29T03:19:44.102Z",
       "output": "",
       "message": "Output differs from expected.txt:\nfile1  file2  file3"
+    },
+    "tips/linux/linux-filesystem-checksum-algorithms-a3": {
+      "id": "b-b563c964a5044146",
+      "status": "failed",
+      "hash": "b8dc92f2af48c56683369cf3e0cb14ee166fbb94d62af35b6edb1ec673c02b22",
+      "checkedAt": "2027-01-01T15:20:27.433Z",
+      "output": "b1946ac92492d2347c6235b4d2611184  file1.txt\n591785b794601e212b260e25925636fd  file2.txt",
+      "message": "Output differs from expected.txt:\n5d41402abc4b2a76b9719d911017c592  file1.txt\n7d793037a0760186574b0282f2f435e7  file2.txt"
     },
     "tips/linux/linux-filesystem-subtree-a3": {
       "id": "b-d2e480225c7548bf",
