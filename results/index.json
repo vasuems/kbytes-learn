@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T04:21:19.472Z",
+  "updatedAt": "2027-01-01T06:21:04.646Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1671,6 +1671,14 @@
       "checkedAt": "2026-12-19T16:20:34.202Z",
       "output": "pod1:Pod 1: 10.0.0.1\npod2:Pod 2: 10.0.0.2\n10.0.0.1\n10.0.0.2",
       "message": "Output differs from expected.txt:\nPod 1: 10.0.0.1\nPod 2: 10.0.0.2\n10.0.0.1\n10.0.0.2"
+    },
+    "tips/linux/linux-cpu-governor-a2": {
+      "id": "b-60255e1824414d0c",
+      "status": "failed",
+      "hash": "457a69ae7ad873385a7218f355a8f538421db2f53acb154e31e479060be84b29",
+      "checkedAt": "2027-01-01T06:20:52.176Z",
+      "output": "Available governors:\n/sys/devices/system/cpu/cpu0/cpufreq/scaling_available_governors\nCurrent governor:\nschedutil",
+      "message": "Output differs from expected.txt:\nAvailable governors:\nondemand userspace powersave performance\nCurrent governor:\npowersave"
     },
     "tips/linux/linux-cpu-topology": {
       "id": "b-048683cf57574574",
