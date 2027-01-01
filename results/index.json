@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T11:29:46.750Z",
+  "updatedAt": "2027-01-01T12:21:17.578Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -549,6 +549,14 @@
       "hash": "681f4d57b9d5ccec1fe736e9e88c6da0061a497fcc20cb17e67be879fe29132e",
       "checkedAt": "2026-12-29T21:20:57.752Z",
       "output": "Uploaded: Hello, Cloud!"
+    },
+    "tips/kotlin/android-compose-ui-a3": {
+      "id": "b-f857413eac8949a9",
+      "status": "failed",
+      "hash": "f26918028165e5d98ab83db103b13829ec3718b04059fd1dd3ea63a6df3d39db",
+      "checkedAt": "2027-01-01T12:20:50.916Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'androidx'.\nimport androidx.compose.foundation.Text\n       ^^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'androidx'.\nimport androidx.compose.foundation.layout.Column\n       ^^^^^^^^\n/tip/main.kt:3:8: error: unresolved reference 'androidx'.\nimport androidx.compose.runtime.Composable\n       ^^^^^^^^\n/tip/main.kt:4:8: error: unresolved reference 'androidx'.\nimport androidx.compose.ui.tooling.preview.Preview\n       ^^^^^^^^\n/tip/main.kt:5:2: error: unresolved reference 'Composable'.\n@Composable\n ^^^^^^^^^^\n/tip/main.kt:7:5: error: unresolved reference 'Text'.\n    Text(\"Hello $name\")\n    ^^^^\n/tip/main.kt:9:2: error: unresolved reference 'Composable'.\n@Composable\n ^^^^^^^^^^\n/tip/main.kt:10:2: error: unresolved reference 'Preview'.\n@Preview\n ^^^^^^^\n/tip/main.kt:12:5: error: unresolved reference 'Column'.\n    Column {\n    ^^^^^^\n"
     },
     "tips/kotlin/android-device-administration-a2": {
       "id": "b-24b2898c7bb5427d",
