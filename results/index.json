@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T01:21:02.897Z",
+  "updatedAt": "2027-01-01T04:21:19.472Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -462,6 +462,13 @@
       "hash": "702f41836aefa636768d68b88ae9c5ef7c8ab8148f2091ff788874925705d5ce",
       "checkedAt": "2026-12-02T10:19:15.485Z",
       "output": "File closed"
+    },
+    "tips/java/type-erasure-process": {
+      "id": "b-5f2025b8337b44e9",
+      "status": "passed",
+      "hash": "01d057f1fac80ed321115e9aa41e63788a1f0c20e5f2eeba58faeb1ab8780fa5",
+      "checkedAt": "2027-01-01T04:20:57.759Z",
+      "output": "java.lang.Integer"
     },
     "tips/java/volatile-variables": {
       "id": "b-e9da85ae3a2747f1",
