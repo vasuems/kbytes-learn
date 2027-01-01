@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:20:54.149Z",
+  "updatedAt": "2027-01-01T01:21:02.897Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1710,6 +1710,13 @@
       "checkedAt": "2026-12-30T10:19:54.710Z",
       "output": "Available schedulers:\nCurrent scheduler:",
       "message": "Exit code 1\nls: cannot access '/sys/block/sda/queue/scheduler': No such file or directory\ncat: /sys/block/sda/queue/scheduler: No such file or directory\n"
+    },
+    "tips/linux/linux-disk-i-o-scheduler-types-a2": {
+      "id": "b-43af034747854274",
+      "status": "passed",
+      "hash": "598ff7fe970da117e00344318cf6d5238ddac1a66c2e1d4a347458212d5e661b",
+      "checkedAt": "2027-01-01T01:20:46.368Z",
+      "output": "CFQ\nDeadline"
     },
     "tips/linux/linux-disk-i-o-scheduling": {
       "id": "b-5221ee3032234a50",
