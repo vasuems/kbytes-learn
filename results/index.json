@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:24:36.818Z",
+  "updatedAt": "2027-01-01T19:20:41.951Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -123,6 +123,14 @@
       "hash": "c22d4bb841aaae16f9c9ee8d27c175d40bf25e82344ed62c7b80f95c508dd29b",
       "checkedAt": "2026-12-08T11:19:06.726Z",
       "output": "The animal makes a sound\nThe animal makes a sound"
+    },
+    "tips/java/assertion-statements-a2": {
+      "id": "b-9649f21a25c6485f",
+      "status": "failed",
+      "hash": "c08df39ecd1170447b22525fa5dbb7088efbc83c01ed4166c82d2aa4485998de",
+      "checkedAt": "2027-01-01T19:20:19.764Z",
+      "output": "Valid",
+      "message": "Output differs from expected.txt:\nValid\nInvalid"
     },
     "tips/java/bitwise-operators": {
       "id": "b-13dc46e827fe4b21",
