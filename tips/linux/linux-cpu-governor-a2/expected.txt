@@ -1,0 +1,4 @@
+Available governors:
+ondemand userspace powersave performance
+Current governor:
+powersave
