@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:20:49.002Z",
+  "updatedAt": "2027-01-02T07:19:53.931Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -1040,6 +1040,14 @@
       "checkedAt": "2027-01-02T05:20:40.644Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.flow.*\n       ^^^^^^^\n/tip/main.kt:4:14: error: unresolved reference 'runBlocking'.\nfun main() = runBlocking {\n             ^^^^^^^^^^^\n/tip/main.kt:4:26: error: unresolved reference 'collect'.\nfun main() = runBlocking {\n                         ^\n/tip/main.kt:5:5: error: unresolved reference 'flow'.\n    flow {\n    ^^^^\n/tip/main.kt:5:10: error: unresolved reference 'emit'.\n    flow {\n         ^\n/tip/main.kt:6:9: error: unresolved reference 'emit'.\n        emit(1)\n        ^^^^\n/tip/main.kt:7:9: error: unresolved reference 'emit'.\n        emit(2)\n        ^^^^\n/tip/main.kt:8:9: error: unresolved reference 'emit'.\n        emit(3)\n        ^^^^\n/tip/main.kt:9:17: error: cannot infer type for this parameter. Please specify it explicitly.\n    }.collect { value -> println(value) }\n                ^^^^^\n"
+    },
+    "tips/kotlin/kotlin-coroutines-flow-a2": {
+      "id": "b-74a2e878cf614ddd",
+      "status": "failed",
+      "hash": "eda33249715728c30f2d7a33637bdbd34d40e36f36fc048e50b73c63c8c5f350",
+      "checkedAt": "2027-01-02T07:19:26.576Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.flow.flowOf\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.runBlocking\n       ^^^^^^^\n/tip/main.kt:4:14: error: unresolved reference 'runBlocking'.\nfun main() = runBlocking {\n             ^^^^^^^^^^^\n/tip/main.kt:4:26: error: unresolved reference 'collect'.\nfun main() = runBlocking {\n                         ^\n/tip/main.kt:5:16: error: unresolved reference 'flowOf'.\n    val flow = flowOf(1, 2, 3)\n               ^^^^^^\n/tip/main.kt:6:20: error: cannot infer type for this parameter. Please specify it explicitly.\n    flow.collect { value -> println(value)\n                   ^^^^^\n"
     },
     "tips/kotlin/kotlin-coroutines-timeout": {
       "id": "b-438c6a2762d54b39",
@@ -3304,6 +3312,14 @@
       "status": "failed",
       "hash": "5b24a3948d38e25a092efc77418e67fc240040dbe6071c962089d283f12d6fac",
       "checkedAt": "2026-12-12T19:19:14.655Z",
+      "output": "2|0|0|SCAN users",
+      "message": "Output differs from expected.txt:\n0|0|0|SCAN TABLE users"
+    },
+    "tips/sql/query-execution-simulator": {
+      "id": "b-61973e98adad4542",
+      "status": "failed",
+      "hash": "5b24a3948d38e25a092efc77418e67fc240040dbe6071c962089d283f12d6fac",
+      "checkedAt": "2027-01-02T07:19:39.086Z",
       "output": "2|0|0|SCAN users",
       "message": "Output differs from expected.txt:\n0|0|0|SCAN TABLE users"
     },
