@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:21:17.152Z",
+  "updatedAt": "2027-01-02T06:20:49.002Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2244,6 +2244,13 @@
       "checkedAt": "2026-12-10T14:19:43.186Z",
       "output": "Hello, world!\nGoodbye, world!"
     },
+    "tips/rust/instantiation-basics": {
+      "id": "b-ab1afbe465664f28",
+      "status": "passed",
+      "hash": "f66993f4b487219774430ff57c17aff4ff07f1331f37091fca6aeddf162f2ee1",
+      "checkedAt": "2027-01-02T06:20:21.727Z",
+      "output": "John is 25 years old\nJane is 30 years old"
+    },
     "tips/rust/instruction-selection-a2": {
       "id": "b-73dd289bef2d41d4",
       "status": "failed",
@@ -2352,6 +2359,14 @@
       "hash": "fed017a4f1ff42cfa6e9d1a4b283a6de1e6efc845364c074459d12d27002e9c0",
       "checkedAt": "2026-12-10T06:18:50.551Z",
       "output": "hello"
+    },
+    "tips/rust/monomorphization-process": {
+      "id": "b-d715972e49c24f4f",
+      "status": "failed",
+      "hash": "b1559e7c17117d4a29865b2e60ff8b9fb96dbf5ddbc7497402e3dfba028e4ca0",
+      "checkedAt": "2027-01-02T06:20:31.512Z",
+      "output": "5 + 10 = 15\n3.5 + 2.5 = 6",
+      "message": "Output differs from expected.txt:\n5 + 10 = 15\n3.5 + 2.5 = 6.0"
     },
     "tips/rust/mutex-locking": {
       "id": "b-22d3ec200d3c404a",
@@ -3550,6 +3565,13 @@
       "hash": "e49448ea63a061cc1333f75a2e01236da937de227d4141504d2c0ae09e0f0123",
       "checkedAt": "2026-12-07T13:19:12.206Z",
       "output": "1|101\n2|101"
+    },
+    "tips/sql/temporal-data-mining-a2": {
+      "id": "b-d91c4a06d6ed416c",
+      "status": "passed",
+      "hash": "e2989ca018bb30880d16fc92446e069a967f7a6d809877d3b1a40449c5cfb8b0",
+      "checkedAt": "2027-01-02T06:20:31.674Z",
+      "output": "2022-01-01|100\n2022-01-02|120\n2022-01-03|110"
     },
     "tips/sql/temporal-data-warehousing-a2": {
       "id": "b-e7e7682ce82a4be2",
