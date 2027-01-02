@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T10:38:06.900Z",
+  "updatedAt": "2027-01-02T11:20:26.715Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2165,6 +2165,13 @@
       "hash": "435e1eb846d58cf33c2c8036305dc8a10da71eb5f51f33bc0da13767a8a68425",
       "checkedAt": "2026-12-08T02:19:05.266Z",
       "output": "MyType"
+    },
+    "tips/rust/fat-pointer-internals-a2": {
+      "id": "b-71a6098170734b05",
+      "status": "passed",
+      "hash": "c02974926cff4752bf74c3b6fc20da849439af68dbc2a05152c4824c6a7d8c3b",
+      "checkedAt": "2027-01-02T11:20:03.662Z",
+      "output": "MyStruct"
     },
     "tips/rust/file-input-output": {
       "id": "b-572638281a5d445a",
