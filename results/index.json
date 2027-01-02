@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T08:20:48.932Z",
+  "updatedAt": "2027-01-02T09:21:17.207Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -305,6 +305,14 @@
       "hash": "d2f393b37a309a2da0dea2a86bf2cad606e678d6cc11f7d36463e5bea81fc783",
       "checkedAt": "2027-01-01T11:20:23.255Z",
       "output": "Before GC\nAfter GC"
+    },
+    "tips/java/java-locale-settings": {
+      "id": "b-31f57b3f999246a2",
+      "status": "failed",
+      "hash": "5fbb4addf951d75e3a2e8128ce1609bd44417bd6669ae813c2fbb2787e6e0e28",
+      "checkedAt": "2027-01-02T09:20:34.371Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/Main.java:3: error: cannot find symbol\n        Locale english = Locale.US;\n        ^\n  symbol:   class Locale\n  location: class Main\n/tip/Main.java:3: error: cannot find symbol\n        Locale english = Locale.US;\n                         ^\n  symbol:   variable Locale\n  location: class Main\n/tip/Main.java:4: error: cannot find symbol\n        Locale french = Locale.FRANCE;\n        ^\n  symbol:   class Locale\n  location: class Main\n/tip/Main.java:4: error: cannot find symbol\n        Locale french = Locale.FRANCE;\n                        ^\n  symbol:   variable Locale\n  location: class Main\n/tip/Main.java:7: error: cannot find symbol\n        NumberFormat englishFormat = NumberFormat.getCurrencyInstance(english);\n        ^\n  symbol:   class NumberFormat\n  location: class Main\n/tip/Main.java:7: error: cannot find symbol\n        NumberFormat englishFormat = NumberFormat.getCurrencyInstance(english);\n                                     ^\n  symbol:   variable NumberFormat\n  location: class Main\n/tip/Main.java:11: error: cannot find symbol\n        NumberFormat frenchFormat = NumberFormat.getCurrencyInstance(french);\n        ^\n  symbol:   class NumberFormat\n  location: class Main\n/tip/Main.java:11: error: cannot find symbol\n        NumberFormat frenchFormat = NumberFormat.getCurrencyInstance(french);\n                                    ^\n  symbol:   variable NumberFormat\n  location: class Main\n8 errors\nerror: compilation failed\n"
     },
     "tips/java/java-native-memory-tracking-a2": {
       "id": "b-94bf5f758f054a7d",
@@ -1048,6 +1056,14 @@
       "checkedAt": "2027-01-02T07:19:26.576Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.flow.flowOf\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.runBlocking\n       ^^^^^^^\n/tip/main.kt:4:14: error: unresolved reference 'runBlocking'.\nfun main() = runBlocking {\n             ^^^^^^^^^^^\n/tip/main.kt:4:26: error: unresolved reference 'collect'.\nfun main() = runBlocking {\n                         ^\n/tip/main.kt:5:16: error: unresolved reference 'flowOf'.\n    val flow = flowOf(1, 2, 3)\n               ^^^^^^\n/tip/main.kt:6:20: error: cannot infer type for this parameter. Please specify it explicitly.\n    flow.collect { value -> println(value)\n                   ^^^^^\n"
+    },
+    "tips/kotlin/kotlin-coroutines-flow-a3": {
+      "id": "b-cec2f49778054143",
+      "status": "failed",
+      "hash": "116c7fa0b98defff8488977c0c3010ddb5e92b6128091c82ccd349bdd303f888",
+      "checkedAt": "2027-01-02T09:20:46.314Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.flow.flow\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.flow.collect\n       ^^^^^^^\n/tip/main.kt:3:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.runBlocking\n       ^^^^^^^\n/tip/main.kt:5:14: error: unresolved reference 'runBlocking'.\nfun main() = runBlocking {\n             ^^^^^^^^^^^\n/tip/main.kt:5:26: error: unresolved reference 'collect'.\nfun main() = runBlocking {\n                         ^\n/tip/main.kt:6:20: error: unresolved reference 'flow'.\n    val chatFlow = flow {\n                   ^^^^\n/tip/main.kt:6:25: error: unresolved reference 'emit'.\n    val chatFlow = flow {\n                        ^\n/tip/main.kt:7:9: error: unresolved reference 'emit'.\n        emit(\"Hello\")\n        ^^^^\n/tip/main.kt:8:9: error: unresolved reference 'emit'.\n        emit(\"How are you?\")\n        ^^^^\n/tip/main.kt:9:9: error: unresolved reference 'emit'.\n        emit(\"Goodbye\")\n        ^^^^\n/tip/main.kt:11:24: error: cannot infer type for this parameter. Please specify it explicitly.\n    chatFlow.collect { message -> println(message) }\n                       ^^^^^^^\n"
     },
     "tips/kotlin/kotlin-coroutines-timeout": {
       "id": "b-438c6a2762d54b39",
@@ -2636,6 +2652,13 @@
       "checkedAt": "2026-11-29T16:18:35.641Z",
       "output": "Book"
     },
+    "tips/rust/trait-object-layout": {
+      "id": "b-7e7689fab4344905",
+      "status": "passed",
+      "hash": "0086472ca4928d3d81c8ca1982c6a1ba855b98d886fac5eaafcbab79e97823f4",
+      "checkedAt": "2027-01-02T09:20:49.614Z",
+      "output": "Circle area\nRectangle area"
+    },
     "tips/rust/trait-objects-a2": {
       "id": "b-6367304e93dc46b8",
       "status": "passed",
@@ -3327,6 +3350,14 @@
       "status": "failed",
       "hash": "5b24a3948d38e25a092efc77418e67fc240040dbe6071c962089d283f12d6fac",
       "checkedAt": "2027-01-02T07:19:39.086Z",
+      "output": "2|0|0|SCAN users",
+      "message": "Output differs from expected.txt:\n0|0|0|SCAN TABLE users"
+    },
+    "tips/sql/query-execution-simulator-a3": {
+      "id": "b-fb3818e22eba4416",
+      "status": "failed",
+      "hash": "5b24a3948d38e25a092efc77418e67fc240040dbe6071c962089d283f12d6fac",
+      "checkedAt": "2027-01-02T09:20:59.070Z",
       "output": "2|0|0|SCAN users",
       "message": "Output differs from expected.txt:\n0|0|0|SCAN TABLE users"
     },
