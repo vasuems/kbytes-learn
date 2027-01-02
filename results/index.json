@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:20:54.205Z",
+  "updatedAt": "2027-01-02T03:20:49.216Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2810,6 +2810,13 @@
       "hash": "ee61b04cded2e0814d04aa21eaa6e6986265708a3f04a633975272243121a81e",
       "checkedAt": "2026-12-20T05:20:14.118Z",
       "output": "2|2022-01-02 12:00:00"
+    },
+    "tips/sql/data-lineage-graph": {
+      "id": "b-0f371f6197b64297",
+      "status": "passed",
+      "hash": "204c4f310d824309ba65e55506820b733ef125a46a4d6965357b2eaa18d350ff",
+      "checkedAt": "2027-01-02T03:20:36.384Z",
+      "output": "1|2020-09-01|Math|A\n1|2020-09-01|Science|B\n2|2021-09-01|Math|C"
     },
     "tips/sql/data-lineage-tracking-a3": {
       "id": "b-66f1ac8248894e34",
