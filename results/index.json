@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:20:43.204Z",
+  "updatedAt": "2027-01-02T00:20:54.205Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -405,6 +405,14 @@
       "checkedAt": "2027-01-01T22:20:19.326Z",
       "output": "",
       "message": "Exit code 1\n/tip/Main.java:6: error: illegal escape character\n        String pattern = \"^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$\";\n                                                            ^\n1 error\nerror: compilation failed\n"
+    },
+    "tips/java/regular-expressions-a3": {
+      "id": "b-fb4f3afdb6384a16",
+      "status": "failed",
+      "hash": "bae74ae1016e1a279c1a54ffb9e3ef25fb1c3faa279a31ecdeb678a32e415615",
+      "checkedAt": "2027-01-02T00:20:32.955Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/Main.java:4: error: illegal escape character\n        String regex = \"\\d+\";\n                         ^\n1 error\nerror: compilation failed\n"
     },
     "tips/java/semaphore-synchronization-a3": {
       "id": "b-4973de0f1ee5428a",
