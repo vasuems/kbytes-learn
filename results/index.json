@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T07:19:53.931Z",
+  "updatedAt": "2027-01-02T08:20:48.932Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2375,6 +2375,13 @@
       "checkedAt": "2027-01-02T06:20:31.512Z",
       "output": "5 + 10 = 15\n3.5 + 2.5 = 6",
       "message": "Output differs from expected.txt:\n5 + 10 = 15\n3.5 + 2.5 = 6.0"
+    },
+    "tips/rust/monomorphization-process-a2": {
+      "id": "b-d54082a0d4d44820",
+      "status": "passed",
+      "hash": "204640defb1608f1f3b466d5ccdf34a416a4fd094a8d5f75f1f6d997546c4ce9",
+      "checkedAt": "2027-01-02T08:20:26.987Z",
+      "output": "5 + 10 = 15\n3.5 + 2.8 = 6.3"
     },
     "tips/rust/mutex-locking": {
       "id": "b-22d3ec200d3c404a",
