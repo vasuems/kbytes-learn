@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:20:15.813Z",
+  "updatedAt": "2027-01-02T13:20:52.689Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -138,6 +138,13 @@
       "hash": "68c29d03b10017a922913ef167edeec19a1002998e197b263dd47b318f8b6add",
       "checkedAt": "2026-12-17T02:20:41.781Z",
       "output": "5\n10"
+    },
+    "tips/java/character-encoding-a2": {
+      "id": "b-2a1fe19e70b2409d",
+      "status": "passed",
+      "hash": "079348d5873375b7fb4009957638a8470e543399807ee976d16549b1723c3591",
+      "checkedAt": "2027-01-02T13:20:09.225Z",
+      "output": "Hello, World!\n¡Hola, Mundo!\nこんにちは、世界！"
     },
     "tips/java/class-loading-mechanism": {
       "id": "b-e0b51e1b576e4917",
@@ -1981,6 +1988,13 @@
       "checkedAt": "2026-12-01T19:18:33.887Z",
       "output": "y: 5\nx: 10"
     },
+    "tips/rust/borrowed-mutability-a2": {
+      "id": "b-6f31b144a941466d",
+      "status": "passed",
+      "hash": "44ecc817bbb65500328a96dbc708c205414be0bbd8f643838eb2448e9b7d0ebc",
+      "checkedAt": "2027-01-02T13:20:18.611Z",
+      "output": "x is 10\ny is 5"
+    },
     "tips/rust/borrowing": {
       "id": "b-2518f076dce34a97",
       "status": "passed",
@@ -2878,6 +2892,13 @@
       "hash": "5f321906be2da30afd21102400ed0f96ae80a953e1c531cdef7f11278597aa0c",
       "checkedAt": "2026-12-19T19:20:27.755Z",
       "output": "1|aaaabbbbcccc\n2|abcabcabcabc\n1|a4b4c4\n2|abc4"
+    },
+    "tips/sql/data-discovery-algorithm-types-a2": {
+      "id": "b-0feef339757c4ac4",
+      "status": "passed",
+      "hash": "5087c393f944a7c4c7cfeaa2d5001fa00d93438db50e5d2d4bf3b5ae0ebdd9dc",
+      "checkedAt": "2027-01-02T13:20:30.034Z",
+      "output": "milk|bread\nmilk|eggs"
     },
     "tips/sql/data-discovery-techniques": {
       "id": "b-3ddd962e2bb94371",
