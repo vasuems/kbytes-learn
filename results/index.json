@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T04:20:52.409Z",
+  "updatedAt": "2027-01-02T05:21:17.152Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -173,6 +173,14 @@
       "hash": "b4149f6c26d025969cc398c75999bf1a91195a7775c1ed50890fafd4d1e420bd",
       "checkedAt": "2027-01-02T04:20:33.179Z",
       "output": "$1,234,567.89\n£1,234,567.89"
+    },
+    "tips/java/date-time-formatting-a3": {
+      "id": "b-a326864444f74c10",
+      "status": "failed",
+      "hash": "d4227740983e1bdf3d3d63bbd25d93e7236655a3f91aacd37c3dc9eb7276bb19",
+      "checkedAt": "2027-01-02T05:20:29.399Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/Main.java:5: error: cannot find symbol\n        DateTimeFormatter formatter = DateTimeFormatter.ofPattern(pattern);\n        ^\n  symbol:   class DateTimeFormatter\n  location: class Main\n/tip/Main.java:5: error: cannot find symbol\n        DateTimeFormatter formatter = DateTimeFormatter.ofPattern(pattern);\n                                      ^\n  symbol:   variable DateTimeFormatter\n  location: class Main\n/tip/Main.java:6: error: cannot find symbol\n        DateTimeFormatter formatter2 = DateTimeFormatter.ofPattern(pattern2);\n        ^\n  symbol:   class DateTimeFormatter\n  location: class Main\n/tip/Main.java:6: error: cannot find symbol\n        DateTimeFormatter formatter2 = DateTimeFormatter.ofPattern(pattern2);\n                                       ^\n  symbol:   variable DateTimeFormatter\n  location: class Main\n/tip/Main.java:7: error: cannot find symbol\n        LocalDate date = LocalDate.of(2023, 10, 5);\n        ^\n  symbol:   class LocalDate\n  location: class Main\n/tip/Main.java:7: error: cannot find symbol\n        LocalDate date = LocalDate.of(2023, 10, 5);\n                         ^\n  symbol:   variable LocalDate\n  location: class Main\n6 errors\nerror: compilation failed\n"
     },
     "tips/java/double-brace-initialization-a2": {
       "id": "b-2055bc4b3c544c46",
@@ -1024,6 +1032,14 @@
       "checkedAt": "2026-12-11T00:19:16.872Z",
       "output": "",
       "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:4:5: error: unresolved reference 'runBlocking'.\n    runBlocking {\n    ^^^^^^^^^^^\n/tip/main.kt:5:9: error: unresolved reference 'launch'.\n        launch {\n        ^^^^^^\n/tip/main.kt:7:13: error: unresolved reference 'delay'.\n            delay(100)\n            ^^^^^\n"
+    },
+    "tips/kotlin/kotlin-coroutines-flow": {
+      "id": "b-e6fd6d0c8eb6480a",
+      "status": "failed",
+      "hash": "bb61edfb40165aba69717450c50b16608efabd0f7000fb633785e8f478cb8d41",
+      "checkedAt": "2027-01-02T05:20:40.644Z",
+      "output": "",
+      "message": "Exit code 1\n/tip/main.kt:1:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.*\n       ^^^^^^^\n/tip/main.kt:2:8: error: unresolved reference 'kotlinx'.\nimport kotlinx.coroutines.flow.*\n       ^^^^^^^\n/tip/main.kt:4:14: error: unresolved reference 'runBlocking'.\nfun main() = runBlocking {\n             ^^^^^^^^^^^\n/tip/main.kt:4:26: error: unresolved reference 'collect'.\nfun main() = runBlocking {\n                         ^\n/tip/main.kt:5:5: error: unresolved reference 'flow'.\n    flow {\n    ^^^^\n/tip/main.kt:5:10: error: unresolved reference 'emit'.\n    flow {\n         ^\n/tip/main.kt:6:9: error: unresolved reference 'emit'.\n        emit(1)\n        ^^^^\n/tip/main.kt:7:9: error: unresolved reference 'emit'.\n        emit(2)\n        ^^^^\n/tip/main.kt:8:9: error: unresolved reference 'emit'.\n        emit(3)\n        ^^^^\n/tip/main.kt:9:17: error: cannot infer type for this parameter. Please specify it explicitly.\n    }.collect { value -> println(value) }\n                ^^^^^\n"
     },
     "tips/kotlin/kotlin-coroutines-timeout": {
       "id": "b-438c6a2762d54b39",
@@ -2447,6 +2463,13 @@
       "checkedAt": "2026-12-08T14:18:39.866Z",
       "output": "First: 10, Second: 20"
     },
+    "tips/rust/polymorphic-functions": {
+      "id": "b-9b21bcd2c9b64b42",
+      "status": "passed",
+      "hash": "2d5d6fe535b84dfe17f354437be9c4bd36d81f88f25a5ae497e944be883aa64e",
+      "checkedAt": "2027-01-02T05:20:44.473Z",
+      "output": "Value: 10\nValue: hello"
+    },
     "tips/rust/raw-pointers": {
       "id": "b-f28dd0cb81d94622",
       "status": "passed",
@@ -2647,6 +2670,13 @@
       "hash": "f55dcc93b4834214864cc6561914ce77cfd2f521c6536a63fbe98d0e5c57109a",
       "checkedAt": "2026-12-08T01:18:58.590Z",
       "output": "Woof\nMeow"
+    },
+    "tips/rust/type-inference-rules": {
+      "id": "b-43edb5fa0ab24a1b",
+      "status": "passed",
+      "hash": "ddee7aa9add58674068c7f318914ee2301f98f04e3a989c1eac0db3fec1bab40",
+      "checkedAt": "2027-01-02T05:20:55.958Z",
+      "output": "x is 5 and y is hello"
     },
     "tips/rust/uninitialized-variables": {
       "id": "b-fdb5a3032b164d88",
