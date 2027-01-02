@@ -1,0 +1,2 @@
+English price: $1,234.56
+French price: 1 234,56 €
