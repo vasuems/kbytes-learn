@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T03:20:49.216Z",
+  "updatedAt": "2027-01-02T04:20:52.409Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -166,6 +166,13 @@
       "hash": "8cd2a1b5c8442b4f546c1a4c392f779cd8aef9dad2d80703593cec32106dbd50",
       "checkedAt": "2026-12-23T16:20:42.194Z",
       "output": "Person 1: Alice, 25\nPerson 2: Alice, 25"
+    },
+    "tips/java/currency-formatting-a2": {
+      "id": "b-bfb6318bcd2346a4",
+      "status": "passed",
+      "hash": "b4149f6c26d025969cc398c75999bf1a91195a7775c1ed50890fafd4d1e420bd",
+      "checkedAt": "2027-01-02T04:20:33.179Z",
+      "output": "$1,234,567.89\n£1,234,567.89"
     },
     "tips/java/double-brace-initialization-a2": {
       "id": "b-2055bc4b3c544c46",
