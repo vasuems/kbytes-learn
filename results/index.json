@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T11:20:26.715Z",
+  "updatedAt": "2027-01-02T12:20:15.813Z",
   "tips": {
     "tips/algorithms/big-o-notation": {
       "id": "b-fa82820c68f54047",
@@ -2448,6 +2448,13 @@
       "hash": "654b0394dcaa97ce61871a6a3e21021c4411cc2e0bb72170df1127414b58006a",
       "checkedAt": "2026-11-12T03:47:04.976Z",
       "output": "t: hello"
+    },
+    "tips/rust/owning-references": {
+      "id": "b-87271b34efeb4371",
+      "status": "passed",
+      "hash": "2af5429b19b6fc759a9776f7db2a8a8b485b2e6d94ef7b83a92657fada3356cf",
+      "checkedAt": "2027-01-02T12:19:53.871Z",
+      "output": "The length of the string is: 5"
     },
     "tips/rust/parallel-algorithm": {
       "id": "b-ae64d71e1bef4715",
